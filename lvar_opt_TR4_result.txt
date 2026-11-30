@@ -1,0 +1,95 @@
+BRT-S OPTIMISATION SCREEN variant TR4 (exit rules: R2 live, TRAIL/TR2/TR25/TR4/TR5 trailing ATR multiple, TP6 fixed +6% of price, TP6T half at +6% then trailing) - same entries, only the exit differs, 4h bars, Binance USDT-M perpetuals, real funding
+run at: 2026-11-30 04:57 UTC | period: 2022-11-01 -> 2026-11-01
+symbols: 70 selected out of 875 from the download-site listing (TradFi names removed)
+selected: BTCUSDT, ETHUSDT, SOLUSDT, XRPUSDT, ZECUSDT, NOTUSDT, ADAUSDT, 1000PEPEUSDT, DOGEUSDT, RIVERUSDT, TRBUSDT, HYPEUSDT, IOUSDT, SUIUSDT, PEOPLEUSDT, BNBUSDT, TRUMPUSDT, GUNUSDT, NEARUSDT, WIFUSDT, ORDIUSDT, WLDUSDT, PARTIUSDT, AUCTIONUSDT, CYBERUSDT, UNIUSDT, MUBARAKUSDT, LISTAUSDT, PNUTUSDT, PERPUSDT, LTCUSDT, LINKUSDT, LSKUSDT, DASHUSDT, KAITOUSDT, NILUSDT, BCHUSDT, FARTCOINUSDT, ENAUSDT, AXSUSDT, HIFIUSDT, HIGHUSDT, AVAXUSDT, QNTUSDT, RAREUSDT, AKEUSDT, ARBUSDT, FRONTUSDT, TUTUSDT, 1000FLOKIUSDT, BLZUSDT, REDUSDT, MASKUSDT, MATICUSDT, ZKUSDT, JASMYUSDT, BBUSDT, ZROUSDT, AAVEUSDT, 1000RATSUSDT, UNFIUSDT, 1000SHIBUSDT, STORJUSDT, APEUSDT, PUMPUSDT, LAYERUSDT, FILUSDT, HBARUSDT, TAOUSDT, BMTUSDT
+costs: fee+slippage 0.20% round trip plus REAL funding while open; max 8 open positions
+filters (fixed in advance): REG = BTC 4h close vs EMA50 (short below, long above); EXT = move over 3.0 ATR in 6 bars in signal direction skipped; CAP = risk at most 6%
+Pass rule fixed before the run, applied to each variant: net avgR at least +0.10 AND PF at least 1.2 AND n at least 300 AND both halves net-positive.
+This is a SCREEN: five variants are tested, a pass of exactly one is weak evidence; the forward paper test stays the final judge.
+Known problems: top-70 liquid contracts, entry at the next bar open, 4h bars hide intrabar order (SL assumed first), news not in data.
+files found/requested: 4h klines 2588/3430 | funding 2577/3430
+symbols with usable data: 70 | BTC regime bars: 8752 | signals before the position cap: 4683
+
+SUMMARY (net R after 0.20% costs + real funding, one position per coin, max 8 open)
+  BASE   n= 2676 avgR=+0.009 PF=1.01 halves=-0.052/+0.069 LONG=-0.102 SHORT=+0.115 FAIL
+  SHORT  n= 1486 avgR=+0.133 PF=1.18 halves=+0.109/+0.158 LONG=+nan SHORT=+0.133 FAIL
+
+DIAGNOSTIC - trades REJECTED by each filter (before the position cap; not eligible for selection)
+  rejected by REG (net)                n= 1667 win%= 21.6 avgR=-0.041 totalR=   -68.0 PF=0.95 maxDD=159.2
+    LONG rejected by REG               n=  651 win%= 16.7 avgR=-0.253 totalR=  -164.4 PF=0.71 maxDD=178.8
+    SHORT rejected by REG              n= 1016 win%= 24.7 avgR=+0.095 totalR=   +96.5 PF=1.12 maxDD=71.8
+  rejected by EXT (net)                n=  163 win%= 32.5 avgR=+0.209 totalR=   +34.1 PF=1.34 maxDD=16.5
+    LONG rejected by EXT               n=  104 win%= 29.8 avgR=+0.301 totalR=   +31.3 PF=1.46 maxDD=13.1
+    SHORT rejected by EXT              n=   59 win%= 37.3 avgR=+0.047 totalR=    +2.8 PF=1.09 maxDD=14.7
+  rejected by CAP (net)                n=  424 win%= 30.4 avgR=+0.091 totalR=   +38.7 PF=1.15 maxDD=30.4
+    LONG rejected by CAP               n=  222 win%= 22.5 avgR=+0.001 totalR=    +0.1 PF=1.00 maxDD=41.5
+    SHORT rejected by CAP              n=  202 win%= 39.1 avgR=+0.191 totalR=   +38.6 PF=1.36 maxDD=11.5
+  all candidates BASE (net)            n= 4683 win%= 21.5 avgR=-0.035 totalR=  -165.8 PF=0.96 maxDD=309.7
+
+============================================================
+BASE - break and retest, filter set BASE (eligible)
+  r_gross                              n= 2676 win%= 22.7 avgR=+0.092 totalR=  +245.1 PF=1.13 maxDD=129.1
+  r_net                                n= 2676 win%= 22.1 avgR=+0.009 totalR=   +22.9 PF=1.01 maxDD=149.4
+  r_stress                             n= 2676 win%= 21.6 avgR=-0.070 totalR=  -186.7 PF=0.92 maxDD=276.6
+  first half (net)                     n= 1336 win%= 20.7 avgR=-0.052 totalR=   -68.9 PF=0.94 maxDD=149.4
+  second half (net)                    n= 1340 win%= 23.5 avgR=+0.069 totalR=   +91.8 PF=1.09 maxDD=149.1
+  LONG (net)                           n= 1311 win%= 18.5 avgR=-0.102 totalR=  -134.0 PF=0.88 maxDD=225.6
+  SHORT (net)                          n= 1365 win%= 25.6 avgR=+0.115 totalR=  +156.9 PF=1.15 maxDD=104.4
+  year 2022 (net)                      n=   77 win%= 27.3 avgR=+0.101 totalR=    +7.8 PF=1.14 maxDD=16.6
+  year 2023 (net)                      n=  649 win%= 19.4 avgR=-0.129 totalR=   -83.8 PF=0.84 maxDD=134.1
+  year 2024 (net)                      n=  717 win%= 22.2 avgR=+0.038 totalR=   +27.1 PF=1.05 maxDD=57.4
+  year 2025 (net)                      n=  705 win%= 23.5 avgR=+0.123 totalR=   +86.5 PF=1.16 maxDD=61.3
+  year 2026 (net)                      n=  528 win%= 22.5 avgR=-0.028 totalR=   -14.7 PF=0.96 maxDD=149.1
+  days open per trade: mean 2.6 | median 1 | 90th pct 7 | max 10
+  trades per week: 12.82 | days with a new entry: 141%
+  open positions: mean 6.3 | max 14 | days with none open 1% | days at cap 40%
+  exits: SL=2541, TIME=135
+  median risk 2.9% of price
+  longest time below equity peak (net): 833 days
+  profitable months (net, by exit): 25 of 48 | worst month -61.7R | best month +64.6R
+  at 0.5% risk per trade (not compounded): total +11% | max drawdown 75%
+  top 3 coins by net R: UNIUSDT +65, ADAUSDT +59, KAITOUSDT +54 | total +23
+  avgR net without those 3 coins: -0.062 (n=2516)
+  share of positive-week profit from the best 5 weeks: 24%
+  weekly-block bootstrap of net avgR: 95% CI [-0.135, +0.171], P(avgR>0)=0.55 (210 weeks)
+  VERDICT (pre-registered rule): FAIL - rejected
+
+============================================================
+SHORT - break and retest, filter set SHORT (eligible)
+  r_gross                              n= 1486 win%= 26.4 avgR=+0.205 totalR=  +305.3 PF=1.30 maxDD=90.1
+  r_net                                n= 1486 win%= 26.0 avgR=+0.133 totalR=  +198.1 PF=1.18 maxDD=112.0
+  r_stress                             n= 1486 win%= 25.6 avgR=+0.055 totalR=   +81.1 PF=1.07 maxDD=146.7
+  first half (net)                     n=  742 win%= 24.1 avgR=+0.109 totalR=   +80.8 PF=1.14 maxDD=112.0
+  second half (net)                    n=  744 win%= 27.8 avgR=+0.158 totalR=  +117.2 PF=1.22 maxDD=91.0
+  LONG (net)                           n=0
+  SHORT (net)                          n= 1486 win%= 26.0 avgR=+0.133 totalR=  +198.1 PF=1.18 maxDD=112.0
+  year 2022 (net)                      n=   42 win%= 31.0 avgR=+0.588 totalR=   +24.7 PF=1.81 maxDD=11.6
+  year 2023 (net)                      n=  332 win%= 21.1 avgR=-0.131 totalR=   -43.6 PF=0.83 maxDD=76.6
+  year 2024 (net)                      n=  412 win%= 25.5 avgR=+0.232 totalR=   +95.5 PF=1.32 maxDD=61.1
+  year 2025 (net)                      n=  394 win%= 29.7 avgR=+0.369 totalR=  +145.4 PF=1.53 maxDD=43.1
+  year 2026 (net)                      n=  306 win%= 26.5 avgR=-0.078 totalR=   -23.9 PF=0.90 maxDD=91.0
+  days open per trade: mean 2.9 | median 1 | 90th pct 8 | max 10
+  trades per week: 7.12 | days with a new entry: 77%
+  open positions: mean 3.8 | max 13 | days with none open 12% | days at cap 15%
+  exits: SL=1379, TIME=107
+  median risk 2.9% of price
+  longest time below equity peak (net): 513 days
+  profitable months (net, by exit): 22 of 48 | worst month -38.2R | best month +62.1R
+  at 0.5% risk per trade (not compounded): total +99% | max drawdown 56%
+  top 3 coins by net R: UNIUSDT +46, WIFUSDT +32, PEOPLEUSDT +26 | total +198
+  avgR net without those 3 coins: +0.068 (n=1389)
+  share of positive-week profit from the best 5 weeks: 27%
+  weekly-block bootstrap of net avgR: 95% CI [-0.083, +0.362], P(avgR>0)=0.88 (205 weeks)
+  VERDICT (pre-registered rule): FAIL - rejected
+
+
+GIVE-BACK ANALYSIS (taken trades, mfe = best unrealised profit in R before the exit)
+  touched +0.5R: 1067 of 1486 trades (72%) | of those ended in SL: 960 (90%) | avg final net R +0.607
+  touched +1.0R: 820 of 1486 trades (55%) | of those ended in SL: 715 (87%) | avg final net R +1.107
+  touched +1.5R: 654 of 1486 trades (44%) | of those ended in SL: 551 (84%) | avg final net R +1.626
+
+GIVE-BACK ANALYSIS (taken trades, mfe = best unrealised profit in R before the exit)
+  touched +0.5R: 1848 of 2676 trades (69%) | of those ended in SL: 1714 (93%) | avg final net R +0.494
+  touched +1.0R: 1394 of 2676 trades (52%) | of those ended in SL: 1261 (90%) | avg final net R +1.003
+  touched +1.5R: 1105 of 2676 trades (41%) | of those ended in SL: 974 (88%) | avg final net R +1.516
+total run time: 167s
