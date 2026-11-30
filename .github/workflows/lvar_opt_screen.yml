@@ -1,0 +1,77 @@
+name: LVAR Opt Screen
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: lvar-opt-screen
+  cancel-in-progress: false
+
+jobs:
+  backtest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 170
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Install dependencies
+        run: pip install requests pandas numpy
+
+      - name: Self-tests (all variants)
+        run: |
+          for t in R2 TRAIL TR2 TR25 TR4 TR5 TP6 TP6T; do
+            python lvar_opt_screen.py $t --selftest || exit 1
+          done
+
+      - name: Run R2
+        run: python lvar_opt_screen.py R2
+
+      - name: Run TRAIL
+        if: always()
+        run: python lvar_opt_screen.py TRAIL
+
+      - name: Run TR2
+        if: always()
+        run: python lvar_opt_screen.py TR2
+
+      - name: Run TR25
+        if: always()
+        run: python lvar_opt_screen.py TR25
+
+      - name: Run TR4
+        if: always()
+        run: python lvar_opt_screen.py TR4
+
+      - name: Run TR5
+        if: always()
+        run: python lvar_opt_screen.py TR5
+
+      - name: Run TP6
+        if: always()
+        run: python lvar_opt_screen.py TP6
+
+      - name: Run TP6T
+        if: always()
+        run: python lvar_opt_screen.py TP6T
+
+      - name: Commit results
+        if: always()
+        run: |
+          git config user.name "signal-bot"
+          git config user.email "signal-bot@users.noreply.github.com"
+          git add lvar_opt_*_result.txt lvar_opt_*_trades.csv || true
+          git commit -m "LVAR opt screen results" || exit 0
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase origin main && git push origin main && exit 0
+            sleep $((RANDOM % 8 + 3))
+          done
+          exit 1
