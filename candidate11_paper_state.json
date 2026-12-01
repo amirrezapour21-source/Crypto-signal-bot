@@ -1048,13 +1048,64 @@
     }
   ],
   "open": {
+    "ARBUSDTM|2026-12-01T04:00:00+00:00": {
+      "atr": 0.0031631672722985953,
+      "bars": 0,
+      "entry": 0.11722,
+      "entry_ts": "2026-12-01T08:00:00+00:00",
+      "id": "ARBUSDTM|2026-12-01T04:00:00+00:00",
+      "last_bar_ts": null,
+      "risk": 0.003953959090373244,
+      "risk_pct": 0.03373109614718686,
+      "side": "SHORT",
+      "signal_ts": "2026-12-01T04:00:00+00:00",
+      "sl": 0.12117395909037325,
+      "source": "next_candle_open",
+      "status": "OPEN",
+      "symbol": "ARBUSDTM",
+      "tp": 0.10931208181925352
+    },
+    "DOGEUSDTM|2026-12-01T04:00:00+00:00": {
+      "atr": 0.0012769707333262269,
+      "bars": 0,
+      "entry": 0.05927,
+      "entry_ts": "2026-12-01T08:00:00+00:00",
+      "id": "DOGEUSDTM|2026-12-01T04:00:00+00:00",
+      "last_bar_ts": null,
+      "risk": 0.0015962134166577836,
+      "risk_pct": 0.0269312201224529,
+      "side": "SHORT",
+      "signal_ts": "2026-12-01T04:00:00+00:00",
+      "sl": 0.06086621341665779,
+      "source": "next_candle_open",
+      "status": "OPEN",
+      "symbol": "DOGEUSDTM",
+      "tp": 0.056077573166684436
+    },
+    "PEPEUSDTM|2026-12-01T04:00:00+00:00": {
+      "atr": 1.2264493691378584e-07,
+      "bars": 0,
+      "entry": 3.6734e-06,
+      "entry_ts": "2026-12-01T08:00:00+00:00",
+      "id": "PEPEUSDTM|2026-12-01T04:00:00+00:00",
+      "last_bar_ts": null,
+      "risk": 1.533061711422323e-07,
+      "risk_pct": 0.0417341349001558,
+      "side": "SHORT",
+      "signal_ts": "2026-12-01T04:00:00+00:00",
+      "sl": 3.826706171142232e-06,
+      "source": "next_candle_open",
+      "status": "OPEN",
+      "symbol": "PEPEUSDTM",
+      "tp": 3.3667876577155354e-06
+    },
     "SEIUSDTM|2026-11-26T20:00:00+00:00": {
       "atr": 0.0013687930459245108,
-      "bars": 25,
+      "bars": 26,
       "entry": 0.03867,
       "entry_ts": "2026-11-27T00:00:00+00:00",
       "id": "SEIUSDTM|2026-11-26T20:00:00+00:00",
-      "last_bar_ts": "2026-12-01T00:00:00+00:00",
+      "last_bar_ts": "2026-12-01T04:00:00+00:00",
       "risk": 0.0017109913074056385,
       "risk_pct": 0.04424596088455232,
       "side": "SHORT",
@@ -1582,6 +1633,42 @@
       "source": "next_candle_open",
       "symbol": "WIFUSDTM",
       "tp": 0.1255781345560475
+    },
+    {
+      "atr": 0.0012769707333262269,
+      "entry": 0.05927,
+      "entry_ts": "2026-12-01T08:00:00+00:00",
+      "id": "DOGEUSDTM|2026-12-01T04:00:00+00:00",
+      "risk": 0.0015962134166577836,
+      "signal_ts": "2026-12-01T04:00:00+00:00",
+      "sl": 0.06086621341665779,
+      "source": "next_candle_open",
+      "symbol": "DOGEUSDTM",
+      "tp": 0.056077573166684436
+    },
+    {
+      "atr": 0.0031631672722985953,
+      "entry": 0.11722,
+      "entry_ts": "2026-12-01T08:00:00+00:00",
+      "id": "ARBUSDTM|2026-12-01T04:00:00+00:00",
+      "risk": 0.003953959090373244,
+      "signal_ts": "2026-12-01T04:00:00+00:00",
+      "sl": 0.12117395909037325,
+      "source": "next_candle_open",
+      "symbol": "ARBUSDTM",
+      "tp": 0.10931208181925352
+    },
+    {
+      "atr": 1.2264493691378584e-07,
+      "entry": 3.6734e-06,
+      "entry_ts": "2026-12-01T08:00:00+00:00",
+      "id": "PEPEUSDTM|2026-12-01T04:00:00+00:00",
+      "risk": 1.533061711422323e-07,
+      "signal_ts": "2026-12-01T04:00:00+00:00",
+      "sl": 3.826706171142232e-06,
+      "source": "next_candle_open",
+      "symbol": "PEPEUSDTM",
+      "tp": 3.3667876577155354e-06
     }
   ],
   "state_version": 3,
@@ -1590,167 +1677,167 @@
     "AAVEUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "ADAUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "ALGOUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "APTUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "ARBUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "ATOMUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "AVAXUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "BCHUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "BNBUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "DOGEUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "DOTUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "ETCUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "ETHUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "FILUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "FLOKIUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "HBARUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "ICPUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "INJUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "LINKUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "LTCUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "NEARUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "OPUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "PEPEUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "SEIUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "SOLUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "SUIUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "TRXUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "UNIUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "VETUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "WIFUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "XBTUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "XLMUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     },
     "XRPUSDTM": {
       "baseline_done": true,
       "last_status": "OK",
-      "last_ts": "2026-12-01T00:00:00+00:00"
+      "last_ts": "2026-12-01T04:00:00+00:00"
     }
   }
 }
