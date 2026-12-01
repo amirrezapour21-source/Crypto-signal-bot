@@ -1,0 +1,19 @@
+probe at 2026-12-01 01:51 UTC
+--- https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=3
+HTTP 451
+{   "code": 0,   "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error." }
+--- https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=4h&limit=3
+HTTP 200
+[[1796054400000,"58894.66000000","59459.21000000","58050.00000000","58104.01000000","4992.12662000",1796068799999,"292432147.94952710",863888,"2499.32035000","146377281.97708990","0"],[1796068800000,"58104.00000000","59807.99000000","57873.00000000","59612.76000000","4470.48128000",1796083199999,"26
+--- https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=4h&limit=3
+HTTP 451
+{   "code": 0,   "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error." }
+--- https://fapi.binance.com/fapi/v1/klines?symbol=BCHUSDT&interval=4h&limit=3
+HTTP 451
+{   "code": 0,   "msg": "Service unavailable from a restricted location according to 'b. Eligibility' in https://www.binance.com/en/terms. Please contact customer service if you believe you received this message in error." }
+--- https://api.bybit.com/v5/market/kline?category=linear&symbol=BTCUSDT&interval=240&limit=3
+HTTP 403
+{     error:The Amazon CloudFront distribution is configured to block access from your country }
+--- https://api-futures.kucoin.com/api/v1/kline/query?symbol=XBTUSDTM&granularity=240&from=1764000000000&to=1764100000000
+HTTP 200
+{"code":"200000","data":[[1764000000000,86605.6,88822.9,86605.6,88323.2,2246837,1.974115300206E8],[1764014400000,88323.3,89215.0,88231.9,88276.0,1377302,1.222992401501E8],[1764028800000,88276.0,88277.2,87448.3,87822.3,1007924,8.86124282298E7],[1764043200000,87813.5,88513.1,87325.4,87380.0,851664,7.4
