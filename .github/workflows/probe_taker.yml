@@ -1,0 +1,49 @@
+name: Probe Taker Data
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Probe sources
+        run: |
+          {
+            echo "probe at $(date -u '+%Y-%m-%d %H:%M UTC')"
+            for u in \
+              "https://fapi.binance.com/fapi/v1/klines?symbol=BTCUSDT&interval=4h&limit=3" \
+              "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=4h&limit=3" \
+              "https://api.binance.com/api/v3/klines?symbol=BTCUSDT&interval=4h&limit=3" \
+              "https://fapi.binance.com/fapi/v1/klines?symbol=BCHUSDT&interval=4h&limit=3" \
+              "https://api.bybit.com/v5/market/kline?category=linear&symbol=BTCUSDT&interval=240&limit=3" \
+              "https://api-futures.kucoin.com/api/v1/kline/query?symbol=XBTUSDTM&granularity=240&from=1764000000000&to=1764100000000"
+            do
+              code=$(curl -s -m 20 -o /tmp/body.txt -w "%{http_code}" "$u" || echo "000")
+              echo "--- $u"
+              echo "HTTP $code"
+              head -c 300 /tmp/body.txt | tr '\n' ' '
+              echo
+            done
+          } > probe_taker_result.txt 2>&1
+          cat probe_taker_result.txt
+
+      - name: Commit result
+        if: always()
+        run: |
+          git config user.name "signal-bot"
+          git config user.email "signal-bot@users.noreply.github.com"
+          git add probe_taker_result.txt || true
+          git commit -m "Probe taker data sources" || exit 0
+          for i in 1 2 3 4 5 6; do
+            git pull --rebase origin main && git push origin main && exit 0
+            sleep $((RANDOM % 8 + 3))
+          done
+          exit 1
