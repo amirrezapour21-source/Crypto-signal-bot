@@ -1,0 +1,144 @@
+name: BRT-S Paper Trading
+
+on:
+  # No schedule trigger by design (Stage 4): external dispatch only (cron-job.org, hours 0,4,8,12,16,20 UTC).
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: brt-short-paper
+  cancel-in-progress: false
+
+jobs:
+  paper:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: pip install pandas numpy requests
+
+      - name: Guard state continuity
+        run: |
+          if [ -n "$(git log --oneline -1 -- brt_paper_state.json)" ] && [ ! -f brt_paper_state.json ]; then
+            echo "STATE_FILE_MISSING_BUT_IN_HISTORY"
+            exit 1
+          fi
+          if [ -n "$(git log --oneline -1 -- brt_trail_state.json)" ] && [ ! -f brt_trail_state.json ]; then
+            echo "TRAIL_STATE_MISSING_BUT_IN_HISTORY"
+            exit 1
+          fi
+          if [ -n "$(git log --oneline -1 -- brt_mom_long_f_state.json)" ] && [ ! -f brt_mom_long_f_state.json ]; then
+            echo "MOM_LONG_F_STATE_MISSING_BUT_IN_HISTORY"
+            exit 1
+          fi
+          if [ -n "$(git log --oneline -1 -- brt_mom_long_p_state.json)" ] && [ ! -f brt_mom_long_p_state.json ]; then
+            echo "MOM_LONG_P_STATE_MISSING_BUT_IN_HISTORY"
+            exit 1
+          fi
+          if [ -n "$(git log --oneline -1 -- brt_mom_short_p_state.json)" ] && [ ! -f brt_mom_short_p_state.json ]; then
+            echo "MOM_SHORT_P_STATE_MISSING_BUT_IN_HISTORY"
+            exit 1
+          fi
+          if [ -n "$(git log --oneline -1 -- brt_mom_long_t6_state.json)" ] && [ ! -f brt_mom_long_t6_state.json ]; then
+            echo "MOM_LONG_T6_STATE_MISSING_BUT_IN_HISTORY"
+            exit 1
+          fi
+          if [ -n "$(git log --oneline -1 -- brt_mom_short_t6_state.json)" ] && [ ! -f brt_mom_short_t6_state.json ]; then
+            echo "MOM_SHORT_T6_STATE_MISSING_BUT_IN_HISTORY"
+            exit 1
+          fi
+
+      - name: Run BRT-S
+        id: run
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python brt_short_only.py
+
+      - name: Run BRT-S TRAIL (paper, separate state)
+        id: trail
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python brt_trail_short.py
+
+      - name: Run BRT-S MOM LONG F (paper, filtered momentum, separate state)
+        id: mom_long_f
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python brt_mom_long_f.py
+
+      - name: Run BRT-S MOM LONG P (paper, momentum with pullback entry, separate state)
+        id: mom_long_p
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python brt_mom_long_p.py
+
+      - name: Run BRT-S MOM SHORT P (paper, momentum with pullback entry, separate state)
+        id: mom_short_p
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python brt_mom_short_p.py
+
+      - name: Run BRT-S MOM LONG T6 (paper, fixed +6% take-profit, separate state)
+        id: mom_long_t6
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python brt_mom_t6.py LONG
+
+      - name: Run BRT-S MOM SHORT T6 (paper, fixed +6% take-profit, separate state)
+        id: mom_short_t6
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python brt_mom_t6.py SHORT
+
+      - name: Save paper state
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add brt_paper_state.json
+          if [ -f brt_trail_state.json ]; then git add brt_trail_state.json; fi
+          if [ -f brt_mom_long_f_state.json ]; then git add brt_mom_long_f_state.json; fi
+          if [ -f brt_mom_long_p_state.json ]; then git add brt_mom_long_p_state.json; fi
+          if [ -f brt_mom_short_p_state.json ]; then git add brt_mom_short_p_state.json; fi
+          if [ -f brt_mom_long_t6_state.json ]; then git add brt_mom_long_t6_state.json; fi
+          if [ -f brt_mom_short_t6_state.json ]; then git add brt_mom_short_t6_state.json; fi
+          if ! git diff --cached --quiet; then
+            git commit -m "Update BRT-S paper state"
+            ok=0
+            for i in 1 2 3 4 5 6; do
+              if git pull --rebase origin main && git push; then ok=1; break; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $(( 2 + RANDOM % 8 ))
+            done
+            [ "$ok" = "1" ] || { echo "PUSH_FAILED_AFTER_6_ATTEMPTS"; exit 1; }
+          fi
+
+      - name: Fail if engine failed
+        if: steps.run.outcome == 'failure'
+        run: exit 1
