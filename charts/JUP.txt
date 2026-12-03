@@ -1,0 +1,8 @@
+JUP (JUPUSDTM) 4h, last bar 2026-12-03 04:00 UTC (may still be forming), close 0.2326, ATR14 0.00695 (2.99% of price)
+change: 6 bars -3.84% | 12 bars -4.28% | 42 bars (7d) +0.30%
+range 150 bars: low 0.2065 high 0.2729; close is 39% of the range
+move from the 30-bar low: +0.7 ATR | from the 30-bar high: -2.8 ATR
+last bar volume = 0.01x the previous 20-bar average
+volume profile (150 bars): POC 0.25464 | value area 0.234167 .. 0.267367 | price is outside the value area
+swings (confirmed, 5 bars each side): last highs 0.2523 -> 0.251 (lower high); last lows 0.231 -> 0.2342 (higher low)
+TRADE mom_short_t6: SHORT entry 0.2283 sl 0.242723 tp 0.199454 | risk 6.32% | now -0.30R | entry vs POC -3.8 ATR
