@@ -15,11 +15,21 @@ E.STATE_FILE = "brt_mom_long_f_state.json"
 T.TAG = "MOM-LONG-F"
 EXT_ATR, VOL_MULT, VOL_N, SUP_ATR = 3.0, 1.5, 20, 2.0
 NEWS_BEFORE, NEWS_AFTER = pd.Timedelta(hours=4), pd.Timedelta(hours=8)
-# Scheduled US macro events (UTC). Sources: bls.gov schedule, federalreserve.gov calendar.
+# Scheduled US macro events (UTC). Sources: bls.gov release schedule, federalreserve.gov FOMC calendar (checked 2026-12-07).
+# BLS releases are 08:30 ET, FOMC statements 14:00 ET. US daylight time starts 2027-03-14, so the 2027-03-17 FOMC is 18:00 UTC.
+# This list must be extended by hand after the last date (2027-03-17); FOMC dates are tentative until confirmed.
 NEWS_UTC = [
     "2026-12-04T13:30:00+00:00",  # US jobs report (NFP)
     "2026-12-09T19:00:00+00:00",  # FOMC decision
     "2026-12-10T13:30:00+00:00",  # US CPI
+    "2027-01-08T13:30:00+00:00",  # US jobs report (NFP)
+    "2027-01-13T13:30:00+00:00",  # US CPI
+    "2027-01-27T19:00:00+00:00",  # FOMC decision
+    "2027-02-05T13:30:00+00:00",  # US jobs report (NFP)
+    "2027-02-11T13:30:00+00:00",  # US CPI
+    "2027-03-05T13:30:00+00:00",  # US jobs report (NFP)
+    "2027-03-10T13:30:00+00:00",  # US CPI
+    "2027-03-17T18:00:00+00:00",  # FOMC decision (daylight time)
 ]
 
 _new_state = E.new_state
