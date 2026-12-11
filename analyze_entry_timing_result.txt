@@ -1,0 +1,205 @@
+ENTRY TIMING ANALYSIS (read-only)
+trades loaded: 120
+measured: 117, skipped (no candle data): 3
+
+== ALL PATHS  (n=117)
+median move BEFORE entry: 3.37 ATR (11.0% of price)
+median move LEFT after entry (next 30 bars): 2.01 ATR (9.4%)
+median share of the move already done at entry: 58%
+trades where more than half of the move was already done: 65 of 117
+  winners (net R > 0) n=45: median share done 28%, median before 2.80 ATR, median left 6.75 ATR
+  losers (net R <= 0) n=72: median share done 81%, median before 3.91 ATR, median left 0.76 ATR
+  early   (<34% done) n=34 avg net R 2.28 wins 28
+  middle  (34-67% done) n=32 avg net R 0.49 wins 17
+  late    (>67% done) n=51 avg net R -1.00 wins 0
+
+== MAIN  (n=41)
+median move BEFORE entry: 2.99 ATR (10.4% of price)
+median move LEFT after entry (next 30 bars): 6.29 ATR (22.2%)
+median share of the move already done at entry: 37%
+trades where more than half of the move was already done: 12 of 41
+  winners (net R > 0) n=25: median share done 28%, median before 2.80 ATR, median left 6.52 ATR
+  losers (net R <= 0) n=16: median share done 64%, median before 3.55 ATR, median left 1.61 ATR
+  early   (<34% done) n=18 avg net R 1.44 wins 15
+  middle  (34-67% done) n=16 avg net R 0.83 wins 10
+  late    (>67% done) n=7 avg net R -1.05 wins 0
+
+== MAIN without its biggest cluster (2026-12-04T00:00:00+00:00, 7 trades)  (n=34)
+median move BEFORE entry: 3.12 ATR (9.9% of price)
+median move LEFT after entry (next 30 bars): 6.17 ATR (21.4%)
+median share of the move already done at entry: 39%
+trades where more than half of the move was already done: 11 of 34
+  winners (net R > 0) n=19: median share done 28%, median before 2.99 ATR, median left 6.52 ATR
+  losers (net R <= 0) n=15: median share done 61%, median before 3.45 ATR, median left 1.53 ATR
+  early   (<34% done) n=13 avg net R 1.24 wins 10
+  middle  (34-67% done) n=14 avg net R 0.88 wins 9
+  late    (>67% done) n=7 avg net R -1.05 wins 0
+
+== TRAIL  (n=32)
+median move BEFORE entry: 2.94 ATR (9.2% of price)
+median move LEFT after entry (next 30 bars): 6.49 ATR (23.5%)
+median share of the move already done at entry: 34%
+trades where more than half of the move was already done: 9 of 32
+  winners (net R > 0) n=19: median share done 27%, median before 2.80 ATR, median left 6.82 ATR
+  losers (net R <= 0) n=13: median share done 61%, median before 3.45 ATR, median left 1.69 ATR
+  early   (<34% done) n=16 avg net R 3.23 wins 13
+  middle  (34-67% done) n=11 avg net R 0.48 wins 6
+  late    (>67% done) n=5 avg net R -1.05 wins 0
+
+== TRAIL without its biggest cluster (2026-12-04T00:00:00+00:00, 7 trades)  (n=25)
+median move BEFORE entry: 2.99 ATR (8.6% of price)
+median move LEFT after entry (next 30 bars): 6.52 ATR (23.3%)
+median share of the move already done at entry: 37%
+trades where more than half of the move was already done: 8 of 25
+  winners (net R > 0) n=13: median share done 27%, median before 2.99 ATR, median left 6.82 ATR
+  losers (net R <= 0) n=12: median share done 60%, median before 3.17 ATR, median left 1.61 ATR
+  early   (<34% done) n=11 avg net R 3.19 wins 8
+  middle  (34-67% done) n=9 avg net R 0.38 wins 5
+  late    (>67% done) n=5 avg net R -1.05 wins 0
+
+== LONG-F  (n=1)
+median move BEFORE entry: 2.72 ATR (11.0% of price)
+median move LEFT after entry (next 30 bars): 0.32 ATR (1.3%)
+median share of the move already done at entry: 90%
+trades where more than half of the move was already done: 1 of 1
+  losers (net R <= 0) n=1: median share done 90%, median before 2.72 ATR, median left 0.32 ATR
+  late    (>67% done) n=1 avg net R -1.02 wins 0
+
+== REV-LONG  (n=43)
+median move BEFORE entry: 4.84 ATR (15.6% of price)
+median move LEFT after entry (next 30 bars): 0.30 ATR (1.0%)
+median share of the move already done at entry: 93%
+trades where more than half of the move was already done: 43 of 43
+  winners (net R > 0) n=1: median share done 55%, median before 3.35 ATR, median left 2.76 ATR
+  losers (net R <= 0) n=42: median share done 94%, median before 4.87 ATR, median left 0.29 ATR
+  middle  (34-67% done) n=5 avg net R -0.58 wins 1
+  late    (>67% done) n=38 avg net R -0.99 wins 0
+
+== REV-LONG without its biggest cluster (2026-12-09T12:00:00+00:00, 22 trades)  (n=21)
+median move BEFORE entry: 3.35 ATR (15.2% of price)
+median move LEFT after entry (next 30 bars): 0.72 ATR (2.2%)
+median share of the move already done at entry: 82%
+trades where more than half of the move was already done: 21 of 21
+  winners (net R > 0) n=1: median share done 55%, median before 3.35 ATR, median left 2.76 ATR
+  losers (net R <= 0) n=20: median share done 82%, median before 3.35 ATR, median left 0.67 ATR
+  middle  (34-67% done) n=5 avg net R -0.58 wins 1
+  late    (>67% done) n=16 avg net R -0.91 wins 0
+
+DETAIL (path symbol side entry_time before_ATR left_ATR share_done% net_R)
+LONG-F INJ LONG 12-03 16:00 2.72 0.32 90 -1.02
+MAIN INJ SHORT 11-09 20:00 1.62 4.28 28 1.92
+MAIN ZEC SHORT 11-10 04:00 5.31 7.90 40 -1.05
+MAIN INJ SHORT 11-10 16:00 2.88 4.20 41 -1.03
+MAIN ZEC SHORT 11-10 16:00 6.22 6.19 50 1.98
+MAIN ARB SHORT 11-11 20:00 4.99 6.34 44 1.95
+MAIN ALGO SHORT 11-13 16:00 4.19 5.53 43 1.95
+MAIN JUP SHORT 11-15 08:00 1.15 2.95 28 -1.06
+MAIN JUP LONG 11-17 12:00 2.69 1.04 72 -1.04
+MAIN JUP SHORT 11-20 16:00 4.82 1.48 77 -1.03
+MAIN BCH SHORT 11-24 08:00 2.37 1.69 58 -1.08
+MAIN TIA SHORT 11-24 12:00 1.99 2.51 44 1.94
+MAIN PYTH SHORT 11-24 12:00 3.52 3.03 54 1.94
+MAIN ENJ SHORT 11-24 16:00 2.41 1.53 61 -1.07
+MAIN XRP SHORT 11-26 00:00 3.66 0.95 79 -1.11
+MAIN BCH SHORT 11-30 08:00 1.90 10.22 16 -1.11
+MAIN AXS SHORT 12-01 16:00 0.71 14.53 5 1.86
+MAIN LTC SHORT 12-02 00:00 3.25 13.53 19 1.92
+MAIN DOGE SHORT 12-02 12:00 1.42 15.00 9 1.92
+MAIN THETA SHORT 12-02 12:00 2.21 13.30 14 1.91
+MAIN SUSHI SHORT 12-03 08:00 3.45 9.43 27 -1.05
+MAIN JUP SHORT 12-03 08:00 4.18 6.65 39 -1.03
+MAIN ORDI SHORT 12-03 08:00 2.75 9.73 22 1.96
+MAIN BCH SHORT 12-03 20:00 2.80 7.70 27 1.97
+MAIN XLM SHORT 12-03 20:00 3.75 6.16 38 1.96
+MAIN COMP SHORT 12-03 20:00 2.99 23.08 11 1.95
+MAIN IO SHORT 12-03 20:00 4.56 6.75 40 1.98
+MAIN CRV SHORT 12-04 04:00 2.60 6.43 29 1.95
+MAIN STRK SHORT 12-04 04:00 4.07 2.04 67 -1.02
+MAIN DOGE SHORT 12-04 04:00 2.69 8.23 25 1.95
+MAIN TAO SHORT 12-04 04:00 2.33 6.29 27 1.95
+MAIN ENJ SHORT 12-04 04:00 3.45 6.93 33 1.95
+MAIN TRB SHORT 12-04 04:00 3.53 6.45 35 1.94
+MAIN BOME SHORT 12-04 04:00 1.61 7.37 18 1.96
+MAIN ETH SHORT 12-04 16:00 3.30 6.24 35 1.95
+MAIN JUP SHORT 12-04 16:00 3.26 5.60 37 1.97
+MAIN AEVO SHORT 12-04 16:00 2.52 6.52 28 1.95
+MAIN AIXBT SHORT 12-04 16:00 2.33 6.82 25 1.95
+MAIN STRK SHORT 12-04 20:00 4.35 1.52 74 -1.02
+MAIN ARB SHORT 12-05 12:00 3.89 1.40 74 -1.02
+MAIN ENA SHORT 12-05 12:00 4.38 1.20 78 -1.03
+MAIN XLM SHORT 12-11 00:00 2.89 0.30 91 -1.07
+REV-LONG XRP LONG 12-06 16:00 4.28 1.80 70 -0.08
+REV-LONG CFX LONG 12-07 04:00 3.35 2.76 55 0.32
+REV-LONG ETH LONG 12-07 04:00 3.93 1.25 76 -0.50
+REV-LONG KAVA LONG 12-07 12:00 2.58 1.57 62 -0.52
+REV-LONG AIXBT LONG 12-07 20:00 3.27 0.72 82 -0.90
+REV-LONG RUNE LONG 12-08 08:00 4.92 2.01 71 -0.67
+REV-LONG BCH LONG 12-08 08:00 5.66 0.74 88 -1.05
+REV-LONG LINK LONG 12-08 12:00 2.90 0.74 80 -1.06
+REV-LONG ETC LONG 12-08 12:00 6.21 0.29 96 -1.05
+REV-LONG ETHFI LONG 12-08 20:00 2.61 0.56 82 -1.04
+REV-LONG NEO LONG 12-08 20:00 6.90 0.09 99 -1.03
+REV-LONG BOME LONG 12-09 08:00 4.84 0.10 98 -1.04
+REV-LONG ONDO LONG 12-09 08:00 3.19 1.58 67 -1.05
+REV-LONG HYPE LONG 12-09 08:00 2.64 1.94 58 -0.59
+REV-LONG NEAR LONG 12-09 16:00 3.19 0.05 99 -1.04
+REV-LONG ARB LONG 12-09 16:00 3.37 0.21 94 -1.05
+REV-LONG ORDI LONG 12-09 16:00 5.70 0.06 99 -1.04
+REV-LONG TIA LONG 12-09 16:00 3.77 0.84 82 -1.05
+REV-LONG LDO LONG 12-09 16:00 5.55 0.07 99 -1.04
+REV-LONG DYDX LONG 12-09 16:00 3.11 0.48 87 -1.04
+REV-LONG CHZ LONG 12-09 16:00 5.93 0.15 98 -1.05
+REV-LONG S LONG 12-09 16:00 6.36 0.13 98 -1.05
+REV-LONG PNUT LONG 12-09 16:00 4.90 0.24 95 -1.05
+REV-LONG ADA LONG 12-09 16:00 6.12 0.06 99 -1.04
+REV-LONG ATOM LONG 12-09 16:00 5.69 0.40 93 -1.06
+REV-LONG UNI LONG 12-09 16:00 4.82 0.06 99 -1.03
+REV-LONG VET LONG 12-09 16:00 6.79 0.15 98 -1.05
+REV-LONG SAND LONG 12-09 16:00 5.65 0.06 99 -1.05
+REV-LONG AXS LONG 12-09 16:00 5.78 0.14 98 -1.05
+REV-LONG GALA LONG 12-09 16:00 5.33 0.30 95 -1.05
+REV-LONG SNX LONG 12-09 16:00 4.97 0.58 90 -1.05
+REV-LONG COMP LONG 12-09 16:00 5.71 1.43 80 -1.04
+REV-LONG JUP LONG 12-09 16:00 5.05 0.28 95 -1.03
+REV-LONG CRV LONG 12-09 16:00 3.53 0.69 84 -1.04
+REV-LONG FLOKI LONG 12-09 16:00 6.28 0.04 99 -1.03
+REV-LONG JASMY LONG 12-09 16:00 8.13 0.22 97 -1.04
+REV-LONG SEI LONG 12-10 00:00 4.81 0.38 93 -1.04
+REV-LONG FARTCOIN LONG 12-10 00:00 3.43 0.78 81 -1.03
+REV-LONG FIL LONG 12-10 08:00 2.93 0.03 99 -1.03
+REV-LONG ETHFI LONG 12-10 08:00 1.36 0.23 86 -1.04
+REV-LONG QNT LONG 12-10 08:00 3.22 0.10 97 -1.03
+REV-LONG S LONG 12-10 08:00 5.58 0.40 93 -1.04
+REV-LONG TAO LONG 12-11 12:00 0.93 0.62 60 -1.05
+TRAIL BCH SHORT 11-24 08:00 2.37 1.69 58 -1.08
+TRAIL TIA SHORT 11-24 12:00 1.99 2.51 44 -0.30
+TRAIL PYTH SHORT 11-24 12:00 3.52 3.03 54 0.03
+TRAIL ENJ SHORT 11-24 16:00 2.41 1.53 61 -1.07
+TRAIL XRP SHORT 11-26 00:00 3.66 0.95 79 -1.11
+TRAIL BCH SHORT 11-30 08:00 1.90 10.22 16 -1.11
+TRAIL AXS SHORT 12-01 16:00 0.71 14.53 5 13.81
+TRAIL LTC SHORT 12-02 00:00 3.25 13.53 19 7.03
+TRAIL THETA SHORT 12-02 12:00 2.21 13.30 14 0.80
+TRAIL DOGE SHORT 12-02 12:00 1.42 15.00 9 1.21
+TRAIL ORDI SHORT 12-03 08:00 2.75 9.73 22 -0.43
+TRAIL SUSHI SHORT 12-03 08:00 3.45 9.43 27 -1.05
+TRAIL JUP SHORT 12-03 08:00 4.18 6.65 39 -0.88
+TRAIL COMP SHORT 12-03 20:00 2.99 23.08 11 8.38
+TRAIL XLM SHORT 12-03 20:00 3.75 6.16 38 1.23
+TRAIL BCH SHORT 12-03 20:00 2.80 7.70 27 1.81
+TRAIL IO SHORT 12-03 20:00 4.56 6.75 40 2.09
+TRAIL STRK SHORT 12-04 04:00 4.07 2.04 67 -1.02
+TRAIL DOGE SHORT 12-04 04:00 2.69 8.23 25 3.47
+TRAIL TAO SHORT 12-04 04:00 2.33 6.29 27 2.68
+TRAIL ENJ SHORT 12-04 04:00 3.45 6.93 33 2.90
+TRAIL TRB SHORT 12-04 04:00 3.53 6.45 35 2.93
+TRAIL BOME SHORT 12-04 04:00 1.61 7.37 18 3.36
+TRAIL CRV SHORT 12-04 04:00 2.60 6.43 29 4.18
+TRAIL JUP SHORT 12-04 16:00 3.26 5.60 37 1.39
+TRAIL AEVO SHORT 12-04 16:00 2.52 6.52 28 2.36
+TRAIL AIXBT SHORT 12-04 16:00 2.33 6.82 25 2.26
+TRAIL ETH SHORT 12-04 16:00 3.30 6.24 35 1.97
+TRAIL STRK SHORT 12-04 20:00 4.35 1.52 74 -1.02
+TRAIL ARB SHORT 12-05 12:00 3.89 1.40 74 -1.02
+TRAIL ENA SHORT 12-05 12:00 4.38 1.20 78 -1.03
+TRAIL XLM SHORT 12-11 00:00 2.89 0.30 91 -1.07
