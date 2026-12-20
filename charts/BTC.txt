@@ -1,0 +1,10 @@
+BTC (XBTUSDTM) 4h, last bar 2026-12-20 00:00 UTC (may still be forming), close 46414.2, ATR14 950.2 (2.05% of price)
+change: 6 bars -1.09% | 12 bars +3.79% | 42 bars (7d) -3.19%
+range 150 bars: low 40795 high 62185.2; close is 26% of the range
+move from the 30-bar low: +4.1 ATR | from the 30-bar high: -1.3 ATR
+last bar volume = 0.49x the previous 20-bar average
+volume profile (150 bars): POC 47390.3 | value area 41864.5 .. 52916.1 | price is inside the value area
+swings (confirmed, 5 bars each side): last highs 48722.1 -> 46500 (lower high); last lows 42490.2 -> 43789 (higher low)
+spike bar (range >= 3 ATR): 12-03 04:00 bearish range 6.4%
+spike bar (range >= 3 ATR): 12-03 08:00 bearish range 8.5%
+TRADE rev_long: LONG entry 45352.4 sl 44767.9 tp 49044 | risk 1.29% | now +1.82R | entry vs POC -2.1 ATR

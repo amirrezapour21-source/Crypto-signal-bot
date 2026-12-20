@@ -1,0 +1,11 @@
+ENA (ENAUSDTM) 4h, last bar 2026-12-20 00:00 UTC (may still be forming), close 0.1304, ATR14 0.004984 (3.82% of price)
+change: 6 bars +6.02% | 12 bars +11.45% | 42 bars (7d) +33.85%
+range 150 bars: low 0.0771 high 0.139; close is 86% of the range
+move from the 30-bar low: +7.2 ATR | from the 30-bar high: -1.7 ATR
+last bar volume = 0.89x the previous 20-bar average
+volume profile (150 bars): POC 0.100312 | value area 0.08948 .. 0.107018 | price is outside the value area
+swings (confirmed, 5 bars each side): last highs 0.10783 -> 0.11978 (higher high); last lows 0.09462 -> 0.11266 (higher low)
+spike bar (range >= 3 ATR): 12-04 20:00 bearish range 23.1%
+spike bar (range >= 3 ATR): 12-08 16:00 bullish range 21.4%
+spike bar (range >= 3 ATR): 12-15 12:00 bearish range 9.6%
+TRADE mom_long_b: LONG entry 0.13334 sl 0.123398 tp 0.153223 | risk 7.46% | now -0.30R | entry vs POC +6.6 ATR
