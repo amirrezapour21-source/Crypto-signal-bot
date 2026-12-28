@@ -17,7 +17,7 @@ import requests
 
 KLINE_URL = "https://api-futures.kucoin.com/api/v1/kline/query"
 BAR_MS = 4 * 60 * 60 * 1000
-MAX_REQ_BARS = 400
+MAX_REQ_BARS = 200  # KuCoin returns at most 200 bars per request
 DAYS = 1095
 OUT_DIR = os.path.join("data", "hist4h")
 SESSION = requests.Session()
@@ -132,7 +132,7 @@ def selftest():
     def fake(symbol, a, b):
         rows = []
         t = a
-        while t <= b:
+        while t <= b and len(rows) < 200:  # like KuCoin: at most 200 bars per request
             p = 100 + (t // BAR_MS) % 50
             rows.append([t // 1000, p, p + 2, p - 2, p + 1, 10])
             t += BAR_MS
@@ -144,6 +144,7 @@ def selftest():
     df = pd.read_csv(os.path.join(OUT_DIR, "AAAUSDTM.csv.gz"))
     assert len(df) > 6000 and df["ts_ms"].is_monotonic_increasing and df["ts_ms"].is_unique
     assert (df["high"] >= df["low"]).all()
+    assert (df["ts_ms"].diff().dropna() == BAR_MS).all(), "gaps in downloaded data"
     assert os.path.exists(os.path.join(OUT_DIR, "_summary.txt"))
 
     def boom(symbol, a, b):
