@@ -25,20 +25,26 @@
       "items": [
         "TONUSDTM:INSUFFICIENT_CANDLES:0"
       ]
+    },
+    {
+      "at": "2026-12-29T12:01:45.313250+00:00",
+      "items": [
+        "TONUSDTM:INSUFFICIENT_CANDLES:0"
+      ]
     }
   ],
-  "last_candidates": 1,
-  "last_candle": "2026-12-29T04:00:00+00:00",
+  "last_candidates": 0,
+  "last_candle": "2026-12-29T08:00:00+00:00",
   "last_regime": "not_bull",
   "open": {
     "ETHUSDTM|2026-12-29T04:00:00+00:00": {
       "atr": 27.71193726805335,
-      "bars": 0,
-      "best": 1556.53,
+      "bars": 1,
+      "best": 1545.18,
       "entry": 1556.53,
       "entry_ts": "2026-12-29T08:00:00+00:00",
       "id": "ETHUSDTM|2026-12-29T04:00:00+00:00",
-      "last_bar_ts": null,
+      "last_bar_ts": "2026-12-29T08:00:00+00:00",
       "risk": 37.667984317013406,
       "risk_pct": 0.024199973220569732,
       "side": "SHORT",
