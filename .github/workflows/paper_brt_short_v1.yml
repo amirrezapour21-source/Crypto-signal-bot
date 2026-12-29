@@ -40,18 +40,6 @@ jobs:
             echo "TRAIL_STATE_MISSING_BUT_IN_HISTORY"
             exit 1
           fi
-          if [ -n "$(git log --oneline -1 -- brt_mom_long_f_state.json)" ] && [ ! -f brt_mom_long_f_state.json ]; then
-            echo "MOM_LONG_F_STATE_MISSING_BUT_IN_HISTORY"
-            exit 1
-          fi
-          if [ -n "$(git log --oneline -1 -- brt_mom_long_b_state.json)" ] && [ ! -f brt_mom_long_b_state.json ]; then
-            echo "MOM_LONG_B_STATE_MISSING_BUT_IN_HISTORY"
-            exit 1
-          fi
-          if [ -n "$(git log --oneline -1 -- brt_rev_long_state.json)" ] && [ ! -f brt_rev_long_state.json ]; then
-            echo "REV_LONG_STATE_MISSING_BUT_IN_HISTORY"
-            exit 1
-          fi
 
       - name: Run BRT-S
         id: run
@@ -69,39 +57,12 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
         run: python brt_trail_short.py
 
-      - name: Run BRT-S MOM LONG F (paper, filtered momentum, separate state)
-        id: mom_long_f
-        continue-on-error: true
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python brt_mom_long_f.py
-
-      - name: Run BRT-S MOM LONG B (paper, momentum only when BTC above EMA50, separate state)
-        id: mom_long_b
-        continue-on-error: true
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python brt_mom_long_b.py
-
-      - name: Run BRT-S REV LONG (paper, reversal after crash, separate state)
-        id: rev_long
-        continue-on-error: true
-        env:
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
-          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
-        run: python brt_rev_long.py
-
       - name: Save paper state
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add brt_paper_state.json
           if [ -f brt_trail_state.json ]; then git add brt_trail_state.json; fi
-          if [ -f brt_mom_long_f_state.json ]; then git add brt_mom_long_f_state.json; fi
-          if [ -f brt_mom_long_b_state.json ]; then git add brt_mom_long_b_state.json; fi
-          if [ -f brt_rev_long_state.json ]; then git add brt_rev_long_state.json; fi
           if ! git diff --cached --quiet; then
             git commit -m "Update BRT-S paper state"
             ok=0
