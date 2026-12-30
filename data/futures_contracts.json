@@ -1,0 +1,7215 @@
+{
+ "time_utc": "2026-12-30 09:32",
+ "rows": [
+  {
+   "symbol": "XBTUSDTM",
+   "base": "XBT",
+   "multiplier": 0.001,
+   "price": 48730.5,
+   "turnover24h": 229439312.4148,
+   "volume_contracts_24h": 4756.648,
+   "notional_check": 231793.835364,
+   "open_interest_usdt": 545903426.25
+  },
+  {
+   "symbol": "XRPUSDTM",
+   "base": "XRP",
+   "multiplier": 10.0,
+   "price": 0.75748,
+   "turnover24h": 90780948.1562,
+   "volume_contracts_24h": 120681720.0,
+   "notional_check": 914139892.656,
+   "open_interest_usdt": 68499890.6256
+  },
+  {
+   "symbol": "ETHUSDTM",
+   "base": "ETH",
+   "multiplier": 0.01,
+   "price": 1575.54,
+   "turnover24h": 84945193.5784,
+   "volume_contracts_24h": 54677.78,
+   "notional_check": 861470.2950119999,
+   "open_interest_usdt": 181952938.48319998
+  },
+  {
+   "symbol": "ZECUSDTM",
+   "base": "ZEC",
+   "multiplier": 0.01,
+   "price": 943.41,
+   "turnover24h": 79166443.0488,
+   "volume_contracts_24h": 90269.74,
+   "notional_check": 851613.7541339999,
+   "open_interest_usdt": 70018146.947
+  },
+  {
+   "symbol": "FFUSDTM",
+   "base": "FF",
+   "multiplier": 10.0,
+   "price": 0.024,
+   "turnover24h": 45036914.544,
+   "volume_contracts_24h": 1725885660.0,
+   "notional_check": 414212558.40000004,
+   "open_interest_usdt": 461025.99399999995
+  },
+  {
+   "symbol": "MAGMAUSDTM",
+   "base": "MAGMA",
+   "multiplier": 10.0,
+   "price": 4.26433,
+   "turnover24h": 37450211.1298,
+   "volume_contracts_24h": 13413240.0,
+   "notional_check": 571984817.292,
+   "open_interest_usdt": 5365584.0342
+  },
+  {
+   "symbol": "CLOUSDTM",
+   "base": "CLO",
+   "multiplier": 10.0,
+   "price": 0.06953,
+   "turnover24h": 27588063.3082,
+   "volume_contracts_24h": 343398240.0,
+   "notional_check": 238764796.27199998,
+   "open_interest_usdt": 1579136.2555
+  },
+  {
+   "symbol": "FHEUSDTM",
+   "base": "FHE",
+   "multiplier": 100.0,
+   "price": 0.02323,
+   "turnover24h": 27407748.942,
+   "volume_contracts_24h": 1224407200.0,
+   "notional_check": 2844297925.6,
+   "open_interest_usdt": 627482.625
+  },
+  {
+   "symbol": "HUSDTM",
+   "base": "H",
+   "multiplier": 10.0,
+   "price": 0.00429,
+   "turnover24h": 22696995.8294,
+   "volume_contracts_24h": 5201493760.0,
+   "notional_check": 223144082.30400002,
+   "open_interest_usdt": 539904.3936000001
+  },
+  {
+   "symbol": "ARBUSDTM",
+   "base": "ARB",
+   "multiplier": 1.0,
+   "price": 0.0973,
+   "turnover24h": 21903195.95762,
+   "volume_contracts_24h": 228837308.0,
+   "notional_check": 22265870.0684,
+   "open_interest_usdt": 8005959.56205
+  },
+  {
+   "symbol": "SOLUSDTM",
+   "base": "SOL",
+   "multiplier": 0.1,
+   "price": 60.591,
+   "turnover24h": 18695593.6104,
+   "volume_contracts_24h": 313340.2,
+   "notional_check": 1898559.6058200002,
+   "open_interest_usdt": 51539892.18360001
+  },
+  {
+   "symbol": "HYPEUSDTM",
+   "base": "HYPE",
+   "multiplier": 0.1,
+   "price": 64.642,
+   "turnover24h": 18264917.5658,
+   "volume_contracts_24h": 276488.2,
+   "notional_check": 1787275.0224400002,
+   "open_interest_usdt": 21362577.878399998
+  },
+  {
+   "symbol": "XMRUSDTM",
+   "base": "XMR",
+   "multiplier": 0.01,
+   "price": 396.65,
+   "turnover24h": 18024643.2492,
+   "volume_contracts_24h": 45607.1,
+   "notional_check": 180900.56214999998,
+   "open_interest_usdt": 2392056.4508
+  },
+  {
+   "symbol": "TAOUSDTM",
+   "base": "TAO",
+   "multiplier": 0.01,
+   "price": 162.46,
+   "turnover24h": 16186481.0358,
+   "volume_contracts_24h": 93702.78,
+   "notional_check": 152229.536388,
+   "open_interest_usdt": 8689712.4672
+  },
+  {
+   "symbol": "PIEVERSEUSDTM",
+   "base": "PIEVERSE",
+   "multiplier": 10.0,
+   "price": 4.67485,
+   "turnover24h": 15736225.1478,
+   "volume_contracts_24h": 3301180.0,
+   "notional_check": 154325213.23000002,
+   "open_interest_usdt": 20545872.253000002
+  },
+  {
+   "symbol": "PIPPINUSDTM",
+   "base": "PIPPIN",
+   "multiplier": 10.0,
+   "price": 0.01035,
+   "turnover24h": 15234226.844,
+   "volume_contracts_24h": 1557406440.0,
+   "notional_check": 161191566.54,
+   "open_interest_usdt": 529236.89
+  },
+  {
+   "symbol": "POWERUSDTM",
+   "base": "POWER",
+   "multiplier": 10.0,
+   "price": 0.11828,
+   "turnover24h": 13485461.5648,
+   "volume_contracts_24h": 107647120.0,
+   "notional_check": 127325013.536,
+   "open_interest_usdt": 568636.6536
+  },
+  {
+   "symbol": "FILUSDTM",
+   "base": "FIL",
+   "multiplier": 0.1,
+   "price": 0.4462,
+   "turnover24h": 12593096.78818,
+   "volume_contracts_24h": 28868834.2,
+   "notional_check": 1288127.382004,
+   "open_interest_usdt": 2419040.41776
+  },
+  {
+   "symbol": "PAXGUSDTM",
+   "base": "PAXG",
+   "multiplier": 0.001,
+   "price": 3536.25,
+   "turnover24h": 12475202.75128,
+   "volume_contracts_24h": 3517.324,
+   "notional_check": 12438.136995,
+   "open_interest_usdt": 17014174.78516
+  },
+  {
+   "symbol": "EDENUSDTM",
+   "base": "EDEN",
+   "multiplier": 1.0,
+   "price": 0.05125,
+   "turnover24h": 12294230.9394,
+   "volume_contracts_24h": 237534562.0,
+   "notional_check": 12173646.302499998,
+   "open_interest_usdt": 849278.86127
+  },
+  {
+   "symbol": "NIGHTUSDTM",
+   "base": "NIGHT",
+   "multiplier": 1000.0,
+   "price": 0.0453544,
+   "turnover24h": 11990895.119,
+   "volume_contracts_24h": 291598000.0,
+   "notional_check": 13225252331.2,
+   "open_interest_usdt": 2663350.3227
+  },
+  {
+   "symbol": "USELESSUSDTM",
+   "base": "USELESS",
+   "multiplier": 10.0,
+   "price": 0.11301,
+   "turnover24h": 11964952.6766,
+   "volume_contracts_24h": 109790400.0,
+   "notional_check": 124074131.04,
+   "open_interest_usdt": 2159130.563
+  },
+  {
+   "symbol": "BNBUSDTM",
+   "base": "BNB",
+   "multiplier": 0.01,
+   "price": 460.35,
+   "turnover24h": 11821360.5876,
+   "volume_contracts_24h": 25787.92,
+   "notional_check": 118714.68972,
+   "open_interest_usdt": 19797046.6848
+  },
+  {
+   "symbol": "SPCXUSDTM",
+   "base": "SPCX",
+   "multiplier": 0.01,
+   "price": 155.7,
+   "turnover24h": 11651126.6294,
+   "volume_contracts_24h": 74899.02,
+   "notional_check": 116617.77414000001,
+   "open_interest_usdt": 2135321.1556
+  },
+  {
+   "symbol": "PEPEUSDTM",
+   "base": "PEPE",
+   "multiplier": 520000.0,
+   "price": 3.8421e-06,
+   "turnover24h": 11638877.20684,
+   "volume_contracts_24h": 3087961760000.0,
+   "notional_check": 6169414096609.92,
+   "open_interest_usdt": 8847568.823184
+  },
+  {
+   "symbol": "RIVERUSDTM",
+   "base": "RIVER",
+   "multiplier": 1.0,
+   "price": 1.6515,
+   "turnover24h": 11598235.3304,
+   "volume_contracts_24h": 7446596.0,
+   "notional_check": 12298053.294,
+   "open_interest_usdt": 4595900.5962
+  },
+  {
+   "symbol": "TRUSTUSDTM",
+   "base": "TRUST",
+   "multiplier": 10.0,
+   "price": 0.07016,
+   "turnover24h": 10883290.1294,
+   "volume_contracts_24h": 133030100.0,
+   "notional_check": 93333918.16,
+   "open_interest_usdt": 1025551.3907999999
+  },
+  {
+   "symbol": "AAVEUSDTM",
+   "base": "AAVE",
+   "multiplier": 0.01,
+   "price": 92.88,
+   "turnover24h": 10748335.9302,
+   "volume_contracts_24h": 115896.4,
+   "notional_check": 107644.57632,
+   "open_interest_usdt": 4497107.4936
+  },
+  {
+   "symbol": "METUSDTM",
+   "base": "MET",
+   "multiplier": 1.0,
+   "price": 0.1652,
+   "turnover24h": 10586385.3092,
+   "volume_contracts_24h": 65933314.0,
+   "notional_check": 10892183.472800002,
+   "open_interest_usdt": 190207.3152
+  },
+  {
+   "symbol": "DOTUSDTM",
+   "base": "DOT",
+   "multiplier": 1.0,
+   "price": 0.5413,
+   "turnover24h": 10322899.7182,
+   "volume_contracts_24h": 19831536.0,
+   "notional_check": 10734810.4368,
+   "open_interest_usdt": 2379051.6645
+  },
+  {
+   "symbol": "1000BONKUSDTM",
+   "base": "1000BONK",
+   "multiplier": 1000.0,
+   "price": 0.002016,
+   "turnover24h": 10320124.192,
+   "volume_contracts_24h": 5441972000.0,
+   "notional_check": 10971015552.0,
+   "open_interest_usdt": 871836.571
+  },
+  {
+   "symbol": "GRAMUSDTM",
+   "base": "GRAM",
+   "multiplier": 1.0,
+   "price": 0.6927,
+   "turnover24h": 10125816.6854,
+   "volume_contracts_24h": 14731892.0,
+   "notional_check": 10204781.588399999,
+   "open_interest_usdt": 3614224.8415
+  },
+  {
+   "symbol": "PUMPUSDTM",
+   "base": "PUMP",
+   "multiplier": 1000.0,
+   "price": 0.003476,
+   "turnover24h": 9458947.554,
+   "volume_contracts_24h": 2757918000.0,
+   "notional_check": 9586522968.0,
+   "open_interest_usdt": 3190269.324
+  },
+  {
+   "symbol": "4USDTM",
+   "base": "4",
+   "multiplier": 10.0,
+   "price": 0.00882,
+   "turnover24h": 9364698.1022,
+   "volume_contracts_24h": 1088884080.0,
+   "notional_check": 96039575.85599999,
+   "open_interest_usdt": 110395.3789
+  },
+  {
+   "symbol": "ICNTUSDTM",
+   "base": "ICNT",
+   "multiplier": 10.0,
+   "price": 0.33302,
+   "turnover24h": 9354871.4234,
+   "volume_contracts_24h": 25603660.0,
+   "notional_check": 85265308.53199999,
+   "open_interest_usdt": 537191.2318
+  },
+  {
+   "symbol": "RENDERUSDTM",
+   "base": "RENDER",
+   "multiplier": 0.1,
+   "price": 1.006,
+   "turnover24h": 8857170.6906,
+   "volume_contracts_24h": 8979403.6,
+   "notional_check": 903328.00216,
+   "open_interest_usdt": 1652765.9510000001
+  },
+  {
+   "symbol": "SPXUSDTM",
+   "base": "SPX",
+   "multiplier": 1.0,
+   "price": 0.2682,
+   "turnover24h": 8623384.489,
+   "volume_contracts_24h": 32314734.0,
+   "notional_check": 8666811.6588,
+   "open_interest_usdt": 965769.9624
+  },
+  {
+   "symbol": "JUPUSDTM",
+   "base": "JUP",
+   "multiplier": 1.0,
+   "price": 0.1926,
+   "turnover24h": 8576850.4812,
+   "volume_contracts_24h": 45108846.0,
+   "notional_check": 8687963.739599999,
+   "open_interest_usdt": 844942.56
+  },
+  {
+   "symbol": "EVAAUSDTM",
+   "base": "EVAA",
+   "multiplier": 1.0,
+   "price": 0.4308,
+   "turnover24h": 8446561.826,
+   "volume_contracts_24h": 20116352.0,
+   "notional_check": 8666124.4416,
+   "open_interest_usdt": 2142053.7168
+  },
+  {
+   "symbol": "ARCUSDTM",
+   "base": "ARC",
+   "multiplier": 10.0,
+   "price": 0.033335,
+   "turnover24h": 8346995.44476,
+   "volume_contracts_24h": 257915180.0,
+   "notional_check": 85976025.25299999,
+   "open_interest_usdt": 129683.49279999999
+  },
+  {
+   "symbol": "NEARUSDTM",
+   "base": "NEAR",
+   "multiplier": 0.1,
+   "price": 2.398,
+   "turnover24h": 8022265.163,
+   "volume_contracts_24h": 3510772.8,
+   "notional_check": 841883.3174400001,
+   "open_interest_usdt": 13192053.373400003
+  },
+  {
+   "symbol": "AVNTUSDTM",
+   "base": "AVNT",
+   "multiplier": 10.0,
+   "price": 0.04782,
+   "turnover24h": 7836064.12,
+   "volume_contracts_24h": 164688680.0,
+   "notional_check": 78754126.77600001,
+   "open_interest_usdt": 811196.3663999999
+  },
+  {
+   "symbol": "ASTERUSDTM",
+   "base": "ASTER",
+   "multiplier": 1.0,
+   "price": 0.39186,
+   "turnover24h": 7741216.57608,
+   "volume_contracts_24h": 19836924.0,
+   "notional_check": 7773297.03864,
+   "open_interest_usdt": 5198522.112000001
+  },
+  {
+   "symbol": "LTCUSDTM",
+   "base": "LTC",
+   "multiplier": 0.1,
+   "price": 39.77,
+   "turnover24h": 7643757.416,
+   "volume_contracts_24h": 192527.0,
+   "notional_check": 765679.8790000001,
+   "open_interest_usdt": 6898464.612000001
+  },
+  {
+   "symbol": "WLDUSDTM",
+   "base": "WLD",
+   "multiplier": 1.0,
+   "price": 0.2527,
+   "turnover24h": 7371779.2012,
+   "volume_contracts_24h": 30649520.0,
+   "notional_check": 7745133.703999999,
+   "open_interest_usdt": 6361051.076099999
+  },
+  {
+   "symbol": "HBARUSDTM",
+   "base": "HBAR",
+   "multiplier": 10.0,
+   "price": 0.0449,
+   "turnover24h": 7176524.4614,
+   "volume_contracts_24h": 159596500.0,
+   "notional_check": 71658828.5,
+   "open_interest_usdt": 3720290.5712
+  },
+  {
+   "symbol": "VETUSDTM",
+   "base": "VET",
+   "multiplier": 100.0,
+   "price": 0.004274,
+   "turnover24h": 6862158.671,
+   "volume_contracts_24h": 1675176800.0,
+   "notional_check": 715970564.32,
+   "open_interest_usdt": 1905826.368
+  },
+  {
+   "symbol": "GIGGLEUSDTM",
+   "base": "GIGGLE",
+   "multiplier": 0.01,
+   "price": 18.2,
+   "turnover24h": 6734886.109,
+   "volume_contracts_24h": 380828.98,
+   "notional_check": 69310.87436,
+   "open_interest_usdt": 661692.3549
+  },
+  {
+   "symbol": "CAKEUSDTM",
+   "base": "CAKE",
+   "multiplier": 1.0,
+   "price": 1.4953,
+   "turnover24h": 6680915.4764,
+   "volume_contracts_24h": 4491598.0,
+   "notional_check": 6716286.4894,
+   "open_interest_usdt": 1165831.5792
+  },
+  {
+   "symbol": "SUIUSDTM",
+   "base": "SUI",
+   "multiplier": 1.0,
+   "price": 0.5584,
+   "turnover24h": 6235197.6878,
+   "volume_contracts_24h": 11311998.0,
+   "notional_check": 6316619.6832,
+   "open_interest_usdt": 10671777.2295
+  },
+  {
+   "symbol": "ENAUSDTM",
+   "base": "ENA",
+   "multiplier": 1.0,
+   "price": 0.12457,
+   "turnover24h": 6212284.47658,
+   "volume_contracts_24h": 51853414.0,
+   "notional_check": 6459379.78198,
+   "open_interest_usdt": 9452739.67519
+  },
+  {
+   "symbol": "JELLYJELLYUSDTM",
+   "base": "JELLYJELLY",
+   "multiplier": 100.0,
+   "price": 0.027441,
+   "turnover24h": 6081544.022,
+   "volume_contracts_24h": 224297600.0,
+   "notional_check": 615495044.16,
+   "open_interest_usdt": 4016079.6624
+  },
+  {
+   "symbol": "RESOLVUSDTM",
+   "base": "RESOLV",
+   "multiplier": 1.0,
+   "price": 0.00681,
+   "turnover24h": 6040549.58488,
+   "volume_contracts_24h": 898834230.0,
+   "notional_check": 6121061.1063,
+   "open_interest_usdt": 327188.9697
+  },
+  {
+   "symbol": "LINKUSDTM",
+   "base": "LINK",
+   "multiplier": 0.1,
+   "price": 7.518,
+   "turnover24h": 5906011.5638,
+   "volume_contracts_24h": 793551.8,
+   "notional_check": 596592.2432400001,
+   "open_interest_usdt": 11749663.848900001
+  },
+  {
+   "symbol": "SOXLUSDTM",
+   "base": "SOXL",
+   "multiplier": 0.01,
+   "price": 37.9,
+   "turnover24h": 5868234.3708,
+   "volume_contracts_24h": 155171.46,
+   "notional_check": 58809.98334,
+   "open_interest_usdt": 459992.3
+  },
+  {
+   "symbol": "KASUSDTM",
+   "base": "KAS",
+   "multiplier": 100.0,
+   "price": 0.021609,
+   "turnover24h": 5443259.8022,
+   "volume_contracts_24h": 251033600.0,
+   "notional_check": 542458506.24,
+   "open_interest_usdt": 1502763.3306
+  },
+  {
+   "symbol": "HEMIUSDTM",
+   "base": "HEMI",
+   "multiplier": 100.0,
+   "price": 0.002124,
+   "turnover24h": 5430164.9482,
+   "volume_contracts_24h": 2620078800.0,
+   "notional_check": 556504737.12,
+   "open_interest_usdt": 199797.8307
+  },
+  {
+   "symbol": "ADAUSDTM",
+   "base": "ADA",
+   "multiplier": 10.0,
+   "price": 0.12469,
+   "turnover24h": 5056664.0072,
+   "volume_contracts_24h": 41099020.0,
+   "notional_check": 51246368.037999995,
+   "open_interest_usdt": 9802965.033
+  },
+  {
+   "symbol": "APTUSDTM",
+   "base": "APT",
+   "multiplier": 0.1,
+   "price": 0.3359,
+   "turnover24h": 5031492.35696,
+   "volume_contracts_24h": 15359196.6,
+   "notional_check": 515915.413794,
+   "open_interest_usdt": 2665560.3142999997
+  },
+  {
+   "symbol": "SKHYNIXUSDTM",
+   "base": "SKHYNIX",
+   "multiplier": 0.001,
+   "price": 845.15,
+   "turnover24h": 4684625.48356,
+   "volume_contracts_24h": 5551.202,
+   "notional_check": 4691.5983703,
+   "open_interest_usdt": 4049753.4231
+  },
+  {
+   "symbol": "SEIUSDTM",
+   "base": "SEI",
+   "multiplier": 10.0,
+   "price": 0.02948,
+   "turnover24h": 4655773.1424,
+   "volume_contracts_24h": 159621440.0,
+   "notional_check": 47056400.512,
+   "open_interest_usdt": 1927049.4113999999
+  },
+  {
+   "symbol": "ALLOUSDTM",
+   "base": "ALLO",
+   "multiplier": 1.0,
+   "price": 0.17201,
+   "turnover24h": 4576360.629,
+   "volume_contracts_24h": 26711904.0,
+   "notional_check": 4594714.60704,
+   "open_interest_usdt": 492386.73792
+  },
+  {
+   "symbol": "CRCLUSDTM",
+   "base": "CRCL",
+   "multiplier": 0.01,
+   "price": 45.65,
+   "turnover24h": 4485231.9476,
+   "volume_contracts_24h": 98642.76,
+   "notional_check": 45030.41994,
+   "open_interest_usdt": 613718.4807
+  },
+  {
+   "symbol": "BCHUSDTM",
+   "base": "BCH",
+   "multiplier": 0.01,
+   "price": 182.25,
+   "turnover24h": 4346923.9394,
+   "volume_contracts_24h": 24117.24,
+   "notional_check": 43953.6699,
+   "open_interest_usdt": 7880395.3275
+  },
+  {
+   "symbol": "APEUSDTM",
+   "base": "APE",
+   "multiplier": 0.1,
+   "price": 0.0481,
+   "turnover24h": 4206412.22536,
+   "volume_contracts_24h": 89090862.0,
+   "notional_check": 428527.04622,
+   "open_interest_usdt": 750554.0353999999
+  },
+  {
+   "symbol": "ZEREBROUSDTM",
+   "base": "ZEREBRO",
+   "multiplier": 1.0,
+   "price": 0.02232,
+   "turnover24h": 4172852.416584,
+   "volume_contracts_24h": 186471568.0,
+   "notional_check": 4162045.39776,
+   "open_interest_usdt": 546906.58056
+  },
+  {
+   "symbol": "COAIUSDTM",
+   "base": "COAI",
+   "multiplier": 10.0,
+   "price": 0.1468,
+   "turnover24h": 4126266.7446,
+   "volume_contracts_24h": 28432520.0,
+   "notional_check": 41738939.36000001,
+   "open_interest_usdt": 337945.34400000004
+  },
+  {
+   "symbol": "SNDKUSDTM",
+   "base": "SNDK",
+   "multiplier": 0.01,
+   "price": 88.03,
+   "turnover24h": 4073860.8736,
+   "volume_contracts_24h": 46912.1,
+   "notional_check": 41296.72163,
+   "open_interest_usdt": 258137.1342
+  },
+  {
+   "symbol": "DOGEUSDTM",
+   "base": "DOGE",
+   "multiplier": 100.0,
+   "price": 0.04676,
+   "turnover24h": 3920725.64,
+   "volume_contracts_24h": 84722400.0,
+   "notional_check": 396161942.40000004,
+   "open_interest_usdt": 7658974.708000001
+  },
+  {
+   "symbol": "ANTUSDTM",
+   "base": "ANT",
+   "multiplier": 0.01,
+   "price": 152.892,
+   "turnover24h": 3849346.28452,
+   "volume_contracts_24h": 25101.88,
+   "notional_check": 38378.7663696,
+   "open_interest_usdt": 2033054.1264000002
+  },
+  {
+   "symbol": "WETUSDTM",
+   "base": "WET",
+   "multiplier": 10.0,
+   "price": 0.03759,
+   "turnover24h": 3835936.1882,
+   "volume_contracts_24h": 102526760.0,
+   "notional_check": 38539809.084,
+   "open_interest_usdt": 500475.40800000005
+  },
+  {
+   "symbol": "DASHUSDTM",
+   "base": "DASH",
+   "multiplier": 0.01,
+   "price": 32.57,
+   "turnover24h": 3748636.191,
+   "volume_contracts_24h": 126056.64,
+   "notional_check": 41056.647648,
+   "open_interest_usdt": 7369125.6757000005
+  },
+  {
+   "symbol": "CTUSDTM",
+   "base": "CT",
+   "multiplier": 10.0,
+   "price": 0.15232,
+   "turnover24h": 3712954.0024,
+   "volume_contracts_24h": 24456540.0,
+   "notional_check": 37252201.728,
+   "open_interest_usdt": 165494.208
+  },
+  {
+   "symbol": "TRXUSDTM",
+   "base": "TRX",
+   "multiplier": 100.0,
+   "price": 0.28554,
+   "turnover24h": 3404394.506,
+   "volume_contracts_24h": 11895400.0,
+   "notional_check": 339661251.6,
+   "open_interest_usdt": 6810214.6620000005
+  },
+  {
+   "symbol": "MUUSDTM",
+   "base": "MU",
+   "multiplier": 0.01,
+   "price": 717.55,
+   "turnover24h": 3391429.278,
+   "volume_contracts_24h": 4706.68,
+   "notional_check": 33772.78234,
+   "open_interest_usdt": 2530007.063
+  },
+  {
+   "symbol": "SKYAIUSDTM",
+   "base": "SKYAI",
+   "multiplier": 10.0,
+   "price": 0.02245,
+   "turnover24h": 3381053.7198,
+   "volume_contracts_24h": 145619820.0,
+   "notional_check": 32691649.590000004,
+   "open_interest_usdt": 507113.1251
+  },
+  {
+   "symbol": "AVAXUSDTM",
+   "base": "AVAX",
+   "multiplier": 0.1,
+   "price": 5.614,
+   "turnover24h": 3197789.3486,
+   "volume_contracts_24h": 577564.8,
+   "notional_check": 324244.87872000004,
+   "open_interest_usdt": 6020758.991000001
+  },
+  {
+   "symbol": "XLMUSDTM",
+   "base": "XLM",
+   "multiplier": 10.0,
+   "price": 0.10959,
+   "turnover24h": 3149537.3952,
+   "volume_contracts_24h": 28772580.0,
+   "notional_check": 31531870.422000002,
+   "open_interest_usdt": 6617760.888
+  },
+  {
+   "symbol": "KCSUSDTM",
+   "base": "KCS",
+   "multiplier": 0.1,
+   "price": 2.796,
+   "turnover24h": 3035700.6336,
+   "volume_contracts_24h": 1095048.8,
+   "notional_check": 306175.64448,
+   "open_interest_usdt": 723116.5617
+  },
+  {
+   "symbol": "TIAUSDTM",
+   "base": "TIA",
+   "multiplier": 1.0,
+   "price": 0.2484,
+   "turnover24h": 2999406.0868,
+   "volume_contracts_24h": 12539264.0,
+   "notional_check": 3114753.1776,
+   "open_interest_usdt": 1929996.6686
+  },
+  {
+   "symbol": "HANAUSDTM",
+   "base": "HANA",
+   "multiplier": 10.0,
+   "price": 0.01328,
+   "turnover24h": 2946005.8346,
+   "volume_contracts_24h": 230906940.0,
+   "notional_check": 30664441.632,
+   "open_interest_usdt": 503858.0736
+  },
+  {
+   "symbol": "XAGUSDTM",
+   "base": "XAG",
+   "multiplier": 0.01,
+   "price": 41.26,
+   "turnover24h": 2944887.431,
+   "volume_contracts_24h": 70801.3,
+   "notional_check": 29212.61638,
+   "open_interest_usdt": 11562966.4644
+  },
+  {
+   "symbol": "ZBTUSDTM",
+   "base": "ZBT",
+   "multiplier": 10.0,
+   "price": 0.05512,
+   "turnover24h": 2913415.3194,
+   "volume_contracts_24h": 53074940.0,
+   "notional_check": 29254906.928,
+   "open_interest_usdt": 285365.6244
+  },
+  {
+   "symbol": "SAPIENUSDTM",
+   "base": "SAPIEN",
+   "multiplier": 10.0,
+   "price": 0.03857,
+   "turnover24h": 2895518.5922,
+   "volume_contracts_24h": 77113120.0,
+   "notional_check": 29742530.384,
+   "open_interest_usdt": 361510.0368
+  },
+  {
+   "symbol": "SOMIUSDTM",
+   "base": "SOMI",
+   "multiplier": 1.0,
+   "price": 0.1705,
+   "turnover24h": 2761007.6116,
+   "volume_contracts_24h": 17190536.0,
+   "notional_check": 2930986.3880000003,
+   "open_interest_usdt": 226858.94550000003
+  },
+  {
+   "symbol": "UNIUSDTM",
+   "base": "UNI",
+   "multiplier": 1.0,
+   "price": 4.615,
+   "turnover24h": 2743415.102,
+   "volume_contracts_24h": 597520.0,
+   "notional_check": 2757554.8000000003,
+   "open_interest_usdt": 5270980.715
+  },
+  {
+   "symbol": "JASMYUSDTM",
+   "base": "JASMY",
+   "multiplier": 10.0,
+   "price": 0.002617,
+   "turnover24h": 2743374.97322,
+   "volume_contracts_24h": 1071561260.0,
+   "notional_check": 28042758.1742,
+   "open_interest_usdt": 981610.87454
+  },
+  {
+   "symbol": "TRADOORUSDTM",
+   "base": "TRADOOR",
+   "multiplier": 1.0,
+   "price": 0.6557,
+   "turnover24h": 2709323.6546,
+   "volume_contracts_24h": 4131216.0,
+   "notional_check": 2708838.3312,
+   "open_interest_usdt": 228095.73619999998
+  },
+  {
+   "symbol": "MYXUSDTM",
+   "base": "MYX",
+   "multiplier": 10.0,
+   "price": 0.0305,
+   "turnover24h": 2709144.701,
+   "volume_contracts_24h": 95521740.0,
+   "notional_check": 29134130.7,
+   "open_interest_usdt": 217870.64719999998
+  },
+  {
+   "symbol": "VIRTUALUSDTM",
+   "base": "VIRTUAL",
+   "multiplier": 1.0,
+   "price": 0.3038,
+   "turnover24h": 2603450.252,
+   "volume_contracts_24h": 8559236.0,
+   "notional_check": 2600295.8968,
+   "open_interest_usdt": 1168980.7794
+  },
+  {
+   "symbol": "ZENUSDTM",
+   "base": "ZEN",
+   "multiplier": 0.1,
+   "price": 3.528,
+   "turnover24h": 2449704.7278,
+   "volume_contracts_24h": 740164.8,
+   "notional_check": 261130.14144000004,
+   "open_interest_usdt": 1201257.1311
+  },
+  {
+   "symbol": "WIFUSDTM",
+   "base": "WIF",
+   "multiplier": 10.0,
+   "price": 0.1222,
+   "turnover24h": 2375175.696,
+   "volume_contracts_24h": 20560120.0,
+   "notional_check": 25124466.64,
+   "open_interest_usdt": 2736771.648
+  },
+  {
+   "symbol": "SUSDTM",
+   "base": "S",
+   "multiplier": 1.0,
+   "price": 0.02534,
+   "turnover24h": 2291853.3726,
+   "volume_contracts_24h": 92257840.0,
+   "notional_check": 2337813.6656,
+   "open_interest_usdt": 714735.9095800001
+  },
+  {
+   "symbol": "FOLKSUSDTM",
+   "base": "FOLKS",
+   "multiplier": 1.0,
+   "price": 2.715,
+   "turnover24h": 2240572.67,
+   "volume_contracts_24h": 822968.0,
+   "notional_check": 2234358.12,
+   "open_interest_usdt": 2784981.594
+  },
+  {
+   "symbol": "RAVEUSDTM",
+   "base": "RAVE",
+   "multiplier": 10.0,
+   "price": 0.05684,
+   "turnover24h": 2228007.3294,
+   "volume_contracts_24h": 41817400.0,
+   "notional_check": 23769010.16,
+   "open_interest_usdt": 1588920.7318
+  },
+  {
+   "symbol": "TNSRUSDTM",
+   "base": "TNSR",
+   "multiplier": 1.0,
+   "price": 0.01263,
+   "turnover24h": 2201813.5181,
+   "volume_contracts_24h": 180401668.0,
+   "notional_check": 2278473.06684,
+   "open_interest_usdt": 375589.05536
+  },
+  {
+   "symbol": "XAUTUSDTM",
+   "base": "XAUT",
+   "multiplier": 0.001,
+   "price": 3545.32,
+   "turnover24h": 2147533.7286,
+   "volume_contracts_24h": 602.854,
+   "notional_check": 2137.3103432800003,
+   "open_interest_usdt": 19100585.220680002
+  },
+  {
+   "symbol": "XANUSDTM",
+   "base": "XAN",
+   "multiplier": 10.0,
+   "price": 0.00681,
+   "turnover24h": 2130789.15506,
+   "volume_contracts_24h": 323245080.0,
+   "notional_check": 22012989.948,
+   "open_interest_usdt": 147619.689
+  },
+  {
+   "symbol": "BANANAUSDTM",
+   "base": "BANANA",
+   "multiplier": 0.01,
+   "price": 5.064,
+   "turnover24h": 2087576.32858,
+   "volume_contracts_24h": 458143.2,
+   "notional_check": 23200.371648,
+   "open_interest_usdt": 189390.57550000004
+  },
+  {
+   "symbol": "HOMEUSDTM",
+   "base": "HOME",
+   "multiplier": 1.0,
+   "price": 0.015852,
+   "turnover24h": 2080974.412136,
+   "volume_contracts_24h": 139267068.0,
+   "notional_check": 2207661.5619360004,
+   "open_interest_usdt": 9454807.572084
+  },
+  {
+   "symbol": "ZKPUSDTM",
+   "base": "ZKP",
+   "multiplier": 10.0,
+   "price": 0.02292,
+   "turnover24h": 2036202.104,
+   "volume_contracts_24h": 90267100.0,
+   "notional_check": 20689219.32,
+   "open_interest_usdt": 547754.9952
+  },
+  {
+   "symbol": "TSLAUSDTM",
+   "base": "TSLA",
+   "multiplier": 0.01,
+   "price": 386.1,
+   "turnover24h": 1977811.258,
+   "volume_contracts_24h": 5128.72,
+   "notional_check": 19801.987920000003,
+   "open_interest_usdt": 2605435.3428
+  },
+  {
+   "symbol": "MOODENGUSDTM",
+   "base": "MOODENG",
+   "multiplier": 10.0,
+   "price": 0.02394,
+   "turnover24h": 1911150.5176,
+   "volume_contracts_24h": 81505900.0,
+   "notional_check": 19512512.46,
+   "open_interest_usdt": 480680.66250000003
+  },
+  {
+   "symbol": "ICPUSDTM",
+   "base": "ICP",
+   "multiplier": 0.01,
+   "price": 1.434,
+   "turnover24h": 1904315.6165,
+   "volume_contracts_24h": 1348632.9,
+   "notional_check": 19339.395785999997,
+   "open_interest_usdt": 2542742.81135
+  },
+  {
+   "symbol": "BTWUSDTM",
+   "base": "BTW",
+   "multiplier": 10.0,
+   "price": 0.438983,
+   "turnover24h": 1874855.50038,
+   "volume_contracts_24h": 4226700.0,
+   "notional_check": 18554494.461,
+   "open_interest_usdt": 915659.28045
+  },
+  {
+   "symbol": "INJUSDTM",
+   "base": "INJ",
+   "multiplier": 1.0,
+   "price": 5.136,
+   "turnover24h": 1871498.004,
+   "volume_contracts_24h": 374688.0,
+   "notional_check": 1924397.568,
+   "open_interest_usdt": 3111712.435
+  },
+  {
+   "symbol": "BEATUSDTM",
+   "base": "BEAT",
+   "multiplier": 10.0,
+   "price": 0.05009,
+   "turnover24h": 1798496.9038,
+   "volume_contracts_24h": 40455300.0,
+   "notional_check": 20264059.77,
+   "open_interest_usdt": 875544.7652
+  },
+  {
+   "symbol": "MUSDTM",
+   "base": "M",
+   "multiplier": 10.0,
+   "price": 0.51021,
+   "turnover24h": 1720730.247,
+   "volume_contracts_24h": 3537280.0,
+   "notional_check": 18047556.288000003,
+   "open_interest_usdt": 1108359.0947999998
+  },
+  {
+   "symbol": "ZORAUSDTM",
+   "base": "ZORA",
+   "multiplier": 100.0,
+   "price": 0.003682,
+   "turnover24h": 1693151.6982,
+   "volume_contracts_24h": 464296200.0,
+   "notional_check": 170953860.84,
+   "open_interest_usdt": 558054.0528000001
+  },
+  {
+   "symbol": "CHIPUSDTM",
+   "base": "CHIP",
+   "multiplier": 100.0,
+   "price": 0.02161,
+   "turnover24h": 1656270.594,
+   "volume_contracts_24h": 82467600.0,
+   "notional_check": 178212483.6,
+   "open_interest_usdt": 231190.263
+  },
+  {
+   "symbol": "LONGXIAUSDTM",
+   "base": "LONGXIA",
+   "multiplier": 100.0,
+   "price": 0.012802,
+   "turnover24h": 1628489.0564,
+   "volume_contracts_24h": 127023200.0,
+   "notional_check": 162615100.64,
+   "open_interest_usdt": 4151878.872
+  },
+  {
+   "symbol": "SNXUSDTM",
+   "base": "SNX",
+   "multiplier": 0.1,
+   "price": 0.117,
+   "turnover24h": 1628374.38124,
+   "volume_contracts_24h": 14353423.6,
+   "notional_check": 167935.05612000002,
+   "open_interest_usdt": 600712.5267
+  },
+  {
+   "symbol": "CASHCATUSDTM",
+   "base": "CASHCAT",
+   "multiplier": 10.0,
+   "price": 0.04609,
+   "turnover24h": 1626647.4536,
+   "volume_contracts_24h": 35369920.0,
+   "notional_check": 16301996.128,
+   "open_interest_usdt": 67656.7632
+  },
+  {
+   "symbol": "TRUMPUSDTM",
+   "base": "TRUMP",
+   "multiplier": 0.1,
+   "price": 0.765,
+   "turnover24h": 1598954.935,
+   "volume_contracts_24h": 2102326.0,
+   "notional_check": 160827.939,
+   "open_interest_usdt": 3698976.7305
+  },
+  {
+   "symbol": "AIGENSYNUSDTM",
+   "base": "AIGENSYN",
+   "multiplier": 100.0,
+   "price": 0.01201,
+   "turnover24h": 1585450.676,
+   "volume_contracts_24h": 133036200.0,
+   "notional_check": 159776476.2,
+   "open_interest_usdt": 42255.984
+  },
+  {
+   "symbol": "ARUSDTM",
+   "base": "AR",
+   "multiplier": 0.1,
+   "price": 2.136,
+   "turnover24h": 1575003.3096,
+   "volume_contracts_24h": 766361.0,
+   "notional_check": 163694.70960000003,
+   "open_interest_usdt": 428864.37120000005
+  },
+  {
+   "symbol": "PREDICTUSDTM",
+   "base": "PREDICT",
+   "multiplier": 1.0,
+   "price": 0.7285,
+   "turnover24h": 1561490.6294,
+   "volume_contracts_24h": 2152490.0,
+   "notional_check": 1568088.965,
+   "open_interest_usdt": 40317.216
+  },
+  {
+   "symbol": "BSBUSDTM",
+   "base": "BSB",
+   "multiplier": 10.0,
+   "price": 0.05853,
+   "turnover24h": 1556122.5894,
+   "volume_contracts_24h": 27212180.0,
+   "notional_check": 15927288.954,
+   "open_interest_usdt": 43318.053
+  },
+  {
+   "symbol": "ZKUSDTM",
+   "base": "ZK",
+   "multiplier": 10.0,
+   "price": 0.00627,
+   "turnover24h": 1553761.2046,
+   "volume_contracts_24h": 256582460.0,
+   "notional_check": 16087720.242,
+   "open_interest_usdt": 579648.9600000001
+  },
+  {
+   "symbol": "BILLUSDTM",
+   "base": "BILL",
+   "multiplier": 10.0,
+   "price": 0.003359,
+   "turnover24h": 1552494.55306,
+   "volume_contracts_24h": 469089020.0,
+   "notional_check": 15756700.1818,
+   "open_interest_usdt": 173399.2512
+  },
+  {
+   "symbol": "PRLUSDTM",
+   "base": "PRL",
+   "multiplier": 10.0,
+   "price": 0.0608,
+   "turnover24h": 1551114.6096,
+   "volume_contracts_24h": 27978140.0,
+   "notional_check": 17010709.12,
+   "open_interest_usdt": 35106.528
+  },
+  {
+   "symbol": "EDGEUSDTM",
+   "base": "EDGE",
+   "multiplier": 1.0,
+   "price": 0.2266,
+   "turnover24h": 1546934.0698,
+   "volume_contracts_24h": 7067084.0,
+   "notional_check": 1601401.2344,
+   "open_interest_usdt": 69513.1768
+  },
+  {
+   "symbol": "MSTRUSDTM",
+   "base": "MSTR",
+   "multiplier": 0.01,
+   "price": 63.94,
+   "turnover24h": 1546267.2698,
+   "volume_contracts_24h": 24507.42,
+   "notional_check": 15670.044348,
+   "open_interest_usdt": 2558964.96
+  },
+  {
+   "symbol": "STARUSDTM",
+   "base": "STAR",
+   "multiplier": 10.0,
+   "price": 0.03352,
+   "turnover24h": 1535782.8216,
+   "volume_contracts_24h": 46016520.0,
+   "notional_check": 15424737.504,
+   "open_interest_usdt": 36810.47
+  },
+  {
+   "symbol": "BLENDUSDTM",
+   "base": "BLEND",
+   "multiplier": 10.0,
+   "price": 0.03624,
+   "turnover24h": 1516164.0242,
+   "volume_contracts_24h": 42410580.0,
+   "notional_check": 15369594.192,
+   "open_interest_usdt": 15389.116500000002
+  },
+  {
+   "symbol": "MARSCOINUSDTM",
+   "base": "MARSCOIN",
+   "multiplier": 10.0,
+   "price": 0.0382,
+   "turnover24h": 1474829.5344,
+   "volume_contracts_24h": 40245780.0,
+   "notional_check": 15373887.959999999,
+   "open_interest_usdt": 130083.73760000001
+  },
+  {
+   "symbol": "AIXBTUSDTM",
+   "base": "AIXBT",
+   "multiplier": 10.0,
+   "price": 0.01065,
+   "turnover24h": 1467337.8634,
+   "volume_contracts_24h": 142012460.0,
+   "notional_check": 15124326.99,
+   "open_interest_usdt": 191129.58599999998
+  },
+  {
+   "symbol": "SOXSUSDTM",
+   "base": "SOXS",
+   "multiplier": 0.1,
+   "price": 37.48,
+   "turnover24h": 1464649.25,
+   "volume_contracts_24h": 38914.6,
+   "notional_check": 145851.9208,
+   "open_interest_usdt": 639478.177
+  },
+  {
+   "symbol": "STRKUSDTM",
+   "base": "STRK",
+   "multiplier": 1.0,
+   "price": 0.06535,
+   "turnover24h": 1449963.19174,
+   "volume_contracts_24h": 24098208.0,
+   "notional_check": 1574817.8928,
+   "open_interest_usdt": 1932906.8774
+  },
+  {
+   "symbol": "NESUSDTM",
+   "base": "NES",
+   "multiplier": 10.0,
+   "price": 0.05854,
+   "turnover24h": 1437342.2752,
+   "volume_contracts_24h": 24385980.0,
+   "notional_check": 14275552.692,
+   "open_interest_usdt": 108826.96500000001
+  },
+  {
+   "symbol": "MSTUUSDTM",
+   "base": "MSTU",
+   "multiplier": 0.1,
+   "price": 5.245,
+   "turnover24h": 1431327.1608,
+   "volume_contracts_24h": 279935.0,
+   "notional_check": 146825.9075,
+   "open_interest_usdt": 38961.562399999995
+  },
+  {
+   "symbol": "BASEDUSDTM",
+   "base": "BASED",
+   "multiplier": 10.0,
+   "price": 0.06236,
+   "turnover24h": 1425621.3396,
+   "volume_contracts_24h": 23205020.0,
+   "notional_check": 14470650.472,
+   "open_interest_usdt": 3096123.926
+  },
+  {
+   "symbol": "NVDAUSDTM",
+   "base": "NVDA",
+   "multiplier": 0.01,
+   "price": 140.82,
+   "turnover24h": 1422645.4258,
+   "volume_contracts_24h": 10101.46,
+   "notional_check": 14224.875971999998,
+   "open_interest_usdt": 7025168.128000001
+  },
+  {
+   "symbol": "SLXUSDTM",
+   "base": "SLX",
+   "multiplier": 10.0,
+   "price": 0.02135,
+   "turnover24h": 1339356.9156,
+   "volume_contracts_24h": 63276440.0,
+   "notional_check": 13509519.940000001,
+   "open_interest_usdt": 61062.85630000001
+  },
+  {
+   "symbol": "XDCUSDTM",
+   "base": "XDC",
+   "multiplier": 100.0,
+   "price": 0.0234,
+   "turnover24h": 1318067.212,
+   "volume_contracts_24h": 56007200.0,
+   "notional_check": 131056848.0,
+   "open_interest_usdt": 78960.36
+  },
+  {
+   "symbol": "PROSUSDTM",
+   "base": "PROS",
+   "multiplier": 1.0,
+   "price": 0.5592,
+   "turnover24h": 1317927.308,
+   "volume_contracts_24h": 2315836.0,
+   "notional_check": 1295015.4912,
+   "open_interest_usdt": 264992.9856
+  },
+  {
+   "symbol": "MELANIAUSDTM",
+   "base": "MELANIA",
+   "multiplier": 0.1,
+   "price": 0.04219,
+   "turnover24h": 1312965.45689,
+   "volume_contracts_24h": 31845630.4,
+   "notional_check": 134356.7146576,
+   "open_interest_usdt": 135349.182092
+  },
+  {
+   "symbol": "OPUSDTM",
+   "base": "OP",
+   "multiplier": 1.0,
+   "price": 0.0625,
+   "turnover24h": 1291583.432,
+   "volume_contracts_24h": 21007052.0,
+   "notional_check": 1312940.75,
+   "open_interest_usdt": 1844235.0
+  },
+  {
+   "symbol": "OUSDTM",
+   "base": "O",
+   "multiplier": 1.0,
+   "price": 0.1474,
+   "turnover24h": 1277711.6754,
+   "volume_contracts_24h": 8591812.0,
+   "notional_check": 1266433.0888,
+   "open_interest_usdt": 569758.3149
+  },
+  {
+   "symbol": "HAJIMIUSDTM",
+   "base": "HAJIMI",
+   "multiplier": 100.0,
+   "price": 0.01097,
+   "turnover24h": 1243149.474,
+   "volume_contracts_24h": 116781200.0,
+   "notional_check": 128108976.4,
+   "open_interest_usdt": 6277.888
+  },
+  {
+   "symbol": "CAPUSDTM",
+   "base": "CAP",
+   "multiplier": 100.0,
+   "price": 0.10042,
+   "turnover24h": 1234809.016,
+   "volume_contracts_24h": 12064400.0,
+   "notional_check": 121150704.8,
+   "open_interest_usdt": 2270504.8740000003
+  },
+  {
+   "symbol": "USARUSDTM",
+   "base": "USAR",
+   "multiplier": 0.1,
+   "price": 7.32,
+   "turnover24h": 1210036.212,
+   "volume_contracts_24h": 168120.2,
+   "notional_check": 123063.98640000001,
+   "open_interest_usdt": 96933.63600000001
+  },
+  {
+   "symbol": "GENIUSUSDTM",
+   "base": "GENIUS",
+   "multiplier": 1.0,
+   "price": 0.22148,
+   "turnover24h": 1202399.22596,
+   "volume_contracts_24h": 5851422.0,
+   "notional_check": 1295972.94456,
+   "open_interest_usdt": 47401.42445
+  },
+  {
+   "symbol": "NVDUSDTM",
+   "base": "NVD",
+   "multiplier": 0.1,
+   "price": 4.18,
+   "turnover24h": 1199159.5396,
+   "volume_contracts_24h": 287196.2,
+   "notional_check": 120048.0116,
+   "open_interest_usdt": 150944.2784
+  },
+  {
+   "symbol": "TWTUSDTM",
+   "base": "TWT",
+   "multiplier": 1.0,
+   "price": 0.2366,
+   "turnover24h": 1190886.6284,
+   "volume_contracts_24h": 5099128.0,
+   "notional_check": 1206453.6848,
+   "open_interest_usdt": 182247.3016
+  },
+  {
+   "symbol": "CTRUSDTM",
+   "base": "CTR",
+   "multiplier": 100.0,
+   "price": 0.01607,
+   "turnover24h": 1189358.89,
+   "volume_contracts_24h": 75083600.0,
+   "notional_check": 120659345.2,
+   "open_interest_usdt": 211165.776
+  },
+  {
+   "symbol": "ANUUUSDTM",
+   "base": "ANUU",
+   "multiplier": 0.1,
+   "price": 39.83,
+   "turnover24h": 1186979.672,
+   "volume_contracts_24h": 29604.0,
+   "notional_check": 117912.732,
+   "open_interest_usdt": 33171.14000000001
+  },
+  {
+   "symbol": "DATAUSDTM",
+   "base": "DATA",
+   "multiplier": 10.0,
+   "price": 0.05844,
+   "turnover24h": 1150787.7684,
+   "volume_contracts_24h": 20023720.0,
+   "notional_check": 11701861.968,
+   "open_interest_usdt": 61219.4944
+  },
+  {
+   "symbol": "LIGHTUSDTM",
+   "base": "LIGHT",
+   "multiplier": 1.0,
+   "price": 0.26793,
+   "turnover24h": 1142552.07374,
+   "volume_contracts_24h": 4243444.0,
+   "notional_check": 1136945.95092,
+   "open_interest_usdt": 1636074.08757
+  },
+  {
+   "symbol": "OPGUSDTM",
+   "base": "OPG",
+   "multiplier": 10.0,
+   "price": 0.13896,
+   "turnover24h": 1136693.5066,
+   "volume_contracts_24h": 8377820.0,
+   "notional_check": 11641818.672,
+   "open_interest_usdt": 72919.9074
+  },
+  {
+   "symbol": "ANDDUSDTM",
+   "base": "ANDD",
+   "multiplier": 1.0,
+   "price": 3.653,
+   "turnover24h": 1115396.872,
+   "volume_contracts_24h": 306178.0,
+   "notional_check": 1118468.234,
+   "open_interest_usdt": 34534.763999999996
+  },
+  {
+   "symbol": "DOSUSDTM",
+   "base": "DOS",
+   "multiplier": 10.0,
+   "price": 0.05632,
+   "turnover24h": 1113339.1418,
+   "volume_contracts_24h": 20721020.0,
+   "notional_check": 11670078.464,
+   "open_interest_usdt": 224588.25
+  },
+  {
+   "symbol": "BICOUSDTM",
+   "base": "BICO",
+   "multiplier": 10.0,
+   "price": 0.00702,
+   "turnover24h": 1085523.4874,
+   "volume_contracts_24h": 161389840.0,
+   "notional_check": 11329566.768000001,
+   "open_interest_usdt": 24490.252800000002
+  },
+  {
+   "symbol": "CYPHUSDTM",
+   "base": "CYPH",
+   "multiplier": 0.1,
+   "price": 17.441,
+   "turnover24h": 1076967.5462,
+   "volume_contracts_24h": 68784.4,
+   "notional_check": 119966.87203999999,
+   "open_interest_usdt": 315206.8635
+  },
+  {
+   "symbol": "ZESTUSDTM",
+   "base": "ZEST",
+   "multiplier": 10.0,
+   "price": 0.11342,
+   "turnover24h": 1076567.389,
+   "volume_contracts_24h": 9642040.0,
+   "notional_check": 10936001.768000001,
+   "open_interest_usdt": 2705144.7258
+  },
+  {
+   "symbol": "BZUSDTM",
+   "base": "BZ",
+   "multiplier": 0.01,
+   "price": 85.93,
+   "turnover24h": 1069623.2026,
+   "volume_contracts_24h": 12255.28,
+   "notional_check": 10530.962104000002,
+   "open_interest_usdt": 2633434.8404
+  },
+  {
+   "symbol": "CLUSDTM",
+   "base": "CL",
+   "multiplier": 0.01,
+   "price": 77.913,
+   "turnover24h": 1069434.515,
+   "volume_contracts_24h": 13497.44,
+   "notional_check": 10516.260427199999,
+   "open_interest_usdt": 1991942.9711999998
+  },
+  {
+   "symbol": "DYDXUSDTM",
+   "base": "DYDX",
+   "multiplier": 0.1,
+   "price": 0.0547,
+   "turnover24h": 1066174.03322,
+   "volume_contracts_24h": 20152302.2,
+   "notional_check": 110233.09303399999,
+   "open_interest_usdt": 435018.54837000003
+  },
+  {
+   "symbol": "MUUUSDTM",
+   "base": "MUU",
+   "multiplier": 0.1,
+   "price": 11.83,
+   "turnover24h": 1058017.776,
+   "volume_contracts_24h": 87653.2,
+   "notional_check": 103693.7356,
+   "open_interest_usdt": 132766.96800000002
+  },
+  {
+   "symbol": "SKDDUSDTM",
+   "base": "SKDD",
+   "multiplier": 0.1,
+   "price": 8.068,
+   "turnover24h": 1048854.5606,
+   "volume_contracts_24h": 129251.8,
+   "notional_check": 104280.35224,
+   "open_interest_usdt": 11135.188800000002
+  },
+  {
+   "symbol": "PYBOBOUSDTM",
+   "base": "PYBOBO",
+   "multiplier": 1000.0,
+   "price": 0.0003786,
+   "turnover24h": 1011870.3422,
+   "volume_contracts_24h": 2684432000.0,
+   "notional_check": 1016325955.1999999,
+   "open_interest_usdt": 37022.65
+  },
+  {
+   "symbol": "EWYUSDTM",
+   "base": "EWY",
+   "multiplier": 0.01,
+   "price": 126.08,
+   "turnover24h": 1003033.634,
+   "volume_contracts_24h": 7965.82,
+   "notional_check": 10043.305855999999,
+   "open_interest_usdt": 3243961.4727999996
+  },
+  {
+   "symbol": "GPROUSDTM",
+   "base": "GPRO",
+   "multiplier": 1.0,
+   "price": 0.775,
+   "turnover24h": 981660.772,
+   "volume_contracts_24h": 1190402.0,
+   "notional_check": 922561.55,
+   "open_interest_usdt": 100114.5
+  },
+  {
+   "symbol": "ARXUSDTM",
+   "base": "ARX",
+   "multiplier": 10.0,
+   "price": 0.19861,
+   "turnover24h": 964870.9116,
+   "volume_contracts_24h": 4940560.0,
+   "notional_check": 9812446.216,
+   "open_interest_usdt": 694163.9349999999
+  },
+  {
+   "symbol": "FARTCOINUSDTM",
+   "base": "FARTCOIN",
+   "multiplier": 1.0,
+   "price": 0.068,
+   "turnover24h": 945877.3396,
+   "volume_contracts_24h": 13988038.0,
+   "notional_check": 951186.584,
+   "open_interest_usdt": 2082253.84
+  },
+  {
+   "symbol": "FIGHTUSDTM",
+   "base": "FIGHT",
+   "multiplier": 100.0,
+   "price": 0.021065,
+   "turnover24h": 942140.1524,
+   "volume_contracts_24h": 39067600.0,
+   "notional_check": 82295899.4,
+   "open_interest_usdt": 7757853.583199999
+  },
+  {
+   "symbol": "FUSDTM",
+   "base": "F",
+   "multiplier": 100.0,
+   "price": 0.001798,
+   "turnover24h": 934954.1282,
+   "volume_contracts_24h": 528625600.0,
+   "notional_check": 95046882.88,
+   "open_interest_usdt": 75158.0775
+  },
+  {
+   "symbol": "SNXXUSDTM",
+   "base": "SNXX",
+   "multiplier": 0.1,
+   "price": 14.997,
+   "turnover24h": 934548.0092,
+   "volume_contracts_24h": 63973.4,
+   "notional_check": 95940.90798,
+   "open_interest_usdt": 212127.00000000003
+  },
+  {
+   "symbol": "FETUSDTM",
+   "base": "FET",
+   "multiplier": 10.0,
+   "price": 0.0755,
+   "turnover24h": 921025.768,
+   "volume_contracts_24h": 12528260.0,
+   "notional_check": 9458836.299999999,
+   "open_interest_usdt": 3402544.9099999997
+  },
+  {
+   "symbol": "ZHIPUUSDTM",
+   "base": "ZHIPU",
+   "multiplier": 0.01,
+   "price": 45.47,
+   "turnover24h": 913146.6152,
+   "volume_contracts_24h": 18738.1,
+   "notional_check": 8520.21407,
+   "open_interest_usdt": 80930.088
+  },
+  {
+   "symbol": "MINIMAXUSDTM",
+   "base": "MINIMAX",
+   "multiplier": 0.1,
+   "price": 24.46,
+   "turnover24h": 912171.056,
+   "volume_contracts_24h": 33738.0,
+   "notional_check": 82523.148,
+   "open_interest_usdt": 19223.632
+  },
+  {
+   "symbol": "MRNAUSDTM",
+   "base": "MRNA",
+   "multiplier": 0.01,
+   "price": 252.31,
+   "turnover24h": 893724.5486,
+   "volume_contracts_24h": 3616.66,
+   "notional_check": 9125.194846,
+   "open_interest_usdt": 38900.577600000004
+  },
+  {
+   "symbol": "INTCUSDTM",
+   "base": "INTC",
+   "multiplier": 0.01,
+   "price": 57.98,
+   "turnover24h": 863167.9494,
+   "volume_contracts_24h": 14941.46,
+   "notional_check": 8663.058508,
+   "open_interest_usdt": 1916558.6831999999
+  },
+  {
+   "symbol": "GOOGLUSDTM",
+   "base": "GOOGL",
+   "multiplier": 0.01,
+   "price": 285.21,
+   "turnover24h": 861806.8172,
+   "volume_contracts_24h": 3002.26,
+   "notional_check": 8562.745746,
+   "open_interest_usdt": 2786717.7852
+  },
+  {
+   "symbol": "EIGENUSDTM",
+   "base": "EIGEN",
+   "multiplier": 1.0,
+   "price": 0.0667,
+   "turnover24h": 848225.5546,
+   "volume_contracts_24h": 12878756.0,
+   "notional_check": 859013.0251999999,
+   "open_interest_usdt": 544498.1568
+  },
+  {
+   "symbol": "SOXXUSDTM",
+   "base": "SOXX",
+   "multiplier": 0.01,
+   "price": 141.14,
+   "turnover24h": 821251.5308,
+   "volume_contracts_24h": 5831.0,
+   "notional_check": 8229.8734,
+   "open_interest_usdt": 3497.2960000000003
+  },
+  {
+   "symbol": "IRYSUSDTM",
+   "base": "IRYS",
+   "multiplier": 100.0,
+   "price": 0.01307,
+   "turnover24h": 820349.5248,
+   "volume_contracts_24h": 63716400.0,
+   "notional_check": 83277334.8,
+   "open_interest_usdt": 2106010.924
+  },
+  {
+   "symbol": "ALGOUSDTM",
+   "base": "ALGO",
+   "multiplier": 1.0,
+   "price": 0.11937,
+   "turnover24h": 788136.43638,
+   "volume_contracts_24h": 6955984.0,
+   "notional_check": 830335.8100800001,
+   "open_interest_usdt": 3716980.0118400003
+  },
+  {
+   "symbol": "TMFUSDTM",
+   "base": "TMF",
+   "multiplier": 0.1,
+   "price": 27.18,
+   "turnover24h": 784027.634,
+   "volume_contracts_24h": 28780.0,
+   "notional_check": 78224.04,
+   "open_interest_usdt": 3007.1120000000005
+  },
+  {
+   "symbol": "TQQQUSDTM",
+   "base": "TQQQ",
+   "multiplier": 0.01,
+   "price": 53.55,
+   "turnover24h": 782073.7492,
+   "volume_contracts_24h": 14627.44,
+   "notional_check": 7832.99412,
+   "open_interest_usdt": 399530.2844
+  },
+  {
+   "symbol": "UVXYUSDTM",
+   "base": "UVXY",
+   "multiplier": 0.1,
+   "price": 15.82,
+   "turnover24h": 781014.762,
+   "volume_contracts_24h": 49493.0,
+   "notional_check": 78297.926,
+   "open_interest_usdt": 60939.168000000005
+  },
+  {
+   "symbol": "AXTIUSDTM",
+   "base": "AXTI",
+   "multiplier": 0.01,
+   "price": 33.13,
+   "turnover24h": 776751.0504,
+   "volume_contracts_24h": 23483.54,
+   "notional_check": 7780.096802000001,
+   "open_interest_usdt": 246316.2163
+  },
+  {
+   "symbol": "ZHONGJIUSDTM",
+   "base": "ZHONGJI",
+   "multiplier": 0.01,
+   "price": 54.62,
+   "turnover24h": 774371.6096,
+   "volume_contracts_24h": 13946.72,
+   "notional_check": 7617.698463999999,
+   "open_interest_usdt": 72312.3776
+  },
+  {
+   "symbol": "CRVUSDTM",
+   "base": "CRV",
+   "multiplier": 1.0,
+   "price": 0.1375,
+   "turnover24h": 773785.7366,
+   "volume_contracts_24h": 5925950.0,
+   "notional_check": 814818.1250000001,
+   "open_interest_usdt": 2845109.9232
+  },
+  {
+   "symbol": "IRENUSDTM",
+   "base": "IREN",
+   "multiplier": 0.01,
+   "price": 14.28,
+   "turnover24h": 768746.799,
+   "volume_contracts_24h": 54235.08,
+   "notional_check": 7744.769424,
+   "open_interest_usdt": 1476531.705
+  },
+  {
+   "symbol": "ZCSHUSDTM",
+   "base": "ZCSH",
+   "multiplier": 0.1,
+   "price": 25.021,
+   "turnover24h": 768526.3514,
+   "volume_contracts_24h": 33288.6,
+   "notional_check": 83291.40606000001,
+   "open_interest_usdt": 3306.996
+  },
+  {
+   "symbol": "BASUSDTM",
+   "base": "BAS",
+   "multiplier": 10.0,
+   "price": 0.010877,
+   "turnover24h": 764098.3547,
+   "volume_contracts_24h": 73817240.0,
+   "notional_check": 8029101.1948,
+   "open_interest_usdt": 157628.40047999998
+  },
+  {
+   "symbol": "SKHYUSDTM",
+   "base": "SKHY",
+   "multiplier": 0.01,
+   "price": 118.79,
+   "turnover24h": 762689.1838,
+   "volume_contracts_24h": 6455.68,
+   "notional_check": 7668.702272000001,
+   "open_interest_usdt": 341558.766
+  },
+  {
+   "symbol": "PANWUSDTM",
+   "base": "PANW",
+   "multiplier": 0.01,
+   "price": 524.86,
+   "turnover24h": 762257.847,
+   "volume_contracts_24h": 1495.46,
+   "notional_check": 7849.071356,
+   "open_interest_usdt": 11755.3228
+  },
+  {
+   "symbol": "AAOIUSDTM",
+   "base": "AAOI",
+   "multiplier": 0.01,
+   "price": 31.08,
+   "turnover24h": 748635.3894,
+   "volume_contracts_24h": 23950.86,
+   "notional_check": 7443.927288,
+   "open_interest_usdt": 119688.37759999999
+  },
+  {
+   "symbol": "IONQUSDTM",
+   "base": "IONQ",
+   "multiplier": 0.1,
+   "price": 32.64,
+   "turnover24h": 738468.494,
+   "volume_contracts_24h": 22908.2,
+   "notional_check": 74772.36480000001,
+   "open_interest_usdt": 45148.420000000006
+  },
+  {
+   "symbol": "PURRUSDTM",
+   "base": "PURR",
+   "multiplier": 0.1,
+   "price": 7.505,
+   "turnover24h": 729262.2552,
+   "volume_contracts_24h": 94296.4,
+   "notional_check": 70769.4482,
+   "open_interest_usdt": 6455.9264
+  },
+  {
+   "symbol": "PENGUUSDTM",
+   "base": "PENGU",
+   "multiplier": 10.0,
+   "price": 0.00362,
+   "turnover24h": 724123.58348,
+   "volume_contracts_24h": 212346380.0,
+   "notional_check": 7686938.956,
+   "open_interest_usdt": 1321781.74056
+  },
+  {
+   "symbol": "NETUSDTM",
+   "base": "NET",
+   "multiplier": 0.01,
+   "price": 408.26,
+   "turnover24h": 719772.4216,
+   "volume_contracts_24h": 1803.34,
+   "notional_check": 7362.315884,
+   "open_interest_usdt": 7868.582800000001
+  },
+  {
+   "symbol": "APPUSDTM",
+   "base": "APP",
+   "multiplier": 0.01,
+   "price": 494.09,
+   "turnover24h": 715838.6552,
+   "volume_contracts_24h": 1443.52,
+   "notional_check": 7132.287968,
+   "open_interest_usdt": 10746.4044
+  },
+  {
+   "symbol": "INTWUSDTM",
+   "base": "INTW",
+   "multiplier": 0.1,
+   "price": 5.083,
+   "turnover24h": 712343.6924,
+   "volume_contracts_24h": 141199.8,
+   "notional_check": 71771.85834,
+   "open_interest_usdt": 34176.208
+  },
+  {
+   "symbol": "DJTUSDTM",
+   "base": "DJT",
+   "multiplier": 1.0,
+   "price": 1.825,
+   "turnover24h": 710656.91,
+   "volume_contracts_24h": 387014.0,
+   "notional_check": 706300.5499999999,
+   "open_interest_usdt": 2994.6400000000003
+  },
+  {
+   "symbol": "AVGOUSDTM",
+   "base": "AVGO",
+   "multiplier": 0.01,
+   "price": 403.0,
+   "turnover24h": 707449.687,
+   "volume_contracts_24h": 1761.94,
+   "notional_check": 7100.618200000001,
+   "open_interest_usdt": 309808.4778
+  },
+  {
+   "symbol": "PENGUSDTM",
+   "base": "PENG",
+   "multiplier": 0.01,
+   "price": 38.36,
+   "turnover24h": 702317.746,
+   "volume_contracts_24h": 18337.98,
+   "notional_check": 7034.449127999999,
+   "open_interest_usdt": 9265.3672
+  },
+  {
+   "symbol": "SOONUSDTM",
+   "base": "SOON",
+   "multiplier": 1.0,
+   "price": 0.18033,
+   "turnover24h": 681890.71878,
+   "volume_contracts_24h": 3826712.0,
+   "notional_check": 690070.9749599999,
+   "open_interest_usdt": 1360955.45404
+  },
+  {
+   "symbol": "BANKUSDTM",
+   "base": "BANK",
+   "multiplier": 10.0,
+   "price": 0.01709,
+   "turnover24h": 674068.19,
+   "volume_contracts_24h": 34773900.0,
+   "notional_check": 5942859.510000001,
+   "open_interest_usdt": 283118.08
+  },
+  {
+   "symbol": "TSLLUSDTM",
+   "base": "TSLL",
+   "multiplier": 0.1,
+   "price": 9.448,
+   "turnover24h": 667558.9728,
+   "volume_contracts_24h": 70884.4,
+   "notional_check": 66971.58112,
+   "open_interest_usdt": 11171.04
+  },
+  {
+   "symbol": "MVLLUSDTM",
+   "base": "MVLL",
+   "multiplier": 0.01,
+   "price": 9.73,
+   "turnover24h": 662769.2164,
+   "volume_contracts_24h": 68656.76,
+   "notional_check": 6680.302748,
+   "open_interest_usdt": 251719.42320000002
+  },
+  {
+   "symbol": "HOODUSDTM",
+   "base": "HOOD",
+   "multiplier": 0.01,
+   "price": 72.48,
+   "turnover24h": 660563.5438,
+   "volume_contracts_24h": 9072.34,
+   "notional_check": 6575.632032,
+   "open_interest_usdt": 401083.9893000001
+  },
+  {
+   "symbol": "COINUSDTM",
+   "base": "COIN",
+   "multiplier": 0.01,
+   "price": 97.63,
+   "turnover24h": 656605.6606,
+   "volume_contracts_24h": 6771.72,
+   "notional_check": 6611.230236,
+   "open_interest_usdt": 1372862.1997
+  },
+  {
+   "symbol": "OPENAIUSDTM",
+   "base": "OPENAI",
+   "multiplier": 0.001,
+   "price": 1411.87,
+   "turnover24h": 648661.77574,
+   "volume_contracts_24h": 450.472,
+   "notional_check": 636.0079026399999,
+   "open_interest_usdt": 59697.78584
+  },
+  {
+   "symbol": "AMDLUSDTM",
+   "base": "AMDL",
+   "multiplier": 0.1,
+   "price": 36.642,
+   "turnover24h": 647179.7098,
+   "volume_contracts_24h": 17806.4,
+   "notional_check": 65246.21088000002,
+   "open_interest_usdt": 3724.2512000000006
+  },
+  {
+   "symbol": "SECZUSDTM",
+   "base": "SECZ",
+   "multiplier": 0.1,
+   "price": 5.265,
+   "turnover24h": 646748.2702,
+   "volume_contracts_24h": 119498.4,
+   "notional_check": 62915.9076,
+   "open_interest_usdt": 14479.4544
+  },
+  {
+   "symbol": "TSMUSDTM",
+   "base": "TSM",
+   "multiplier": 0.01,
+   "price": 349.7,
+   "turnover24h": 645595.4034,
+   "volume_contracts_24h": 1862.9,
+   "notional_check": 6514.5613,
+   "open_interest_usdt": 177326.3739
+  },
+  {
+   "symbol": "NBISUSDTM",
+   "base": "NBIS",
+   "multiplier": 0.01,
+   "price": 92.07,
+   "turnover24h": 644403.0294,
+   "volume_contracts_24h": 6971.68,
+   "notional_check": 6418.825776,
+   "open_interest_usdt": 151522.36109999998
+  },
+  {
+   "symbol": "ORCLUSDTM",
+   "base": "ORCL",
+   "multiplier": 0.01,
+   "price": 116.13,
+   "turnover24h": 641052.1396,
+   "volume_contracts_24h": 5519.22,
+   "notional_check": 6409.4701860000005,
+   "open_interest_usdt": 191013.525
+  },
+  {
+   "symbol": "KSTRUSDTM",
+   "base": "KSTR",
+   "multiplier": 0.1,
+   "price": 17.4,
+   "turnover24h": 640865.786,
+   "volume_contracts_24h": 36953.6,
+   "notional_check": 64299.263999999996,
+   "open_interest_usdt": 130951.05600000001
+  },
+  {
+   "symbol": "KIOXIAUSDTM",
+   "base": "KIOXIA",
+   "multiplier": 0.01,
+   "price": 56.11,
+   "turnover24h": 640570.585,
+   "volume_contracts_24h": 11887.86,
+   "notional_check": 6670.278246,
+   "open_interest_usdt": 126916.3312
+  },
+  {
+   "symbol": "MRVLUSDTM",
+   "base": "MRVL",
+   "multiplier": 0.01,
+   "price": 160.56,
+   "turnover24h": 638829.5068,
+   "volume_contracts_24h": 3990.2,
+   "notional_check": 6406.665120000001,
+   "open_interest_usdt": 181487.75040000002
+  },
+  {
+   "symbol": "FWDIUSDTM",
+   "base": "FWDI",
+   "multiplier": 0.1,
+   "price": 2.592,
+   "turnover24h": 632850.6592,
+   "volume_contracts_24h": 245704.0,
+   "notional_check": 63686.476800000004,
+   "open_interest_usdt": 6032.556
+  },
+  {
+   "symbol": "SKUUUSDTM",
+   "base": "SKUU",
+   "multiplier": 0.1,
+   "price": 9.21,
+   "turnover24h": 626661.942,
+   "volume_contracts_24h": 68186.8,
+   "notional_check": 62800.04280000001,
+   "open_interest_usdt": 5526.000000000001
+  },
+  {
+   "symbol": "USDEXUSDTM",
+   "base": "USDEX",
+   "multiplier": 0.1,
+   "price": 4.781,
+   "turnover24h": 622850.5146,
+   "volume_contracts_24h": 132024.2,
+   "notional_check": 63120.77002,
+   "open_interest_usdt": 47014.963200000006
+  },
+  {
+   "symbol": "RDWUSDTM",
+   "base": "RDW",
+   "multiplier": 0.1,
+   "price": 6.16,
+   "turnover24h": 621236.19,
+   "volume_contracts_24h": 100359.6,
+   "notional_check": 61821.513600000006,
+   "open_interest_usdt": 36203.552
+  },
+  {
+   "symbol": "BMNRUSDTM",
+   "base": "BMNR",
+   "multiplier": 0.1,
+   "price": 13.11,
+   "turnover24h": 619559.364,
+   "volume_contracts_24h": 47514.6,
+   "notional_check": 62291.6406,
+   "open_interest_usdt": 845874.8600000001
+  },
+  {
+   "symbol": "ONDOUSDTM",
+   "base": "ONDO",
+   "multiplier": 10.0,
+   "price": 0.1457,
+   "turnover24h": 612588.024,
+   "volume_contracts_24h": 4204620.0,
+   "notional_check": 6126131.34,
+   "open_interest_usdt": 3625594.429
+  },
+  {
+   "symbol": "CPUSDTM",
+   "base": "CP",
+   "multiplier": 100.0,
+   "price": 0.00445,
+   "turnover24h": 611728.124,
+   "volume_contracts_24h": 142910600.0,
+   "notional_check": 63595217.0,
+   "open_interest_usdt": 40762.0
+  },
+  {
+   "symbol": "CSOPSKHYNIX2LUSDTM",
+   "base": "CSOPSKHYNIX2L",
+   "multiplier": 1.0,
+   "price": 1.574,
+   "turnover24h": 611391.382,
+   "volume_contracts_24h": 385366.0,
+   "notional_check": 606566.084,
+   "open_interest_usdt": 2562.472
+  },
+  {
+   "symbol": "JNJUSDTM",
+   "base": "JNJ",
+   "multiplier": 0.01,
+   "price": 259.75,
+   "turnover24h": 606047.4536,
+   "volume_contracts_24h": 2333.14,
+   "notional_check": 6060.33115,
+   "open_interest_usdt": 5960.8044
+  },
+  {
+   "symbol": "CRWVUSDTM",
+   "base": "CRWV",
+   "multiplier": 0.01,
+   "price": 56.89,
+   "turnover24h": 601536.434,
+   "volume_contracts_24h": 10517.58,
+   "notional_check": 5983.451262,
+   "open_interest_usdt": 792845.6562
+  },
+  {
+   "symbol": "MPUSDTM",
+   "base": "MP",
+   "multiplier": 0.01,
+   "price": 43.21,
+   "turnover24h": 600212.6924,
+   "volume_contracts_24h": 13981.98,
+   "notional_check": 6041.613557999999,
+   "open_interest_usdt": 11350.565400000001
+  },
+  {
+   "symbol": "ALPINEUSDTM",
+   "base": "ALPINE",
+   "multiplier": 1.0,
+   "price": 0.2034,
+   "turnover24h": 598700.0812,
+   "volume_contracts_24h": 2991474.0,
+   "notional_check": 608465.8116,
+   "open_interest_usdt": 132623.2576
+  },
+  {
+   "symbol": "VRTUSDTM",
+   "base": "VRT",
+   "multiplier": 0.01,
+   "price": 184.29,
+   "turnover24h": 597150.0498,
+   "volume_contracts_24h": 3227.74,
+   "notional_check": 5948.402046,
+   "open_interest_usdt": 37088.304000000004
+  },
+  {
+   "symbol": "GDXUSDTM",
+   "base": "GDX",
+   "multiplier": 0.01,
+   "price": 75.74,
+   "turnover24h": 595007.4468,
+   "volume_contracts_24h": 7827.8,
+   "notional_check": 5928.77572,
+   "open_interest_usdt": 4359.5944
+  },
+  {
+   "symbol": "NIOUSDTM",
+   "base": "NIO",
+   "multiplier": 1.0,
+   "price": 2.563,
+   "turnover24h": 593795.004,
+   "volume_contracts_24h": 231596.0,
+   "notional_check": 593580.5480000001,
+   "open_interest_usdt": 16922.226
+  },
+  {
+   "symbol": "ONDSUSDTM",
+   "base": "ONDS",
+   "multiplier": 0.1,
+   "price": 5.001,
+   "turnover24h": 593338.067,
+   "volume_contracts_24h": 118729.2,
+   "notional_check": 59376.47292000001,
+   "open_interest_usdt": 82327.56480000001
+  },
+  {
+   "symbol": "WENUSDTM",
+   "base": "WEN",
+   "multiplier": 0.1,
+   "price": 9.892,
+   "turnover24h": 592902.086,
+   "volume_contracts_24h": 60970.6,
+   "notional_check": 60312.11752,
+   "open_interest_usdt": 15710.645600000002
+  },
+  {
+   "symbol": "BACUSDTM",
+   "base": "BAC",
+   "multiplier": 0.1,
+   "price": 47.06,
+   "turnover24h": 592821.21,
+   "volume_contracts_24h": 12548.0,
+   "notional_check": 59050.88800000001,
+   "open_interest_usdt": 12555.2
+  },
+  {
+   "symbol": "DRAMUSDTM",
+   "base": "DRAM",
+   "multiplier": 0.01,
+   "price": 38.63,
+   "turnover24h": 589721.8532,
+   "volume_contracts_24h": 15143.8,
+   "notional_check": 5850.04994,
+   "open_interest_usdt": 505856.33280000003
+  },
+  {
+   "symbol": "COHRUSDTM",
+   "base": "COHR",
+   "multiplier": 0.01,
+   "price": 250.0,
+   "turnover24h": 588429.452,
+   "volume_contracts_24h": 2354.9,
+   "notional_check": 5887.250000000001,
+   "open_interest_usdt": 90649.538
+  },
+  {
+   "symbol": "INITUSDTM",
+   "base": "INIT",
+   "multiplier": 1.0,
+   "price": 0.17833,
+   "turnover24h": 588055.76392,
+   "volume_contracts_24h": 3426740.0,
+   "notional_check": 611090.5442,
+   "open_interest_usdt": 693836.7341799999
+  },
+  {
+   "symbol": "USDCUSDTM",
+   "base": "USDC",
+   "multiplier": 1.0,
+   "price": 0.9987,
+   "turnover24h": 587235.0676,
+   "volume_contracts_24h": 587934.0,
+   "notional_check": 587169.6858,
+   "open_interest_usdt": 969860.6318399999
+  },
+  {
+   "symbol": "MARAUSDTM",
+   "base": "MARA",
+   "multiplier": 0.1,
+   "price": 4.755,
+   "turnover24h": 586774.4144,
+   "volume_contracts_24h": 122490.4,
+   "notional_check": 58244.1852,
+   "open_interest_usdt": 49123.998
+  },
+  {
+   "symbol": "SHAZUSDTM",
+   "base": "SHAZ",
+   "multiplier": 0.01,
+   "price": 30.58,
+   "turnover24h": 585601.8166,
+   "volume_contracts_24h": 19019.6,
+   "notional_check": 5816.193679999999,
+   "open_interest_usdt": 28236.5392
+  },
+  {
+   "symbol": "ASMLUSDTM",
+   "base": "ASML",
+   "multiplier": 0.001,
+   "price": 1384.1,
+   "turnover24h": 584844.66018,
+   "volume_contracts_24h": 423.022,
+   "notional_check": 585.5047502,
+   "open_interest_usdt": 175586.04683
+  },
+  {
+   "symbol": "SNOWUSDTM",
+   "base": "SNOW",
+   "multiplier": 0.01,
+   "price": 305.82,
+   "turnover24h": 581593.8598,
+   "volume_contracts_24h": 1914.7,
+   "notional_check": 5855.535540000001,
+   "open_interest_usdt": 24811.5328
+  },
+  {
+   "symbol": "APLDUSDTM",
+   "base": "APLD",
+   "multiplier": 0.01,
+   "price": 11.8,
+   "turnover24h": 577843.8028,
+   "volume_contracts_24h": 48851.44,
+   "notional_check": 5764.4699200000005,
+   "open_interest_usdt": 48931.764
+  },
+  {
+   "symbol": "BNCUSDTM",
+   "base": "BNC",
+   "multiplier": 1.0,
+   "price": 2.79,
+   "turnover24h": 576822.52,
+   "volume_contracts_24h": 204436.0,
+   "notional_check": 570376.4400000001,
+   "open_interest_usdt": 6667.295999999999
+  },
+  {
+   "symbol": "INFQUSDTM",
+   "base": "INFQ",
+   "multiplier": 0.1,
+   "price": 9.1,
+   "turnover24h": 571975.122,
+   "volume_contracts_24h": 62785.8,
+   "notional_check": 57135.07800000001,
+   "open_interest_usdt": 3386.025
+  },
+  {
+   "symbol": "FRHCUSDTM",
+   "base": "FRHC",
+   "multiplier": 0.01,
+   "price": 176.54,
+   "turnover24h": 571835.3884,
+   "volume_contracts_24h": 3166.36,
+   "notional_check": 5589.891944,
+   "open_interest_usdt": 14291.794
+  },
+  {
+   "symbol": "TTWOUSDTM",
+   "base": "TTWO",
+   "multiplier": 0.01,
+   "price": 208.43,
+   "turnover24h": 571808.0754,
+   "volume_contracts_24h": 2737.54,
+   "notional_check": 5705.854622,
+   "open_interest_usdt": 93015.1056
+  },
+  {
+   "symbol": "TENCENTUSDTM",
+   "base": "TENCENT",
+   "multiplier": 0.01,
+   "price": 45.07,
+   "turnover24h": 571063.8198,
+   "volume_contracts_24h": 12783.86,
+   "notional_check": 5761.685702000001,
+   "open_interest_usdt": 12711.424
+  },
+  {
+   "symbol": "TZAUSDTM",
+   "base": "TZA",
+   "multiplier": 0.1,
+   "price": 51.579,
+   "turnover24h": 570687.6516,
+   "volume_contracts_24h": 11085.6,
+   "notional_check": 57178.41624000001,
+   "open_interest_usdt": 1317.8368
+  },
+  {
+   "symbol": "NATGASUSDTM",
+   "base": "NATGAS",
+   "multiplier": 1.0,
+   "price": 2.737,
+   "turnover24h": 566835.262,
+   "volume_contracts_24h": 204344.0,
+   "notional_check": 559289.528,
+   "open_interest_usdt": 155245.332
+  },
+  {
+   "symbol": "GMEUSDTM",
+   "base": "GME",
+   "multiplier": 0.1,
+   "price": 21.09,
+   "turnover24h": 565190.966,
+   "volume_contracts_24h": 26555.0,
+   "notional_check": 56004.495,
+   "open_interest_usdt": 26925.888000000003
+  },
+  {
+   "symbol": "URNMUSDTM",
+   "base": "URNM",
+   "multiplier": 0.01,
+   "price": 36.93,
+   "turnover24h": 563511.9972,
+   "volume_contracts_24h": 15064.98,
+   "notional_check": 5563.497114,
+   "open_interest_usdt": 20938.076
+  },
+  {
+   "symbol": "OKLOUSDTM",
+   "base": "OKLO",
+   "multiplier": 0.01,
+   "price": 20.26,
+   "turnover24h": 563500.998,
+   "volume_contracts_24h": 27598.4,
+   "notional_check": 5591.435840000001,
+   "open_interest_usdt": 105013.5998
+  },
+  {
+   "symbol": "TWSTUSDTM",
+   "base": "TWST",
+   "multiplier": 0.01,
+   "price": 125.84,
+   "turnover24h": 562762.8186,
+   "volume_contracts_24h": 4532.28,
+   "notional_check": 5703.421152,
+   "open_interest_usdt": 3151.0
+  },
+  {
+   "symbol": "BOTUSDTM",
+   "base": "BOT",
+   "multiplier": 0.1,
+   "price": 23.34,
+   "turnover24h": 558514.624,
+   "volume_contracts_24h": 24147.8,
+   "notional_check": 56360.965200000006,
+   "open_interest_usdt": 9698.512
+  },
+  {
+   "symbol": "POPMARTUSDTM",
+   "base": "POPMART",
+   "multiplier": 0.1,
+   "price": 18.23,
+   "turnover24h": 556248.97,
+   "volume_contracts_24h": 30924.6,
+   "notional_check": 56375.5458,
+   "open_interest_usdt": 14505.1
+  },
+  {
+   "symbol": "SMHUSDTM",
+   "base": "SMH",
+   "multiplier": 0.01,
+   "price": 447.62,
+   "turnover24h": 555183.4634,
+   "volume_contracts_24h": 1250.04,
+   "notional_check": 5595.429048,
+   "open_interest_usdt": 10675.496000000001
+  },
+  {
+   "symbol": "MEITUANUSDTM",
+   "base": "MEITUAN",
+   "multiplier": 0.1,
+   "price": 8.854,
+   "turnover24h": 551877.5286,
+   "volume_contracts_24h": 62546.2,
+   "notional_check": 55378.405479999994,
+   "open_interest_usdt": 8976.708400000001
+  },
+  {
+   "symbol": "AMZNUSDTM",
+   "base": "AMZN",
+   "multiplier": 0.01,
+   "price": 274.5,
+   "turnover24h": 550029.834,
+   "volume_contracts_24h": 2005.74,
+   "notional_check": 5505.7563,
+   "open_interest_usdt": 425499.5376
+  },
+  {
+   "symbol": "AGPUUSDTM",
+   "base": "AGPU",
+   "multiplier": 0.1,
+   "price": 6.09,
+   "turnover24h": 549567.4244,
+   "volume_contracts_24h": 90208.4,
+   "notional_check": 54936.9156,
+   "open_interest_usdt": 11461.706
+  },
+  {
+   "symbol": "CSOPSAMSUNG2LUSDTM",
+   "base": "CSOPSAMSUNG2L",
+   "multiplier": 0.1,
+   "price": 3.727,
+   "turnover24h": 549175.7074,
+   "volume_contracts_24h": 146624.0,
+   "notional_check": 54646.764800000004,
+   "open_interest_usdt": 836.7056
+  },
+  {
+   "symbol": "TEMUSDTM",
+   "base": "TEM",
+   "multiplier": 0.01,
+   "price": 65.46,
+   "turnover24h": 548656.7234,
+   "volume_contracts_24h": 8403.64,
+   "notional_check": 5501.022744,
+   "open_interest_usdt": 12072.96
+  },
+  {
+   "symbol": "GEVUSDTM",
+   "base": "GEV",
+   "multiplier": 0.001,
+   "price": 814.06,
+   "turnover24h": 542068.49488,
+   "volume_contracts_24h": 666.816,
+   "notional_check": 542.82823296,
+   "open_interest_usdt": 8810.2072
+  },
+  {
+   "symbol": "AMDUSDTM",
+   "base": "AMD",
+   "multiplier": 0.01,
+   "price": 480.95,
+   "turnover24h": 541473.8606,
+   "volume_contracts_24h": 1129.02,
+   "notional_check": 5430.0216900000005,
+   "open_interest_usdt": 741032.0112000001
+  },
+  {
+   "symbol": "AMCUSDTM",
+   "base": "AMC",
+   "multiplier": 1.0,
+   "price": 3.791,
+   "turnover24h": 536009.42,
+   "volume_contracts_24h": 141654.0,
+   "notional_check": 537010.314,
+   "open_interest_usdt": 20737.548
+  },
+  {
+   "symbol": "QNTXUSDTM",
+   "base": "QNTX",
+   "multiplier": 0.01,
+   "price": 58.71,
+   "turnover24h": 532911.7314,
+   "volume_contracts_24h": 9023.32,
+   "notional_check": 5297.5911719999995,
+   "open_interest_usdt": 20307.627600000003
+  },
+  {
+   "symbol": "ASTSUSDTM",
+   "base": "ASTS",
+   "multiplier": 0.01,
+   "price": 26.51,
+   "turnover24h": 530394.3896,
+   "volume_contracts_24h": 19955.2,
+   "notional_check": 5290.123520000001,
+   "open_interest_usdt": 56483.103599999995
+  },
+  {
+   "symbol": "LYTEUSDTM",
+   "base": "LYTE",
+   "multiplier": 0.1,
+   "price": 14.64,
+   "turnover24h": 529840.026,
+   "volume_contracts_24h": 36108.2,
+   "notional_check": 52862.4048,
+   "open_interest_usdt": 17528.28
+  },
+  {
+   "symbol": "RIVNUSDTM",
+   "base": "RIVN",
+   "multiplier": 0.1,
+   "price": 12.86,
+   "turnover24h": 527910.934,
+   "volume_contracts_24h": 41069.4,
+   "notional_check": 52815.248400000004,
+   "open_interest_usdt": 45484.512
+  },
+  {
+   "symbol": "HYUNDAIUSDTM",
+   "base": "HYUNDAI",
+   "multiplier": 0.01,
+   "price": 237.6,
+   "turnover24h": 525215.1198,
+   "volume_contracts_24h": 2212.56,
+   "notional_check": 5257.04256,
+   "open_interest_usdt": 140800.98500000002
+  },
+  {
+   "symbol": "BWETUSDTM",
+   "base": "BWET",
+   "multiplier": 0.001,
+   "price": 760.99,
+   "turnover24h": 524015.70978,
+   "volume_contracts_24h": 691.372,
+   "notional_check": 526.12717828,
+   "open_interest_usdt": 24847.08688
+  },
+  {
+   "symbol": "HIMSUSDTM",
+   "base": "HIMS",
+   "multiplier": 0.01,
+   "price": 12.59,
+   "turnover24h": 523989.3046,
+   "volume_contracts_24h": 41366.94,
+   "notional_check": 5208.097746,
+   "open_interest_usdt": 50378.715399999994
+  },
+  {
+   "symbol": "PAYPUSDTM",
+   "base": "PAYP",
+   "multiplier": 0.01,
+   "price": 14.2,
+   "turnover24h": 521983.565,
+   "volume_contracts_24h": 35949.78,
+   "notional_check": 5104.868759999999,
+   "open_interest_usdt": 15790.604100000002
+  },
+  {
+   "symbol": "LUNRUSDTM",
+   "base": "LUNR",
+   "multiplier": 0.1,
+   "price": 9.35,
+   "turnover24h": 520952.43,
+   "volume_contracts_24h": 55119.4,
+   "notional_check": 51536.639,
+   "open_interest_usdt": 12605.763
+  },
+  {
+   "symbol": "BSPUSDTM",
+   "base": "BSP",
+   "multiplier": 0.1,
+   "price": 42.7,
+   "turnover24h": 518395.506,
+   "volume_contracts_24h": 12171.0,
+   "notional_check": 51970.17000000001,
+   "open_interest_usdt": 23396.472
+  },
+  {
+   "symbol": "SHOPUSDTM",
+   "base": "SHOP",
+   "multiplier": 0.01,
+   "price": 177.78,
+   "turnover24h": 516118.4792,
+   "volume_contracts_24h": 2919.18,
+   "notional_check": 5189.718204,
+   "open_interest_usdt": 11676.0499
+  },
+  {
+   "symbol": "RUMUSDTM",
+   "base": "RUM",
+   "multiplier": 1.0,
+   "price": 3.958,
+   "turnover24h": 515939.528,
+   "volume_contracts_24h": 129742.0,
+   "notional_check": 513518.836,
+   "open_interest_usdt": 2656.4159999999997
+  },
+  {
+   "symbol": "STXXUSDTM",
+   "base": "STXX",
+   "multiplier": 0.01,
+   "price": 612.12,
+   "turnover24h": 515236.1658,
+   "volume_contracts_24h": 850.0,
+   "notional_check": 5203.02,
+   "open_interest_usdt": 41747.452000000005
+  },
+  {
+   "symbol": "BBXUSDTM",
+   "base": "BBX",
+   "multiplier": 0.1,
+   "price": 13.241,
+   "turnover24h": 511370.8772,
+   "volume_contracts_24h": 39042.4,
+   "notional_check": 51696.041840000005,
+   "open_interest_usdt": 12895.473500000002
+  },
+  {
+   "symbol": "NOWUSDTM",
+   "base": "NOW",
+   "multiplier": 0.01,
+   "price": 81.35,
+   "turnover24h": 507281.0372,
+   "volume_contracts_24h": 6303.78,
+   "notional_check": 5128.125029999999,
+   "open_interest_usdt": 154770.429
+  },
+  {
+   "symbol": "GALAUSDTM",
+   "base": "GALA",
+   "multiplier": 1.0,
+   "price": 0.000829,
+   "turnover24h": 506892.188798,
+   "volume_contracts_24h": 622652802.0,
+   "notional_check": 516179.172858,
+   "open_interest_usdt": 664586.191625
+  },
+  {
+   "symbol": "DELLUSDTM",
+   "base": "DELL",
+   "multiplier": 0.01,
+   "price": 360.14,
+   "turnover24h": 505133.4378,
+   "volume_contracts_24h": 1408.36,
+   "notional_check": 5072.067703999999,
+   "open_interest_usdt": 161351.55870000002
+  },
+  {
+   "symbol": "IWMUSDTM",
+   "base": "IWM",
+   "multiplier": 0.01,
+   "price": 263.65,
+   "turnover24h": 505111.2536,
+   "volume_contracts_24h": 1889.38,
+   "notional_check": 4981.35037,
+   "open_interest_usdt": 32680.800000000003
+  },
+  {
+   "symbol": "LITEUSDTM",
+   "base": "LITE",
+   "multiplier": 0.001,
+   "price": 632.39,
+   "turnover24h": 502510.57606,
+   "volume_contracts_24h": 798.996,
+   "notional_check": 505.27708044,
+   "open_interest_usdt": 156608.68704
+  },
+  {
+   "symbol": "DKNGUSDTM",
+   "base": "DKNG",
+   "multiplier": 0.01,
+   "price": 17.95,
+   "turnover24h": 500447.9112,
+   "volume_contracts_24h": 27965.74,
+   "notional_check": 5019.850329999999,
+   "open_interest_usdt": 10953.595200000002
+  },
+  {
+   "symbol": "KGENUSDTM",
+   "base": "KGEN",
+   "multiplier": 10.0,
+   "price": 0.06789,
+   "turnover24h": 498449.5116,
+   "volume_contracts_24h": 7970880.0,
+   "notional_check": 5411430.432,
+   "open_interest_usdt": 770884.5599999999
+  },
+  {
+   "symbol": "SHIBUSDTM",
+   "base": "SHIB",
+   "multiplier": 100000.0,
+   "price": 3.074e-06,
+   "turnover24h": 498205.2412,
+   "volume_contracts_24h": 162752800000.0,
+   "notional_check": 50030210720.0,
+   "open_interest_usdt": 1946219.7946000001
+  },
+  {
+   "symbol": "RDDTUSDTM",
+   "base": "RDDT",
+   "multiplier": 0.01,
+   "price": 107.61,
+   "turnover24h": 496600.6578,
+   "volume_contracts_24h": 4576.18,
+   "notional_check": 4924.4272980000005,
+   "open_interest_usdt": 55170.92480000001
+  },
+  {
+   "symbol": "UBERUSDTM",
+   "base": "UBER",
+   "multiplier": 0.01,
+   "price": 59.18,
+   "turnover24h": 496349.3122,
+   "volume_contracts_24h": 8317.46,
+   "notional_check": 4922.272828,
+   "open_interest_usdt": 68953.9824
+  },
+  {
+   "symbol": "FLNCUSDTM",
+   "base": "FLNC",
+   "multiplier": 0.01,
+   "price": 6.224,
+   "turnover24h": 494048.19428,
+   "volume_contracts_24h": 79009.72,
+   "notional_check": 4917.564972800001,
+   "open_interest_usdt": 50213.06316
+  },
+  {
+   "symbol": "0GUSDTM",
+   "base": "0G",
+   "multiplier": 1.0,
+   "price": 0.07076,
+   "turnover24h": 493699.4599,
+   "volume_contracts_24h": 7290070.0,
+   "notional_check": 515845.3532,
+   "open_interest_usdt": 700001.38949
+  },
+  {
+   "symbol": "KUAISHOUUSDTM",
+   "base": "KUAISHOU",
+   "multiplier": 1.0,
+   "price": 2.843,
+   "turnover24h": 492154.134,
+   "volume_contracts_24h": 173376.0,
+   "notional_check": 492907.968,
+   "open_interest_usdt": 5615.28
+  },
+  {
+   "symbol": "SOFIUSDTM",
+   "base": "SOFI",
+   "multiplier": 0.1,
+   "price": 12.79,
+   "turnover24h": 490307.716,
+   "volume_contracts_24h": 38094.4,
+   "notional_check": 48722.7376,
+   "open_interest_usdt": 12563.136
+  },
+  {
+   "symbol": "NVDLUSDTM",
+   "base": "NVDL",
+   "multiplier": 0.1,
+   "price": 11.17,
+   "turnover24h": 487196.0084,
+   "volume_contracts_24h": 43361.6,
+   "notional_check": 48434.9072,
+   "open_interest_usdt": 53595.7956
+  },
+  {
+   "symbol": "BABAUSDTM",
+   "base": "BABA",
+   "multiplier": 0.01,
+   "price": 83.22,
+   "turnover24h": 487118.5102,
+   "volume_contracts_24h": 5889.06,
+   "notional_check": 4900.875732,
+   "open_interest_usdt": 174638.68260000003
+  },
+  {
+   "symbol": "PDDUSDTM",
+   "base": "PDD",
+   "multiplier": 0.01,
+   "price": 89.02,
+   "turnover24h": 486331.1514,
+   "volume_contracts_24h": 5481.28,
+   "notional_check": 4879.435455999999,
+   "open_interest_usdt": 11242.3248
+  },
+  {
+   "symbol": "BRKBUSDTM",
+   "base": "BRKB",
+   "multiplier": 0.01,
+   "price": 586.4,
+   "turnover24h": 486015.7452,
+   "volume_contracts_24h": 824.2,
+   "notional_check": 4833.1088,
+   "open_interest_usdt": 40012.90740000001
+  },
+  {
+   "symbol": "VUSDTM",
+   "base": "V",
+   "multiplier": 0.01,
+   "price": 441.4,
+   "turnover24h": 484895.7004,
+   "volume_contracts_24h": 1087.22,
+   "notional_check": 4798.98908,
+   "open_interest_usdt": 55919.184
+  },
+  {
+   "symbol": "GLWUSDTM",
+   "base": "GLW",
+   "multiplier": 0.01,
+   "price": 107.56,
+   "turnover24h": 481664.4988,
+   "volume_contracts_24h": 4531.32,
+   "notional_check": 4873.8877919999995,
+   "open_interest_usdt": 124338.81880000001
+  },
+  {
+   "symbol": "WDCUSDTM",
+   "base": "WDC",
+   "multiplier": 0.01,
+   "price": 355.27,
+   "turnover24h": 481245.6568,
+   "volume_contracts_24h": 1358.9,
+   "notional_check": 4827.76403,
+   "open_interest_usdt": 150930.5204
+  },
+  {
+   "symbol": "XBIUSDTM",
+   "base": "XBI",
+   "multiplier": 0.01,
+   "price": 156.19,
+   "turnover24h": 479594.8438,
+   "volume_contracts_24h": 3087.32,
+   "notional_check": 4822.085108,
+   "open_interest_usdt": 3352.9788000000003
+  },
+  {
+   "symbol": "CRDOUSDTM",
+   "base": "CRDO",
+   "multiplier": 0.01,
+   "price": 90.85,
+   "turnover24h": 479089.8982,
+   "volume_contracts_24h": 5280.98,
+   "notional_check": 4797.770329999999,
+   "open_interest_usdt": 148043.8656
+  },
+  {
+   "symbol": "REUSDTM",
+   "base": "RE",
+   "multiplier": 10.0,
+   "price": 0.14617,
+   "turnover24h": 476954.5516,
+   "volume_contracts_24h": 3462100.0,
+   "notional_check": 5060551.569999999,
+   "open_interest_usdt": 694394.98
+  },
+  {
+   "symbol": "SAMSUNGUSDTM",
+   "base": "SAMSUNG",
+   "multiplier": 0.01,
+   "price": 132.71,
+   "turnover24h": 472561.4376,
+   "volume_contracts_24h": 3561.16,
+   "notional_check": 4726.015436000001,
+   "open_interest_usdt": 1002247.6266
+  },
+  {
+   "symbol": "XOMUSDTM",
+   "base": "XOM",
+   "multiplier": 0.01,
+   "price": 162.48,
+   "turnover24h": 471716.3538,
+   "volume_contracts_24h": 2897.0,
+   "notional_check": 4707.0455999999995,
+   "open_interest_usdt": 19207.7654
+  },
+  {
+   "symbol": "SPYUSDTM",
+   "base": "SPY",
+   "multiplier": 0.01,
+   "price": 737.51,
+   "turnover24h": 467251.3608,
+   "volume_contracts_24h": 633.34,
+   "notional_check": 4670.945834,
+   "open_interest_usdt": 673988.5824000001
+  },
+  {
+   "symbol": "GIGADEVUSDTM",
+   "base": "GIGADEV",
+   "multiplier": 0.01,
+   "price": 26.32,
+   "turnover24h": 463226.7174,
+   "volume_contracts_24h": 16977.66,
+   "notional_check": 4468.520112,
+   "open_interest_usdt": 32117.9672
+  },
+  {
+   "symbol": "DISUSDTM",
+   "base": "DIS",
+   "multiplier": 0.01,
+   "price": 134.01,
+   "turnover24h": 460342.962,
+   "volume_contracts_24h": 3411.3,
+   "notional_check": 4571.48313,
+   "open_interest_usdt": 22099.8766
+  },
+  {
+   "symbol": "EWJUSDTM",
+   "base": "EWJ",
+   "multiplier": 0.01,
+   "price": 90.98,
+   "turnover24h": 460016.4874,
+   "volume_contracts_24h": 5104.8,
+   "notional_check": 4644.347040000001,
+   "open_interest_usdt": 82238.5926
+  },
+  {
+   "symbol": "EWZUSDTM",
+   "base": "EWZ",
+   "multiplier": 0.1,
+   "price": 30.27,
+   "turnover24h": 458245.716,
+   "volume_contracts_24h": 15113.8,
+   "notional_check": 45749.4726,
+   "open_interest_usdt": 179675.464
+  },
+  {
+   "symbol": "VVVUSDTM",
+   "base": "VVV",
+   "multiplier": 0.1,
+   "price": 36.303,
+   "turnover24h": 456221.9478,
+   "volume_contracts_24h": 12408.0,
+   "notional_check": 45044.7624,
+   "open_interest_usdt": 2111233.6377
+  },
+  {
+   "symbol": "ADBEUSDTM",
+   "base": "ADBE",
+   "multiplier": 0.01,
+   "price": 204.36,
+   "turnover24h": 455319.5496,
+   "volume_contracts_24h": 2222.86,
+   "notional_check": 4542.6366960000005,
+   "open_interest_usdt": 40373.4295
+  },
+  {
+   "symbol": "TERUSDTM",
+   "base": "TER",
+   "multiplier": 0.01,
+   "price": 222.68,
+   "turnover24h": 452229.2342,
+   "volume_contracts_24h": 2042.02,
+   "notional_check": 4547.170136000001,
+   "open_interest_usdt": 25006.9
+  },
+  {
+   "symbol": "JPMUSDTM",
+   "base": "JPM",
+   "multiplier": 0.01,
+   "price": 312.4,
+   "turnover24h": 450168.9074,
+   "volume_contracts_24h": 1444.56,
+   "notional_check": 4512.805439999999,
+   "open_interest_usdt": 46892.148
+  },
+  {
+   "symbol": "LLYUSDTM",
+   "base": "LLY",
+   "multiplier": 0.001,
+   "price": 1343.7,
+   "turnover24h": 449986.2822,
+   "volume_contracts_24h": 333.52,
+   "notional_check": 448.150824,
+   "open_interest_usdt": 181734.4984
+  },
+  {
+   "symbol": "BEUSDTM",
+   "base": "BE",
+   "multiplier": 0.01,
+   "price": 211.29,
+   "turnover24h": 449597.2642,
+   "volume_contracts_24h": 2124.84,
+   "notional_check": 4489.574436,
+   "open_interest_usdt": 159780.0726
+  },
+  {
+   "symbol": "CSCOUSDTM",
+   "base": "CSCO",
+   "multiplier": 0.01,
+   "price": 137.25,
+   "turnover24h": 449095.2858,
+   "volume_contracts_24h": 3335.68,
+   "notional_check": 4578.2208,
+   "open_interest_usdt": 59276.437399999995
+  },
+  {
+   "symbol": "HDUSDTM",
+   "base": "HD",
+   "multiplier": 0.01,
+   "price": 329.69,
+   "turnover24h": 448086.7466,
+   "volume_contracts_24h": 1358.64,
+   "notional_check": 4479.300216000001,
+   "open_interest_usdt": 25792.403
+  },
+  {
+   "symbol": "WMTUSDTM",
+   "base": "WMT",
+   "multiplier": 0.01,
+   "price": 123.93,
+   "turnover24h": 444872.16,
+   "volume_contracts_24h": 3574.24,
+   "notional_check": 4429.555632,
+   "open_interest_usdt": 20591.0991
+  },
+  {
+   "symbol": "HPEUSDTM",
+   "base": "HPE",
+   "multiplier": 0.01,
+   "price": 49.34,
+   "turnover24h": 442690.8646,
+   "volume_contracts_24h": 8950.06,
+   "notional_check": 4415.959604,
+   "open_interest_usdt": 38203.310600000004
+  },
+  {
+   "symbol": "MCDUSDTM",
+   "base": "MCD",
+   "multiplier": 0.01,
+   "price": 288.9,
+   "turnover24h": 441952.3768,
+   "volume_contracts_24h": 1529.18,
+   "notional_check": 4417.80102,
+   "open_interest_usdt": 61676.6088
+  },
+  {
+   "symbol": "QCOMUSDTM",
+   "base": "QCOM",
+   "multiplier": 0.01,
+   "price": 164.61,
+   "turnover24h": 441815.7288,
+   "volume_contracts_24h": 2699.84,
+   "notional_check": 4444.206624000001,
+   "open_interest_usdt": 20611.3448
+  },
+  {
+   "symbol": "PLTRUSDTM",
+   "base": "PLTR",
+   "multiplier": 0.01,
+   "price": 209.43,
+   "turnover24h": 441386.8184,
+   "volume_contracts_24h": 2123.64,
+   "notional_check": 4447.5392520000005,
+   "open_interest_usdt": 569785.6596
+  },
+  {
+   "symbol": "TXNUSDTM",
+   "base": "TXN",
+   "multiplier": 0.01,
+   "price": 289.41,
+   "turnover24h": 440973.494,
+   "volume_contracts_24h": 1511.66,
+   "notional_check": 4374.895206000001,
+   "open_interest_usdt": 15787.245599999998
+  },
+  {
+   "symbol": "ALABUSDTM",
+   "base": "ALAB",
+   "multiplier": 0.01,
+   "price": 200.07,
+   "turnover24h": 440895.1076,
+   "volume_contracts_24h": 2199.18,
+   "notional_check": 4399.899425999999,
+   "open_interest_usdt": 32151.953100000002
+  },
+  {
+   "symbol": "BITOUSDTM",
+   "base": "BITO",
+   "multiplier": 0.1,
+   "price": 12.926,
+   "turnover24h": 438495.7086,
+   "volume_contracts_24h": 34350.8,
+   "notional_check": 44401.84408,
+   "open_interest_usdt": 9103.8344
+  },
+  {
+   "symbol": "ARMUSDTM",
+   "base": "ARM",
+   "multiplier": 0.01,
+   "price": 181.92,
+   "turnover24h": 437423.051,
+   "volume_contracts_24h": 2393.38,
+   "notional_check": 4354.036896,
+   "open_interest_usdt": 690610.4604
+  },
+  {
+   "symbol": "RAMUSDTM",
+   "base": "RAM",
+   "multiplier": 0.1,
+   "price": 4.398,
+   "turnover24h": 433688.1142,
+   "volume_contracts_24h": 99223.4,
+   "notional_check": 43638.45132,
+   "open_interest_usdt": 10386.988
+  },
+  {
+   "symbol": "STRCUSDTM",
+   "base": "STRC",
+   "multiplier": 0.01,
+   "price": 98.67,
+   "turnover24h": 428959.428,
+   "volume_contracts_24h": 4343.24,
+   "notional_check": 4285.474908,
+   "open_interest_usdt": 628429.9785
+  },
+  {
+   "symbol": "LABUSDTM",
+   "base": "LAB",
+   "multiplier": 10.0,
+   "price": 0.02172,
+   "turnover24h": 425814.1544,
+   "volume_contracts_24h": 20250760.0,
+   "notional_check": 4398465.072,
+   "open_interest_usdt": 510259.4892
+  },
+  {
+   "symbol": "IBITUSDTM",
+   "base": "IBIT",
+   "multiplier": 0.1,
+   "price": 27.62,
+   "turnover24h": 425756.515,
+   "volume_contracts_24h": 15590.0,
+   "notional_check": 43059.58,
+   "open_interest_usdt": 57119.385599999994
+  },
+  {
+   "symbol": "CIENUSDTM",
+   "base": "CIEN",
+   "multiplier": 0.01,
+   "price": 266.5,
+   "turnover24h": 422504.5122,
+   "volume_contracts_24h": 1595.38,
+   "notional_check": 4251.6877,
+   "open_interest_usdt": 22206.9634
+  },
+  {
+   "symbol": "LDOUSDTM",
+   "base": "LDO",
+   "multiplier": 0.1,
+   "price": 0.2243,
+   "turnover24h": 419511.60722,
+   "volume_contracts_24h": 1917329.4,
+   "notional_check": 43005.698442,
+   "open_interest_usdt": 1366249.6178000001
+  },
+  {
+   "symbol": "QQQUSDTM",
+   "base": "QQQ",
+   "multiplier": 0.01,
+   "price": 677.66,
+   "turnover24h": 416108.1152,
+   "volume_contracts_24h": 614.64,
+   "notional_check": 4165.169424,
+   "open_interest_usdt": 542954.7452
+  },
+  {
+   "symbol": "EWZSUSDTM",
+   "base": "EWZS",
+   "multiplier": 0.1,
+   "price": 10.4,
+   "turnover24h": 415093.8564,
+   "volume_contracts_24h": 39585.8,
+   "notional_check": 41169.232,
+   "open_interest_usdt": 27512.217
+  },
+  {
+   "symbol": "CETUSUSDTM",
+   "base": "CETUS",
+   "multiplier": 10.0,
+   "price": 0.01557,
+   "turnover24h": 412150.6056,
+   "volume_contracts_24h": 24816940.0,
+   "notional_check": 3863997.558,
+   "open_interest_usdt": 201560.6156
+  },
+  {
+   "symbol": "COSTUSDTM",
+   "base": "COST",
+   "multiplier": 0.001,
+   "price": 1059.8,
+   "turnover24h": 411812.5194,
+   "volume_contracts_24h": 390.066,
+   "notional_check": 413.39194679999997,
+   "open_interest_usdt": 23894.644200000002
+  },
+  {
+   "symbol": "RKLBUSDTM",
+   "base": "RKLB",
+   "multiplier": 0.01,
+   "price": 53.83,
+   "turnover24h": 407863.292,
+   "volume_contracts_24h": 7510.52,
+   "notional_check": 4042.912916,
+   "open_interest_usdt": 580871.8725
+  },
+  {
+   "symbol": "KLACUSDTM",
+   "base": "KLAC",
+   "multiplier": 0.01,
+   "price": 141.96,
+   "turnover24h": 407738.8672,
+   "volume_contracts_24h": 2913.74,
+   "notional_check": 4136.345304,
+   "open_interest_usdt": 53287.857
+  },
+  {
+   "symbol": "KOUSDTM",
+   "base": "KO",
+   "multiplier": 0.01,
+   "price": 94.69,
+   "turnover24h": 397568.3184,
+   "volume_contracts_24h": 4189.82,
+   "notional_check": 3967.3405579999994,
+   "open_interest_usdt": 20407.5888
+  },
+  {
+   "symbol": "KORUUSDTM",
+   "base": "KORU",
+   "multiplier": 0.1,
+   "price": 6.12,
+   "turnover24h": 396958.138,
+   "volume_contracts_24h": 65192.6,
+   "notional_check": 39897.8712,
+   "open_interest_usdt": 445398.91200000007
+  },
+  {
+   "symbol": "NFLXUSDTM",
+   "base": "NFLX",
+   "multiplier": 0.01,
+   "price": 63.08,
+   "turnover24h": 392863.3418,
+   "volume_contracts_24h": 6180.32,
+   "notional_check": 3898.5458559999997,
+   "open_interest_usdt": 268019.04630000005
+  },
+  {
+   "symbol": "WLFIUSDTM",
+   "base": "WLFI",
+   "multiplier": 1.0,
+   "price": 0.00636,
+   "turnover24h": 392571.3789,
+   "volume_contracts_24h": 63062964.0,
+   "notional_check": 401080.45104,
+   "open_interest_usdt": 2150483.9134
+  },
+  {
+   "symbol": "BARDUSDTM",
+   "base": "BARD",
+   "multiplier": 1.0,
+   "price": 0.10049,
+   "turnover24h": 382157.48502,
+   "volume_contracts_24h": 4012568.0,
+   "notional_check": 403222.95832,
+   "open_interest_usdt": 874206.958
+  },
+  {
+   "symbol": "ZROUSDTM",
+   "base": "ZRO",
+   "multiplier": 1.0,
+   "price": 0.5411,
+   "turnover24h": 381467.601,
+   "volume_contracts_24h": 732492.0,
+   "notional_check": 396351.42120000004,
+   "open_interest_usdt": 1501568.0104
+  },
+  {
+   "symbol": "HANMIUSDTM",
+   "base": "HANMI",
+   "multiplier": 0.01,
+   "price": 123.33,
+   "turnover24h": 373188.6592,
+   "volume_contracts_24h": 3054.1,
+   "notional_check": 3766.62153,
+   "open_interest_usdt": 59638.479999999996
+  },
+  {
+   "symbol": "PFEUSDTM",
+   "base": "PFE",
+   "multiplier": 0.1,
+   "price": 26.65,
+   "turnover24h": 368191.9862,
+   "volume_contracts_24h": 13787.4,
+   "notional_check": 36743.420999999995,
+   "open_interest_usdt": 6090.5144
+  },
+  {
+   "symbol": "ARIAUSDTM",
+   "base": "ARIA",
+   "multiplier": 10.0,
+   "price": 0.13378,
+   "turnover24h": 365340.1448,
+   "volume_contracts_24h": 2586940.0,
+   "notional_check": 3460808.3320000004,
+   "open_interest_usdt": 8493677.4842
+  },
+  {
+   "symbol": "NAVERUSDTM",
+   "base": "NAVER",
+   "multiplier": 0.01,
+   "price": 115.91,
+   "turnover24h": 362678.2274,
+   "volume_contracts_24h": 3100.92,
+   "notional_check": 3594.276372,
+   "open_interest_usdt": 6530.1684000000005
+  },
+  {
+   "symbol": "SQQQUSDTM",
+   "base": "SQQQ",
+   "multiplier": 0.01,
+   "price": 38.86,
+   "turnover24h": 354275.419,
+   "volume_contracts_24h": 9082.46,
+   "notional_check": 3529.4439559999996,
+   "open_interest_usdt": 482430.13560000004
+  },
+  {
+   "symbol": "METAUSDTM",
+   "base": "META",
+   "multiplier": 0.01,
+   "price": 717.91,
+   "turnover24h": 348754.5578,
+   "volume_contracts_24h": 482.16,
+   "notional_check": 3461.474856,
+   "open_interest_usdt": 490231.4688
+  },
+  {
+   "symbol": "XLEUSDTM",
+   "base": "XLE",
+   "multiplier": 0.01,
+   "price": 63.31,
+   "turnover24h": 347273.1074,
+   "volume_contracts_24h": 5485.96,
+   "notional_check": 3473.1612760000003,
+   "open_interest_usdt": 552562.0296000001
+  },
+  {
+   "symbol": "NKEUSDTM",
+   "base": "NKE",
+   "multiplier": 0.1,
+   "price": 33.36,
+   "turnover24h": 345856.798,
+   "volume_contracts_24h": 10293.2,
+   "notional_check": 34338.11520000001,
+   "open_interest_usdt": 71724.0
+  },
+  {
+   "symbol": "VSTUSDTM",
+   "base": "VST",
+   "multiplier": 0.01,
+   "price": 147.47,
+   "turnover24h": 336268.0012,
+   "volume_contracts_24h": 2282.8,
+   "notional_check": 3366.44516,
+   "open_interest_usdt": 2478.848
+  },
+  {
+   "symbol": "EBAYUSDTM",
+   "base": "EBAY",
+   "multiplier": 0.01,
+   "price": 97.92,
+   "turnover24h": 334623.9746,
+   "volume_contracts_24h": 3405.56,
+   "notional_check": 3334.7243519999997,
+   "open_interest_usdt": 4058.9551999999994
+  },
+  {
+   "symbol": "SAMSUNGEMUSDTM",
+   "base": "SAMSUNGEM",
+   "multiplier": 0.001,
+   "price": 661.24,
+   "turnover24h": 319606.54812,
+   "volume_contracts_24h": 474.796,
+   "notional_check": 313.95410704,
+   "open_interest_usdt": 4999.275000000001
+  },
+  {
+   "symbol": "ZMUSDTM",
+   "base": "ZM",
+   "multiplier": 0.01,
+   "price": 88.11,
+   "turnover24h": 312192.1284,
+   "volume_contracts_24h": 3546.86,
+   "notional_check": 3125.138346,
+   "open_interest_usdt": 42165.1008
+  },
+  {
+   "symbol": "FRAXUSDTM",
+   "base": "FRAX",
+   "multiplier": 1.0,
+   "price": 0.2718,
+   "turnover24h": 303254.9302,
+   "volume_contracts_24h": 996696.0,
+   "notional_check": 270901.9728,
+   "open_interest_usdt": 50058.608
+  },
+  {
+   "symbol": "CBRSUSDTM",
+   "base": "CBRS",
+   "multiplier": 0.01,
+   "price": 119.85,
+   "turnover24h": 300607.9648,
+   "volume_contracts_24h": 2479.74,
+   "notional_check": 2971.96839,
+   "open_interest_usdt": 395843.266
+  },
+  {
+   "symbol": "SONYUSDTM",
+   "base": "SONY",
+   "multiplier": 0.1,
+   "price": 26.51,
+   "turnover24h": 284701.842,
+   "volume_contracts_24h": 10715.8,
+   "notional_check": 28407.5858,
+   "open_interest_usdt": 33035.679000000004
+  },
+  {
+   "symbol": "CRWDUSDTM",
+   "base": "CRWD",
+   "multiplier": 0.01,
+   "price": 272.7,
+   "turnover24h": 275570.2502,
+   "volume_contracts_24h": 1044.86,
+   "notional_check": 2849.3332199999995,
+   "open_interest_usdt": 74044.8962
+  },
+  {
+   "symbol": "READYUSDTM",
+   "base": "READY",
+   "multiplier": 100.0,
+   "price": 0.00023,
+   "turnover24h": 275244.83,
+   "volume_contracts_24h": 1072412400.0,
+   "notional_check": 24665485.2,
+   "open_interest_usdt": 3470.1844
+  },
+  {
+   "symbol": "POLUSDTM",
+   "base": "POL",
+   "multiplier": 10.0,
+   "price": 0.05553,
+   "turnover24h": 273924.665,
+   "volume_contracts_24h": 5005520.0,
+   "notional_check": 2779565.256,
+   "open_interest_usdt": 1158421.8807
+  },
+  {
+   "symbol": "AMATUSDTM",
+   "base": "AMAT",
+   "multiplier": 0.01,
+   "price": 300.73,
+   "turnover24h": 273725.8632,
+   "volume_contracts_24h": 913.68,
+   "notional_check": 2747.709864,
+   "open_interest_usdt": 178705.79520000002
+  },
+  {
+   "symbol": "MSFTUSDTM",
+   "base": "MSFT",
+   "multiplier": 0.01,
+   "price": 462.68,
+   "turnover24h": 271033.2196,
+   "volume_contracts_24h": 584.8,
+   "notional_check": 2705.75264,
+   "open_interest_usdt": 372230.2681
+  },
+  {
+   "symbol": "GRASSUSDTM",
+   "base": "GRASS",
+   "multiplier": 1.0,
+   "price": 0.3343,
+   "turnover24h": 265585.89,
+   "volume_contracts_24h": 797984.0,
+   "notional_check": 266766.0512,
+   "open_interest_usdt": 319390.8886
+  },
+  {
+   "symbol": "MONUSDTM",
+   "base": "MON",
+   "multiplier": 10.0,
+   "price": 0.00917,
+   "turnover24h": 248594.103,
+   "volume_contracts_24h": 27490520.0,
+   "notional_check": 2520880.684,
+   "open_interest_usdt": 1061888.1525
+  },
+  {
+   "symbol": "POETUSDTM",
+   "base": "POET",
+   "multiplier": 0.1,
+   "price": 3.671,
+   "turnover24h": 246744.877,
+   "volume_contracts_24h": 67007.8,
+   "notional_check": 24598.56338,
+   "open_interest_usdt": 19246.6859
+  },
+  {
+   "symbol": "CEGUSDTM",
+   "base": "CEG",
+   "multiplier": 0.01,
+   "price": 278.99,
+   "turnover24h": 243879.6212,
+   "volume_contracts_24h": 873.54,
+   "notional_check": 2437.089246,
+   "open_interest_usdt": 1259.5527999999997
+  },
+  {
+   "symbol": "SMCIUSDTM",
+   "base": "SMCI",
+   "multiplier": 0.1,
+   "price": 26.59,
+   "turnover24h": 239022.922,
+   "volume_contracts_24h": 9017.8,
+   "notional_check": 23978.3302,
+   "open_interest_usdt": 80578.839
+  },
+  {
+   "symbol": "ATOMUSDTM",
+   "base": "ATOM",
+   "multiplier": 0.1,
+   "price": 0.915,
+   "turnover24h": 237389.0054,
+   "volume_contracts_24h": 261671.0,
+   "notional_check": 23942.896500000003,
+   "open_interest_usdt": 1116151.9392000001
+  },
+  {
+   "symbol": "OXYUSDTM",
+   "base": "OXY",
+   "multiplier": 0.1,
+   "price": 53.1,
+   "turnover24h": 236012.05,
+   "volume_contracts_24h": 4438.4,
+   "notional_check": 23567.904,
+   "open_interest_usdt": 111.48900000000002
+  },
+  {
+   "symbol": "BANUSDTM",
+   "base": "BAN",
+   "multiplier": 10.0,
+   "price": 0.0916,
+   "turnover24h": 235593.321,
+   "volume_contracts_24h": 2847040.0,
+   "notional_check": 2607888.64,
+   "open_interest_usdt": 58278.668
+  },
+  {
+   "symbol": "SMRUSDTM",
+   "base": "SMR",
+   "multiplier": 1.0,
+   "price": 2.998,
+   "turnover24h": 232891.758,
+   "volume_contracts_24h": 77642.0,
+   "notional_check": 232770.71600000001,
+   "open_interest_usdt": 215.928
+  },
+  {
+   "symbol": "LRCXUSDTM",
+   "base": "LRCX",
+   "multiplier": 0.01,
+   "price": 183.12,
+   "turnover24h": 231237.8022,
+   "volume_contracts_24h": 1261.28,
+   "notional_check": 2309.655936,
+   "open_interest_usdt": 48801.6031
+  },
+  {
+   "symbol": "EIDOUSDTM",
+   "base": "EIDO",
+   "multiplier": 0.1,
+   "price": 10.067,
+   "turnover24h": 228598.2492,
+   "volume_contracts_24h": 22704.0,
+   "notional_check": 22856.1168,
+   "open_interest_usdt": 57.467400000000005
+  },
+  {
+   "symbol": "BYDUSDTM",
+   "base": "BYD",
+   "multiplier": 0.1,
+   "price": 7.528,
+   "turnover24h": 226269.329,
+   "volume_contracts_24h": 31234.2,
+   "notional_check": 23513.10576,
+   "open_interest_usdt": 51419.016
+  },
+  {
+   "symbol": "GRVTUSDTM",
+   "base": "GRVT",
+   "multiplier": 10.0,
+   "price": 0.12227,
+   "turnover24h": 220481.4444,
+   "volume_contracts_24h": 1798860.0,
+   "notional_check": 2199466.122,
+   "open_interest_usdt": 88328.91
+  },
+  {
+   "symbol": "IBMUSDTM",
+   "base": "IBM",
+   "multiplier": 0.01,
+   "price": 286.34,
+   "turnover24h": 204689.2978,
+   "volume_contracts_24h": 719.7,
+   "notional_check": 2060.7889800000003,
+   "open_interest_usdt": 257783.6228
+  },
+  {
+   "symbol": "BXUSDTM",
+   "base": "BX",
+   "multiplier": 0.01,
+   "price": 115.33,
+   "turnover24h": 198235.2084,
+   "volume_contracts_24h": 1718.32,
+   "notional_check": 1981.7384559999998,
+   "open_interest_usdt": 86753.205
+  },
+  {
+   "symbol": "YBUSDTM",
+   "base": "YB",
+   "multiplier": 1.0,
+   "price": 0.06463,
+   "turnover24h": 196199.57876,
+   "volume_contracts_24h": 2949488.0,
+   "notional_check": 190625.40944000002,
+   "open_interest_usdt": 47892.2301
+  },
+  {
+   "symbol": "IGVUSDTM",
+   "base": "IGV",
+   "multiplier": 0.01,
+   "price": 105.6,
+   "turnover24h": 191794.9788,
+   "volume_contracts_24h": 1830.72,
+   "notional_check": 1933.24032,
+   "open_interest_usdt": 5156.9398
+  },
+  {
+   "symbol": "MOONSHOTUSDTM",
+   "base": "MOONSHOT",
+   "multiplier": 0.1,
+   "price": 59.66,
+   "turnover24h": 186460.532,
+   "volume_contracts_24h": 3125.8,
+   "notional_check": 18648.522800000002,
+   "open_interest_usdt": 60921.42
+  },
+  {
+   "symbol": "QNTUSDTM",
+   "base": "QNT",
+   "multiplier": 0.01,
+   "price": 115.48,
+   "turnover24h": 182172.0288,
+   "volume_contracts_24h": 1597.24,
+   "notional_check": 1844.492752,
+   "open_interest_usdt": 2837348.1312
+  },
+  {
+   "symbol": "POPCATUSDTM",
+   "base": "POPCAT",
+   "multiplier": 1.0,
+   "price": 0.02393,
+   "turnover24h": 178530.25008,
+   "volume_contracts_24h": 7666314.0,
+   "notional_check": 183454.89402,
+   "open_interest_usdt": 553696.08679
+  },
+  {
+   "symbol": "LUNCUSDTM",
+   "base": "LUNC",
+   "multiplier": 1000.0,
+   "price": 3.5689e-05,
+   "turnover24h": 176751.42525,
+   "volume_contracts_24h": 5057680000.0,
+   "notional_check": 180503541.52,
+   "open_interest_usdt": 412486.020848
+  },
+  {
+   "symbol": "GSUSDTM",
+   "base": "GS",
+   "multiplier": 0.001,
+   "price": 816.66,
+   "turnover24h": 172074.68186,
+   "volume_contracts_24h": 209.904,
+   "notional_check": 171.42020064,
+   "open_interest_usdt": 8995.63296
+  },
+  {
+   "symbol": "AIOUSDTM",
+   "base": "AIO",
+   "multiplier": 10.0,
+   "price": 0.02811,
+   "turnover24h": 164628.0046,
+   "volume_contracts_24h": 6059520.0,
+   "notional_check": 1703331.072,
+   "open_interest_usdt": 74183.4144
+  },
+  {
+   "symbol": "CHILLGUYUSDTM",
+   "base": "CHILLGUY",
+   "multiplier": 1.0,
+   "price": 0.007658,
+   "turnover24h": 162039.903488,
+   "volume_contracts_24h": 22924302.0,
+   "notional_check": 175554.30471599998,
+   "open_interest_usdt": 344069.589402
+  },
+  {
+   "symbol": "AAPLUSDTM",
+   "base": "AAPL",
+   "multiplier": 0.01,
+   "price": 342.31,
+   "turnover24h": 160518.7222,
+   "volume_contracts_24h": 467.5,
+   "notional_check": 1600.29925,
+   "open_interest_usdt": 818011.2281999999
+  },
+  {
+   "symbol": "BOMEUSDTM",
+   "base": "BOME",
+   "multiplier": 100.0,
+   "price": 0.0004585,
+   "turnover24h": 159965.3357,
+   "volume_contracts_24h": 360337000.0,
+   "notional_check": 16521451.45,
+   "open_interest_usdt": 797371.848
+  },
+  {
+   "symbol": "SIRENUSDTM",
+   "base": "SIREN",
+   "multiplier": 10.0,
+   "price": 0.00911,
+   "turnover24h": 156264.434,
+   "volume_contracts_24h": 17380440.0,
+   "notional_check": 1583358.084,
+   "open_interest_usdt": 105229.4278
+  },
+  {
+   "symbol": "NVOUSDTM",
+   "base": "NVO",
+   "multiplier": 0.1,
+   "price": 40.54,
+   "turnover24h": 155353.72,
+   "volume_contracts_24h": 3848.4,
+   "notional_check": 15601.413600000002,
+   "open_interest_usdt": 167771.43600000002
+  },
+  {
+   "symbol": "10000REKTUSDTM",
+   "base": "10000REKT",
+   "multiplier": 1000.0,
+   "price": 0.0004297,
+   "turnover24h": 151150.5782,
+   "volume_contracts_24h": 341722000.0,
+   "notional_check": 146837943.4,
+   "open_interest_usdt": 3092.3652
+  },
+  {
+   "symbol": "PYPLUSDTM",
+   "base": "PYPL",
+   "multiplier": 0.01,
+   "price": 56.56,
+   "turnover24h": 150800.8006,
+   "volume_contracts_24h": 2661.66,
+   "notional_check": 1505.434896,
+   "open_interest_usdt": 10952.902800000002
+  },
+  {
+   "symbol": "LITUSDTM",
+   "base": "LIT",
+   "multiplier": 1.0,
+   "price": 2.1998,
+   "turnover24h": 148475.5712,
+   "volume_contracts_24h": 65364.0,
+   "notional_check": 143787.72720000002,
+   "open_interest_usdt": 1324308.8447999998
+  },
+  {
+   "symbol": "MEMEUSDTM",
+   "base": "MEME",
+   "multiplier": 100.0,
+   "price": 0.0004082,
+   "turnover24h": 147496.64978,
+   "volume_contracts_24h": 361532200.0,
+   "notional_check": 14757744.404,
+   "open_interest_usdt": 399612.2884
+  },
+  {
+   "symbol": "NOKUSDTM",
+   "base": "NOK",
+   "multiplier": 0.1,
+   "price": 8.3,
+   "turnover24h": 146377.044,
+   "volume_contracts_24h": 17742.2,
+   "notional_check": 14726.026000000003,
+   "open_interest_usdt": 196704.34800000003
+  },
+  {
+   "symbol": "ONUSDTM",
+   "base": "ON",
+   "multiplier": 10.0,
+   "price": 0.06851,
+   "turnover24h": 145805.0072,
+   "volume_contracts_24h": 1993520.0,
+   "notional_check": 1365760.5520000001,
+   "open_interest_usdt": 39079.9931
+  },
+  {
+   "symbol": "ROSEUSDTM",
+   "base": "ROSE",
+   "multiplier": 10.0,
+   "price": 0.00328,
+   "turnover24h": 142482.38882,
+   "volume_contracts_24h": 45437300.0,
+   "notional_check": 1490343.44,
+   "open_interest_usdt": 66222.9896
+  },
+  {
+   "symbol": "AKEUSDTM",
+   "base": "AKE",
+   "multiplier": 10000.0,
+   "price": 0.00038335,
+   "turnover24h": 139991.6904,
+   "volume_contracts_24h": 361940000.0,
+   "notional_check": 1387496990.0,
+   "open_interest_usdt": 1300384.536
+  },
+  {
+   "symbol": "XPLUSDTM",
+   "base": "XPL",
+   "multiplier": 1.0,
+   "price": 0.02476,
+   "turnover24h": 139837.69612,
+   "volume_contracts_24h": 5850948.0,
+   "notional_check": 144869.47248,
+   "open_interest_usdt": 704691.8840000001
+  },
+  {
+   "symbol": "MMTUSDTM",
+   "base": "MMT",
+   "multiplier": 10.0,
+   "price": 0.15413,
+   "turnover24h": 137355.5332,
+   "volume_contracts_24h": 923900.0,
+   "notional_check": 1424007.0699999998,
+   "open_interest_usdt": 739662.1634999999
+  },
+  {
+   "symbol": "CATIUSDTM",
+   "base": "CATI",
+   "multiplier": 1.0,
+   "price": 0.04401,
+   "turnover24h": 136411.2999,
+   "volume_contracts_24h": 3185132.0,
+   "notional_check": 140177.65932,
+   "open_interest_usdt": 1111011.32359
+  },
+  {
+   "symbol": "FLOKIUSDTM",
+   "base": "FLOKI",
+   "multiplier": 100000.0,
+   "price": 1.4731e-05,
+   "turnover24h": 134313.5218,
+   "volume_contracts_24h": 9186600000.0,
+   "notional_check": 13532780460.0,
+   "open_interest_usdt": 969629.7744
+  },
+  {
+   "symbol": "HAEDALUSDTM",
+   "base": "HAEDAL",
+   "multiplier": 10.0,
+   "price": 0.01598,
+   "turnover24h": 131459.1334,
+   "volume_contracts_24h": 8496800.0,
+   "notional_check": 1357788.6400000001,
+   "open_interest_usdt": 132480.11260000002
+  },
+  {
+   "symbol": "CCUSDTM",
+   "base": "CC",
+   "multiplier": 10.0,
+   "price": 0.09797,
+   "turnover24h": 127845.5438,
+   "volume_contracts_24h": 1393680.0,
+   "notional_check": 1365388.296,
+   "open_interest_usdt": 473392.282
+  },
+  {
+   "symbol": "AGTUSDTM",
+   "base": "AGT",
+   "multiplier": 100.0,
+   "price": 0.041151,
+   "turnover24h": 120463.0788,
+   "volume_contracts_24h": 2910200.0,
+   "notional_check": 11975764.02,
+   "open_interest_usdt": 609351.052
+  },
+  {
+   "symbol": "CRMUSDTM",
+   "base": "CRM",
+   "multiplier": 0.01,
+   "price": 156.62,
+   "turnover24h": 120295.6794,
+   "volume_contracts_24h": 770.9,
+   "notional_check": 1207.38358,
+   "open_interest_usdt": 163120.4813
+  },
+  {
+   "symbol": "SOPHUSDTM",
+   "base": "SOPH",
+   "multiplier": 100.0,
+   "price": 0.000539,
+   "turnover24h": 117875.7236,
+   "volume_contracts_24h": 222010400.0,
+   "notional_check": 11966360.56,
+   "open_interest_usdt": 185908.43039999998
+  },
+  {
+   "symbol": "DOGSUSDTM",
+   "base": "DOGS",
+   "multiplier": 1000.0,
+   "price": 2.27e-05,
+   "turnover24h": 112786.17558,
+   "volume_contracts_24h": 5201510000.0,
+   "notional_check": 118074277.0,
+   "open_interest_usdt": 198442.7644
+  },
+  {
+   "symbol": "BLESSUSDTM",
+   "base": "BLESS",
+   "multiplier": 100.0,
+   "price": 0.010816,
+   "turnover24h": 111982.8196,
+   "volume_contracts_24h": 10453200.0,
+   "notional_check": 11306181.12,
+   "open_interest_usdt": 376895.4176
+  },
+  {
+   "symbol": "SWARMSUSDTM",
+   "base": "SWARMS",
+   "multiplier": 10.0,
+   "price": 0.005918,
+   "turnover24h": 107836.44106,
+   "volume_contracts_24h": 18307600.0,
+   "notional_check": 1083443.768,
+   "open_interest_usdt": 70283.25535
+  },
+  {
+   "symbol": "ORCAUSDTM",
+   "base": "ORCA",
+   "multiplier": 1.0,
+   "price": 1.0345,
+   "turnover24h": 107083.7118,
+   "volume_contracts_24h": 105662.0,
+   "notional_check": 109307.33899999999,
+   "open_interest_usdt": 119033.5632
+  },
+  {
+   "symbol": "UBUSDTM",
+   "base": "UB",
+   "multiplier": 100.0,
+   "price": 0.0757619,
+   "turnover24h": 104067.72206,
+   "volume_contracts_24h": 1403200.0,
+   "notional_check": 10630909.807999998,
+   "open_interest_usdt": 46678.06116
+  },
+  {
+   "symbol": "JCTUSDTM",
+   "base": "JCT",
+   "multiplier": 1000.0,
+   "price": 0.0007307,
+   "turnover24h": 102900.6434,
+   "volume_contracts_24h": 138460000.0,
+   "notional_check": 101172722.0,
+   "open_interest_usdt": 1875144.735
+  },
+  {
+   "symbol": "TURBOUSDTM",
+   "base": "TURBO",
+   "multiplier": 10000.0,
+   "price": 0.0004539,
+   "turnover24h": 102232.578,
+   "volume_contracts_24h": 233500000.0,
+   "notional_check": 1059856499.9999999,
+   "open_interest_usdt": 811922.703
+  },
+  {
+   "symbol": "FOGOUSDTM",
+   "base": "FOGO",
+   "multiplier": 10.0,
+   "price": 0.001265,
+   "turnover24h": 101989.02762,
+   "volume_contracts_24h": 77705760.0,
+   "notional_check": 982977.8640000001,
+   "open_interest_usdt": 240417.17343999998
+  },
+  {
+   "symbol": "USUSDTM",
+   "base": "US",
+   "multiplier": 100.0,
+   "price": 0.002126,
+   "turnover24h": 89612.2038,
+   "volume_contracts_24h": 42374800.0,
+   "notional_check": 9008882.479999999,
+   "open_interest_usdt": 186929.1599
+  },
+  {
+   "symbol": "EGLDUSDTM",
+   "base": "EGLD",
+   "multiplier": 0.01,
+   "price": 2.479,
+   "turnover24h": 85928.57578,
+   "volume_contracts_24h": 34713.84,
+   "notional_check": 860.5560936,
+   "open_interest_usdt": 1257327.1648
+  },
+  {
+   "symbol": "MUBARAKUSDTM",
+   "base": "MUBARAK",
+   "multiplier": 10.0,
+   "price": 0.02576,
+   "turnover24h": 84609.3758,
+   "volume_contracts_24h": 3477760.0,
+   "notional_check": 895870.976,
+   "open_interest_usdt": 747281.6288000001
+  },
+  {
+   "symbol": "RAYUSDTM",
+   "base": "RAY",
+   "multiplier": 1.0,
+   "price": 1.2801,
+   "turnover24h": 84414.5554,
+   "volume_contracts_24h": 66718.0,
+   "notional_check": 85405.7118,
+   "open_interest_usdt": 968658.588
+  },
+  {
+   "symbol": "CROUSDTM",
+   "base": "CRO",
+   "multiplier": 1.0,
+   "price": 0.0317,
+   "turnover24h": 81407.81776,
+   "volume_contracts_24h": 2593570.0,
+   "notional_check": 82216.169,
+   "open_interest_usdt": 749804.3160999999
+  },
+  {
+   "symbol": "AIOTUSDTM",
+   "base": "AIOT",
+   "multiplier": 10.0,
+   "price": 0.05553,
+   "turnover24h": 81378.1626,
+   "volume_contracts_24h": 1565820.0,
+   "notional_check": 869499.846,
+   "open_interest_usdt": 39434.3566
+  },
+  {
+   "symbol": "APRUSDTM",
+   "base": "APR",
+   "multiplier": 10.0,
+   "price": 0.02364,
+   "turnover24h": 80248.0218,
+   "volume_contracts_24h": 3452920.0,
+   "notional_check": 816270.2880000001,
+   "open_interest_usdt": 310976.58239999996
+  },
+  {
+   "symbol": "TACUSDTM",
+   "base": "TAC",
+   "multiplier": 100.0,
+   "price": 0.000562,
+   "turnover24h": 80187.787,
+   "volume_contracts_24h": 146046200.0,
+   "notional_check": 8207796.44,
+   "open_interest_usdt": 278315.51999999996
+  },
+  {
+   "symbol": "SAHARAUSDTM",
+   "base": "SAHARA",
+   "multiplier": 10.0,
+   "price": 0.0039,
+   "turnover24h": 76529.9028,
+   "volume_contracts_24h": 19495960.0,
+   "notional_check": 760342.44,
+   "open_interest_usdt": 295227.504
+  },
+  {
+   "symbol": "ABBVUSDTM",
+   "base": "ABBV",
+   "multiplier": 0.01,
+   "price": 296.73,
+   "turnover24h": 74409.698,
+   "volume_contracts_24h": 250.86,
+   "notional_check": 744.3768780000001,
+   "open_interest_usdt": 486.3912
+  },
+  {
+   "symbol": "BIOUSDTM",
+   "base": "BIO",
+   "multiplier": 1.0,
+   "price": 0.01292,
+   "turnover24h": 71517.45846,
+   "volume_contracts_24h": 5787738.0,
+   "notional_check": 74777.57496,
+   "open_interest_usdt": 31599.60044
+  },
+  {
+   "symbol": "UMAUSDTM",
+   "base": "UMA",
+   "multiplier": 1.0,
+   "price": 0.2102,
+   "turnover24h": 71325.5046,
+   "volume_contracts_24h": 347340.0,
+   "notional_check": 73010.868,
+   "open_interest_usdt": 761641.833
+  },
+  {
+   "symbol": "AINUSDTM",
+   "base": "AIN",
+   "multiplier": 10.0,
+   "price": 0.0664,
+   "turnover24h": 68624.1814,
+   "volume_contracts_24h": 1027820.0,
+   "notional_check": 682472.48,
+   "open_interest_usdt": 1002910.1345
+  },
+  {
+   "symbol": "NEIROCTOUSDTM",
+   "base": "NEIROCTO",
+   "multiplier": 1000.0,
+   "price": 3.982e-05,
+   "turnover24h": 65624.5218,
+   "volume_contracts_24h": 1679910000.0,
+   "notional_check": 66894016.2,
+   "open_interest_usdt": 37837.39388
+  },
+  {
+   "symbol": "NOTUSDTM",
+   "base": "NOT",
+   "multiplier": 100.0,
+   "price": 0.0002738,
+   "turnover24h": 64260.5685,
+   "volume_contracts_24h": 237820800.0,
+   "notional_check": 6511533.504,
+   "open_interest_usdt": 743467.95006
+  },
+  {
+   "symbol": "PONSUSDTM",
+   "base": "PONS",
+   "multiplier": 10.0,
+   "price": 0.1213,
+   "turnover24h": 62861.9888,
+   "volume_contracts_24h": 521740.0,
+   "notional_check": 632870.62,
+   "open_interest_usdt": 310255.6856
+  },
+  {
+   "symbol": "AEVOUSDTM",
+   "base": "AEVO",
+   "multiplier": 1.0,
+   "price": 0.01473,
+   "turnover24h": 61775.38166,
+   "volume_contracts_24h": 3881890.0,
+   "notional_check": 57180.2397,
+   "open_interest_usdt": 100212.44399999999
+  },
+  {
+   "symbol": "ELSAUSDTM",
+   "base": "ELSA",
+   "multiplier": 10.0,
+   "price": 0.09481,
+   "turnover24h": 61641.8772,
+   "volume_contracts_24h": 640920.0,
+   "notional_check": 607656.252,
+   "open_interest_usdt": 143108.0027
+  },
+  {
+   "symbol": "RUNEUSDTM",
+   "base": "RUNE",
+   "multiplier": 0.1,
+   "price": 0.4984,
+   "turnover24h": 61622.383,
+   "volume_contracts_24h": 126762.4,
+   "notional_check": 6317.838016,
+   "open_interest_usdt": 769093.9296
+  },
+  {
+   "symbol": "SAGAUSDTM",
+   "base": "SAGA",
+   "multiplier": 0.1,
+   "price": 0.01102,
+   "turnover24h": 60940.530534,
+   "volume_contracts_24h": 5717752.0,
+   "notional_check": 6300.9627040000005,
+   "open_interest_usdt": 54628.357737000006
+  },
+  {
+   "symbol": "MEGAUSDTM",
+   "base": "MEGA",
+   "multiplier": 10.0,
+   "price": 0.03702,
+   "turnover24h": 60556.316,
+   "volume_contracts_24h": 1671560.0,
+   "notional_check": 618811.512,
+   "open_interest_usdt": 50991.718199999996
+  },
+  {
+   "symbol": "ETHFIUSDTM",
+   "base": "ETHFI",
+   "multiplier": 1.0,
+   "price": 0.3317,
+   "turnover24h": 57579.8252,
+   "volume_contracts_24h": 178940.0,
+   "notional_check": 59354.398,
+   "open_interest_usdt": 333397.2488
+  },
+  {
+   "symbol": "ALCHUSDTM",
+   "base": "ALCH",
+   "multiplier": 10.0,
+   "price": 0.02207,
+   "turnover24h": 57065.5802,
+   "volume_contracts_24h": 2723920.0,
+   "notional_check": 601169.144,
+   "open_interest_usdt": 9573.669
+  },
+  {
+   "symbol": "ZAMAUSDTM",
+   "base": "ZAMA",
+   "multiplier": 10.0,
+   "price": 0.03501,
+   "turnover24h": 54088.5506,
+   "volume_contracts_24h": 1687960.0,
+   "notional_check": 590954.796,
+   "open_interest_usdt": 134847.36239999998
+  },
+  {
+   "symbol": "ETCUSDTM",
+   "base": "ETC",
+   "multiplier": 0.1,
+   "price": 4.67,
+   "turnover24h": 53784.4678,
+   "volume_contracts_24h": 11604.6,
+   "notional_check": 5419.3482,
+   "open_interest_usdt": 901410.405
+  },
+  {
+   "symbol": "VRUSDTM",
+   "base": "VR",
+   "multiplier": 1000.0,
+   "price": 0.00346,
+   "turnover24h": 53139.734,
+   "volume_contracts_24h": 15616000.0,
+   "notional_check": 54031360.0,
+   "open_interest_usdt": 66252.08
+  },
+  {
+   "symbol": "BERAUSDTM",
+   "base": "BERA",
+   "multiplier": 0.1,
+   "price": 0.0693,
+   "turnover24h": 53080.47096,
+   "volume_contracts_24h": 791237.8,
+   "notional_check": 5483.277954000001,
+   "open_interest_usdt": 156755.41072
+  },
+  {
+   "symbol": "SKYUSDTM",
+   "base": "SKY",
+   "multiplier": 10.0,
+   "price": 0.04454,
+   "turnover24h": 51379.2376,
+   "volume_contracts_24h": 1194940.0,
+   "notional_check": 532226.2760000001,
+   "open_interest_usdt": 92522.3024
+  },
+  {
+   "symbol": "ZILUSDTM",
+   "base": "ZIL",
+   "multiplier": 10.0,
+   "price": 0.00098,
+   "turnover24h": 51363.73236,
+   "volume_contracts_24h": 53401880.0,
+   "notional_check": 523338.424,
+   "open_interest_usdt": 186879.0126
+  },
+  {
+   "symbol": "PENDLEUSDTM",
+   "base": "PENDLE",
+   "multiplier": 1.0,
+   "price": 0.9844,
+   "turnover24h": 51134.914,
+   "volume_contracts_24h": 52764.0,
+   "notional_check": 51940.8816,
+   "open_interest_usdt": 528369.184
+  },
+  {
+   "symbol": "WAVESUSDTM",
+   "base": "WAVES",
+   "multiplier": 0.1,
+   "price": 0.0597,
+   "turnover24h": 49163.2344,
+   "volume_contracts_24h": 855527.8,
+   "notional_check": 5107.500966000001,
+   "open_interest_usdt": 194814.98386
+  },
+  {
+   "symbol": "CKBUSDTM",
+   "base": "CKB",
+   "multiplier": 100.0,
+   "price": 0.001237,
+   "turnover24h": 49036.486,
+   "volume_contracts_24h": 40941400.0,
+   "notional_check": 5064451.18,
+   "open_interest_usdt": 165602.138
+  },
+  {
+   "symbol": "STXUSDTM",
+   "base": "STX",
+   "multiplier": 1.0,
+   "price": 0.1762,
+   "turnover24h": 47242.2996,
+   "volume_contracts_24h": 272106.0,
+   "notional_check": 47945.0772,
+   "open_interest_usdt": 295995.73699999996
+  },
+  {
+   "symbol": "METISUSDTM",
+   "base": "METIS",
+   "multiplier": 0.01,
+   "price": 1.832,
+   "turnover24h": 47033.75636,
+   "volume_contracts_24h": 26434.02,
+   "notional_check": 484.2712464,
+   "open_interest_usdt": 62636.93184
+  },
+  {
+   "symbol": "TUTUSDTM",
+   "base": "TUT",
+   "multiplier": 10.0,
+   "price": 0.0102,
+   "turnover24h": 46390.3518,
+   "volume_contracts_24h": 4686200.0,
+   "notional_check": 477992.4,
+   "open_interest_usdt": 290045.7096
+  },
+  {
+   "symbol": "PLUMEUSDTM",
+   "base": "PLUME",
+   "multiplier": 10.0,
+   "price": 0.00828,
+   "turnover24h": 45758.6168,
+   "volume_contracts_24h": 5778040.0,
+   "notional_check": 478421.71199999994,
+   "open_interest_usdt": 274646.93759999995
+  },
+  {
+   "symbol": "SUSHIUSDTM",
+   "base": "SUSHI",
+   "multiplier": 1.0,
+   "price": 0.1326,
+   "turnover24h": 45193.9076,
+   "volume_contracts_24h": 351848.0,
+   "notional_check": 46655.044799999996,
+   "open_interest_usdt": 1149328.9314
+  },
+  {
+   "symbol": "AEROUSDTM",
+   "base": "AERO",
+   "multiplier": 1.0,
+   "price": 0.4013,
+   "turnover24h": 44637.9786,
+   "volume_contracts_24h": 116044.0,
+   "notional_check": 46568.4572,
+   "open_interest_usdt": 1006767.5322
+  },
+  {
+   "symbol": "IDOLUSDTM",
+   "base": "IDOL",
+   "multiplier": 100.0,
+   "price": 0.02816,
+   "turnover24h": 44461.596,
+   "volume_contracts_24h": 1546000.0,
+   "notional_check": 4353536.0,
+   "open_interest_usdt": 1179397.12
+  },
+  {
+   "symbol": "BIGTIMEUSDTM",
+   "base": "BIGTIME",
+   "multiplier": 10.0,
+   "price": 0.004286,
+   "turnover24h": 44056.34936,
+   "volume_contracts_24h": 10297200.0,
+   "notional_check": 441337.99199999997,
+   "open_interest_usdt": 243362.25164
+  },
+  {
+   "symbol": "ZETAUSDTM",
+   "base": "ZETA",
+   "multiplier": 1.0,
+   "price": 0.02142,
+   "turnover24h": 43479.28184,
+   "volume_contracts_24h": 2085050.0,
+   "notional_check": 44661.771,
+   "open_interest_usdt": 127286.01216
+  },
+  {
+   "symbol": "CHZUSDTM",
+   "base": "CHZ",
+   "multiplier": 1.0,
+   "price": 0.00643,
+   "turnover24h": 43387.32906,
+   "volume_contracts_24h": 6947750.0,
+   "notional_check": 44674.0325,
+   "open_interest_usdt": 217137.25486
+  },
+  {
+   "symbol": "AVAUSDTM",
+   "base": "AVA",
+   "multiplier": 1.0,
+   "price": 0.1684,
+   "turnover24h": 43014.1838,
+   "volume_contracts_24h": 261640.0,
+   "notional_check": 44060.176,
+   "open_interest_usdt": 51518.6182
+  },
+  {
+   "symbol": "ZRXUSDTM",
+   "base": "ZRX",
+   "multiplier": 10.0,
+   "price": 0.0668,
+   "turnover24h": 42943.748,
+   "volume_contracts_24h": 660020.0,
+   "notional_check": 440893.36,
+   "open_interest_usdt": 66013.764
+  },
+  {
+   "symbol": "THETAUSDTM",
+   "base": "THETA",
+   "multiplier": 0.1,
+   "price": 0.1049,
+   "turnover24h": 42767.03154,
+   "volume_contracts_24h": 416061.0,
+   "notional_check": 4364.4798900000005,
+   "open_interest_usdt": 860583.9534
+  },
+  {
+   "symbol": "TUSDTM",
+   "base": "T",
+   "multiplier": 100.0,
+   "price": 0.003354,
+   "turnover24h": 40999.9754,
+   "volume_contracts_24h": 12657400.0,
+   "notional_check": 4245291.96,
+   "open_interest_usdt": 162912.77479999998
+  },
+  {
+   "symbol": "VELVETUSDTM",
+   "base": "VELVET",
+   "multiplier": 10.0,
+   "price": 0.05636,
+   "turnover24h": 40788.167,
+   "volume_contracts_24h": 725020.0,
+   "notional_check": 408621.272,
+   "open_interest_usdt": 154667.448
+  },
+  {
+   "symbol": "ESPORTSUSDTM",
+   "base": "ESPORTS",
+   "multiplier": 10.0,
+   "price": 0.0058,
+   "turnover24h": 40515.2664,
+   "volume_contracts_24h": 6924140.0,
+   "notional_check": 401600.12,
+   "open_interest_usdt": 201963.656
+  },
+  {
+   "symbol": "XPDUSDTM",
+   "base": "XPD",
+   "multiplier": 0.001,
+   "price": 908.86,
+   "turnover24h": 39532.1813,
+   "volume_contracts_24h": 42.292,
+   "notional_check": 38.43750712000001,
+   "open_interest_usdt": 144435.12234
+  },
+  {
+   "symbol": "BRUSDTM",
+   "base": "BR",
+   "multiplier": 10.0,
+   "price": 0.31604,
+   "turnover24h": 39422.8202,
+   "volume_contracts_24h": 126920.0,
+   "notional_check": 401117.968,
+   "open_interest_usdt": 48954.354
+  },
+  {
+   "symbol": "NEOUSDTM",
+   "base": "NEO",
+   "multiplier": 0.1,
+   "price": 1.363,
+   "turnover24h": 39409.466,
+   "volume_contracts_24h": 29346.0,
+   "notional_check": 3999.8598000000006,
+   "open_interest_usdt": 182950.4469
+  },
+  {
+   "symbol": "ERAUSDTM",
+   "base": "ERA",
+   "multiplier": 10.0,
+   "price": 0.04658,
+   "turnover24h": 39155.4366,
+   "volume_contracts_24h": 834540.0,
+   "notional_check": 388728.732,
+   "open_interest_usdt": 427415.598
+  },
+  {
+   "symbol": "BMTUSDTM",
+   "base": "BMT",
+   "multiplier": 10.0,
+   "price": 0.01491,
+   "turnover24h": 38751.5894,
+   "volume_contracts_24h": 2649580.0,
+   "notional_check": 395052.37799999997,
+   "open_interest_usdt": 102617.1804
+  },
+  {
+   "symbol": "MOVEUSDTM",
+   "base": "MOVE",
+   "multiplier": 1.0,
+   "price": 0.003767,
+   "turnover24h": 38554.285196,
+   "volume_contracts_24h": 10220040.0,
+   "notional_check": 38498.89068,
+   "open_interest_usdt": 341997.601397
+  },
+  {
+   "symbol": "YFIUSDTM",
+   "base": "YFI",
+   "multiplier": 0.0001,
+   "price": 1448.0,
+   "turnover24h": 38268.4528,
+   "volume_contracts_24h": 27.1268,
+   "notional_check": 3.92796064,
+   "open_interest_usdt": 345725.99117000005
+  },
+  {
+   "symbol": "PHAUSDTM",
+   "base": "PHA",
+   "multiplier": 10.0,
+   "price": 0.02833,
+   "turnover24h": 37733.3264,
+   "volume_contracts_24h": 1367040.0,
+   "notional_check": 387282.43200000003,
+   "open_interest_usdt": 38867.0602
+  },
+  {
+   "symbol": "LAUSDTM",
+   "base": "LA",
+   "multiplier": 1.0,
+   "price": 0.03168,
+   "turnover24h": 37583.81522,
+   "volume_contracts_24h": 1234198.0,
+   "notional_check": 39099.39264,
+   "open_interest_usdt": 101971.74239999999
+  },
+  {
+   "symbol": "OURAUSDTM",
+   "base": "OURA",
+   "multiplier": 0.1,
+   "price": 52.48,
+   "turnover24h": 37437.992,
+   "volume_contracts_24h": 700.2,
+   "notional_check": 3674.6496,
+   "open_interest_usdt": 65040.79600000001
+  },
+  {
+   "symbol": "POWRUSDTM",
+   "base": "POWR",
+   "multiplier": 10.0,
+   "price": 0.04006,
+   "turnover24h": 36617.7542,
+   "volume_contracts_24h": 914840.0,
+   "notional_check": 366484.904,
+   "open_interest_usdt": 53879.0976
+  },
+  {
+   "symbol": "NMRUSDTM",
+   "base": "NMR",
+   "multiplier": 0.1,
+   "price": 7.036,
+   "turnover24h": 35957.6498,
+   "volume_contracts_24h": 5104.0,
+   "notional_check": 3591.1744,
+   "open_interest_usdt": 1525390.5466800001
+  },
+  {
+   "symbol": "ATUSDTM",
+   "base": "AT",
+   "multiplier": 10.0,
+   "price": 0.0463,
+   "turnover24h": 35841.654,
+   "volume_contracts_24h": 784060.0,
+   "notional_check": 363019.78,
+   "open_interest_usdt": 51181.056
+  },
+  {
+   "symbol": "ORDIUSDTM",
+   "base": "ORDI",
+   "multiplier": 0.1,
+   "price": 2.256,
+   "turnover24h": 34927.49394,
+   "volume_contracts_24h": 16035.2,
+   "notional_check": 3617.5411200000003,
+   "open_interest_usdt": 376512.83999999997
+  },
+  {
+   "symbol": "ATHUSDTM",
+   "base": "ATH",
+   "multiplier": 10.0,
+   "price": 0.002629,
+   "turnover24h": 34835.51856,
+   "volume_contracts_24h": 13742520.0,
+   "notional_check": 361290.85079999996,
+   "open_interest_usdt": 74438.40793999999
+  },
+  {
+   "symbol": "PYTHUSDTM",
+   "base": "PYTH",
+   "multiplier": 10.0,
+   "price": 0.03816,
+   "turnover24h": 34551.7622,
+   "volume_contracts_24h": 925540.0,
+   "notional_check": 353186.064,
+   "open_interest_usdt": 1066661.7614
+  },
+  {
+   "symbol": "MIRAUSDTM",
+   "base": "MIRA",
+   "multiplier": 10.0,
+   "price": 0.025567,
+   "turnover24h": 34166.63188,
+   "volume_contracts_24h": 1354760.0,
+   "notional_check": 346371.4892,
+   "open_interest_usdt": 152252.43084000002
+  },
+  {
+   "symbol": "TRUTHUSDTM",
+   "base": "TRUTH",
+   "multiplier": 100.0,
+   "price": 0.004647,
+   "turnover24h": 34049.2206,
+   "volume_contracts_24h": 7294200.0,
+   "notional_check": 3389614.74,
+   "open_interest_usdt": 239140.19640000002
+  },
+  {
+   "symbol": "SQDUSDTM",
+   "base": "SQD",
+   "multiplier": 10.0,
+   "price": 0.01016,
+   "turnover24h": 33825.6378,
+   "volume_contracts_24h": 3395520.0,
+   "notional_check": 344984.832,
+   "open_interest_usdt": 121711.9232
+  },
+  {
+   "symbol": "RECALLUSDTM",
+   "base": "RECALL",
+   "multiplier": 10.0,
+   "price": 0.01689,
+   "turnover24h": 32977.713,
+   "volume_contracts_24h": 2018960.0,
+   "notional_check": 341002.344,
+   "open_interest_usdt": 111866.7744
+  },
+  {
+   "symbol": "BBUSDTM",
+   "base": "BB",
+   "multiplier": 10.0,
+   "price": 0.00325,
+   "turnover24h": 32684.819,
+   "volume_contracts_24h": 9900840.0,
+   "notional_check": 321777.3,
+   "open_interest_usdt": 92833.03139999999
+  },
+  {
+   "symbol": "SUPERUSDTM",
+   "base": "SUPER",
+   "multiplier": 10.0,
+   "price": 0.0966,
+   "turnover24h": 32036.74,
+   "volume_contracts_24h": 352080.0,
+   "notional_check": 340109.28,
+   "open_interest_usdt": 149657.55000000002
+  },
+  {
+   "symbol": "RVNUSDTM",
+   "base": "RVN",
+   "multiplier": 10.0,
+   "price": 0.000481,
+   "turnover24h": 31063.52418,
+   "volume_contracts_24h": 67163480.0,
+   "notional_check": 323056.33879999997,
+   "open_interest_usdt": 76873.62202
+  },
+  {
+   "symbol": "OGNUSDTM",
+   "base": "OGN",
+   "multiplier": 10.0,
+   "price": 0.01653,
+   "turnover24h": 30930.7656,
+   "volume_contracts_24h": 1933880.0,
+   "notional_check": 319670.364,
+   "open_interest_usdt": 188341.6608
+  },
+  {
+   "symbol": "ROBOUSDTM",
+   "base": "ROBO",
+   "multiplier": 100.0,
+   "price": 0.002682,
+   "turnover24h": 30857.1898,
+   "volume_contracts_24h": 11583000.0,
+   "notional_check": 3106560.6,
+   "open_interest_usdt": 59925.8034
+  },
+  {
+   "symbol": "1000000MOGUSDTM",
+   "base": "1000000MOG",
+   "multiplier": 1.0,
+   "price": 0.0503,
+   "turnover24h": 30148.6148,
+   "volume_contracts_24h": 603798.0,
+   "notional_check": 30371.039399999998,
+   "open_interest_usdt": 73210.8955
+  },
+  {
+   "symbol": "JTOUSDTM",
+   "base": "JTO",
+   "multiplier": 1.0,
+   "price": 0.1761,
+   "turnover24h": 29735.3794,
+   "volume_contracts_24h": 171840.0,
+   "notional_check": 30261.024,
+   "open_interest_usdt": 199388.1684
+  },
+  {
+   "symbol": "BABYUSDTM",
+   "base": "BABY",
+   "multiplier": 10.0,
+   "price": 0.00494,
+   "turnover24h": 29524.9594,
+   "volume_contracts_24h": 6189420.0,
+   "notional_check": 305757.348,
+   "open_interest_usdt": 259543.0052
+  },
+  {
+   "symbol": "SHELLUSDTM",
+   "base": "SHELL",
+   "multiplier": 10.0,
+   "price": 0.02823,
+   "turnover24h": 29310.8756,
+   "volume_contracts_24h": 1122240.0,
+   "notional_check": 316808.352,
+   "open_interest_usdt": 87205.0107
+  },
+  {
+   "symbol": "XTZUSDTM",
+   "base": "XTZ",
+   "multiplier": 1.0,
+   "price": 0.1808,
+   "turnover24h": 29052.8062,
+   "volume_contracts_24h": 163248.0,
+   "notional_check": 29515.2384,
+   "open_interest_usdt": 234511.745
+  },
+  {
+   "symbol": "SANDUSDTM",
+   "base": "SAND",
+   "multiplier": 1.0,
+   "price": 0.02828,
+   "turnover24h": 28870.85466,
+   "volume_contracts_24h": 1049666.0,
+   "notional_check": 29684.55448,
+   "open_interest_usdt": 659744.4575
+  },
+  {
+   "symbol": "ACHUSDTM",
+   "base": "ACH",
+   "multiplier": 100.0,
+   "price": 0.00239,
+   "turnover24h": 28829.382,
+   "volume_contracts_24h": 12376800.0,
+   "notional_check": 2958055.2,
+   "open_interest_usdt": 70302.80600000001
+  },
+  {
+   "symbol": "BANDUSDTM",
+   "base": "BAND",
+   "multiplier": 0.1,
+   "price": 0.135,
+   "turnover24h": 28532.49736,
+   "volume_contracts_24h": 226444.0,
+   "notional_check": 3056.9940000000006,
+   "open_interest_usdt": 45054.58006000001
+  },
+  {
+   "symbol": "XAIUSDTM",
+   "base": "XAI",
+   "multiplier": 1.0,
+   "price": 0.00439,
+   "turnover24h": 28425.96028,
+   "volume_contracts_24h": 6580072.0,
+   "notional_check": 28886.516079999998,
+   "open_interest_usdt": 77471.0772
+  },
+  {
+   "symbol": "TOWNSUSDTM",
+   "base": "TOWNS",
+   "multiplier": 100.0,
+   "price": 0.000578,
+   "turnover24h": 28051.7616,
+   "volume_contracts_24h": 48843400.0,
+   "notional_check": 2823148.5199999996,
+   "open_interest_usdt": 82759.01759999999
+  },
+  {
+   "symbol": "ENSUSDTM",
+   "base": "ENS",
+   "multiplier": 0.1,
+   "price": 2.864,
+   "turnover24h": 28026.425,
+   "volume_contracts_24h": 10074.8,
+   "notional_check": 2885.42272,
+   "open_interest_usdt": 182651.89960000003
+  },
+  {
+   "symbol": "BLURUSDTM",
+   "base": "BLUR",
+   "multiplier": 1.0,
+   "price": 0.00266,
+   "turnover24h": 27767.7965,
+   "volume_contracts_24h": 10618024.0,
+   "notional_check": 28243.94384,
+   "open_interest_usdt": 127271.7831
+  },
+  {
+   "symbol": "AXSUSDTM",
+   "base": "AXS",
+   "multiplier": 0.1,
+   "price": 0.529,
+   "turnover24h": 27748.6906,
+   "volume_contracts_24h": 53674.4,
+   "notional_check": 2839.3757600000004,
+   "open_interest_usdt": 223916.33670000004
+  },
+  {
+   "symbol": "CGPTUSDTM",
+   "base": "CGPT",
+   "multiplier": 10.0,
+   "price": 0.01013,
+   "turnover24h": 27656.3998,
+   "volume_contracts_24h": 2787340.0,
+   "notional_check": 282357.542,
+   "open_interest_usdt": 105063.82920000001
+  },
+  {
+   "symbol": "ALTUSDTM",
+   "base": "ALT",
+   "multiplier": 10.0,
+   "price": 0.003876,
+   "turnover24h": 27486.95036,
+   "volume_contracts_24h": 7367040.0,
+   "notional_check": 285546.4704,
+   "open_interest_usdt": 213339.5832
+  },
+  {
+   "symbol": "DYMUSDTM",
+   "base": "DYM",
+   "multiplier": 0.1,
+   "price": 0.00833,
+   "turnover24h": 27320.291928,
+   "volume_contracts_24h": 3355257.6,
+   "notional_check": 2794.9295808,
+   "open_interest_usdt": 39938.215821000005
+  },
+  {
+   "symbol": "NILUSDTM",
+   "base": "NIL",
+   "multiplier": 1.0,
+   "price": 0.03357,
+   "turnover24h": 27319.26384,
+   "volume_contracts_24h": 834840.0,
+   "notional_check": 28025.578800000003,
+   "open_interest_usdt": 26975.51766
+  },
+  {
+   "symbol": "NAORISUSDTM",
+   "base": "NAORIS",
+   "multiplier": 10.0,
+   "price": 0.01702,
+   "turnover24h": 27212.8436,
+   "volume_contracts_24h": 1663440.0,
+   "notional_check": 283117.488,
+   "open_interest_usdt": 68579.66459999999
+  },
+  {
+   "symbol": "ONEUSDTM",
+   "base": "ONE",
+   "multiplier": 10.0,
+   "price": 0.000924,
+   "turnover24h": 26768.9381,
+   "volume_contracts_24h": 29929420.0,
+   "notional_check": 276547.8408,
+   "open_interest_usdt": 462093.47184
+  },
+  {
+   "symbol": "QUSDTM",
+   "base": "Q",
+   "multiplier": 100.0,
+   "price": 0.024061,
+   "turnover24h": 26761.1364,
+   "volume_contracts_24h": 1100200.0,
+   "notional_check": 2647191.2199999997,
+   "open_interest_usdt": 254024.00749999998
+  },
+  {
+   "symbol": "COTIUSDTM",
+   "base": "COTI",
+   "multiplier": 10.0,
+   "price": 0.00577,
+   "turnover24h": 26535.6168,
+   "volume_contracts_24h": 4807360.0,
+   "notional_check": 277384.672,
+   "open_interest_usdt": 354090.18240000005
+  },
+  {
+   "symbol": "MEWUSDTM",
+   "base": "MEW",
+   "multiplier": 100.0,
+   "price": 0.0002699,
+   "turnover24h": 25856.80138,
+   "volume_contracts_24h": 98075600.0,
+   "notional_check": 2647060.444,
+   "open_interest_usdt": 156679.05951
+  },
+  {
+   "symbol": "TRIAUSDTM",
+   "base": "TRIA",
+   "multiplier": 100.0,
+   "price": 0.002248,
+   "turnover24h": 25694.9654,
+   "volume_contracts_24h": 12459600.0,
+   "notional_check": 2800918.08,
+   "open_interest_usdt": 169445.91999999998
+  },
+  {
+   "symbol": "SPKUSDTM",
+   "base": "SPK",
+   "multiplier": 100.0,
+   "price": 0.01544,
+   "turnover24h": 25636.914,
+   "volume_contracts_24h": 1696600.0,
+   "notional_check": 2619550.4,
+   "open_interest_usdt": 167079.328
+  },
+  {
+   "symbol": "KAITOUSDTM",
+   "base": "KAITO",
+   "multiplier": 1.0,
+   "price": 0.1115,
+   "turnover24h": 25551.8876,
+   "volume_contracts_24h": 235330.0,
+   "notional_check": 26239.295000000002,
+   "open_interest_usdt": 354612.4904
+  },
+  {
+   "symbol": "IDUSDTM",
+   "base": "ID",
+   "multiplier": 10.0,
+   "price": 0.01697,
+   "turnover24h": 24846.9194,
+   "volume_contracts_24h": 1458400.0,
+   "notional_check": 247490.47999999998,
+   "open_interest_usdt": 28801.3143
+  },
+  {
+   "symbol": "PIXELUSDTM",
+   "base": "PIXEL",
+   "multiplier": 1.0,
+   "price": 0.002496,
+   "turnover24h": 24689.542238,
+   "volume_contracts_24h": 10294294.0,
+   "notional_check": 25694.557824,
+   "open_interest_usdt": 77260.682304
+  },
+  {
+   "symbol": "BRETTUSDTM",
+   "base": "BRETT",
+   "multiplier": 10.0,
+   "price": 0.002462,
+   "turnover24h": 24525.26386,
+   "volume_contracts_24h": 10217760.0,
+   "notional_check": 251561.25120000003,
+   "open_interest_usdt": 52559.3022
+  },
+  {
+   "symbol": "EULUSDTM",
+   "base": "EUL",
+   "multiplier": 0.1,
+   "price": 0.6807,
+   "turnover24h": 24346.22368,
+   "volume_contracts_24h": 36562.2,
+   "notional_check": 2488.7889539999996,
+   "open_interest_usdt": 78706.82241
+  },
+  {
+   "symbol": "CVXUSDTM",
+   "base": "CVX",
+   "multiplier": 1.0,
+   "price": 0.895,
+   "turnover24h": 24315.422,
+   "volume_contracts_24h": 27994.0,
+   "notional_check": 25054.63,
+   "open_interest_usdt": 89686.08
+  },
+  {
+   "symbol": "BIRBUSDTM",
+   "base": "BIRB",
+   "multiplier": 10.0,
+   "price": 0.08547,
+   "turnover24h": 24288.4638,
+   "volume_contracts_24h": 282800.0,
+   "notional_check": 241709.16,
+   "open_interest_usdt": 66568.3095
+  },
+  {
+   "symbol": "CFXUSDTM",
+   "base": "CFX",
+   "multiplier": 10.0,
+   "price": 0.02926,
+   "turnover24h": 23941.408,
+   "volume_contracts_24h": 836220.0,
+   "notional_check": 244677.972,
+   "open_interest_usdt": 398038.11740000005
+  },
+  {
+   "symbol": "IOTXUSDTM",
+   "base": "IOTX",
+   "multiplier": 10.0,
+   "price": 0.002523,
+   "turnover24h": 23677.20212,
+   "volume_contracts_24h": 9480960.0,
+   "notional_check": 239204.6208,
+   "open_interest_usdt": 152498.52159000002
+  },
+  {
+   "symbol": "ENJUSDTM",
+   "base": "ENJ",
+   "multiplier": 1.0,
+   "price": 0.01553,
+   "turnover24h": 23606.89924,
+   "volume_contracts_24h": 1579792.0,
+   "notional_check": 24534.16976,
+   "open_interest_usdt": 300336.58368000004
+  },
+  {
+   "symbol": "TAGUSDTM",
+   "base": "TAG",
+   "multiplier": 1000.0,
+   "price": 0.0007024,
+   "turnover24h": 23444.728,
+   "volume_contracts_24h": 33716000.0,
+   "notional_check": 23682118.400000002,
+   "open_interest_usdt": 99176.7728
+  },
+  {
+   "symbol": "COMPUSDTM",
+   "base": "COMP",
+   "multiplier": 0.01,
+   "price": 10.09,
+   "turnover24h": 23203.399,
+   "volume_contracts_24h": 2336.64,
+   "notional_check": 235.76697599999997,
+   "open_interest_usdt": 451038.528
+  },
+  {
+   "symbol": "WUSDTM",
+   "base": "W",
+   "multiplier": 1.0,
+   "price": 0.00613,
+   "turnover24h": 23183.18896,
+   "volume_contracts_24h": 3852932.0,
+   "notional_check": 23618.47316,
+   "open_interest_usdt": 44954.28144
+  },
+  {
+   "symbol": "INXUSDTM",
+   "base": "INX",
+   "multiplier": 100.0,
+   "price": 0.002744,
+   "turnover24h": 22953.251,
+   "volume_contracts_24h": 8362400.0,
+   "notional_check": 2294642.56,
+   "open_interest_usdt": 190346.43
+  },
+  {
+   "symbol": "BATUSDTM",
+   "base": "BAT",
+   "multiplier": 1.0,
+   "price": 0.0649,
+   "turnover24h": 22906.8388,
+   "volume_contracts_24h": 364810.0,
+   "notional_check": 23676.168999999998,
+   "open_interest_usdt": 492349.15170000005
+  },
+  {
+   "symbol": "EDUUSDTM",
+   "base": "EDU",
+   "multiplier": 1.0,
+   "price": 0.03221,
+   "turnover24h": 22557.30704,
+   "volume_contracts_24h": 702434.0,
+   "notional_check": 22625.39914,
+   "open_interest_usdt": 978906.1516000001
+  },
+  {
+   "symbol": "VANAUSDTM",
+   "base": "VANA",
+   "multiplier": 0.1,
+   "price": 0.599,
+   "turnover24h": 22556.5454,
+   "volume_contracts_24h": 38465.4,
+   "notional_check": 2304.07746,
+   "open_interest_usdt": 430861.41880000004
+  },
+  {
+   "symbol": "TRBUSDTM",
+   "base": "TRB",
+   "multiplier": 0.1,
+   "price": 11.955,
+   "turnover24h": 22480.539,
+   "volume_contracts_24h": 1924.4,
+   "notional_check": 2300.6202000000003,
+   "open_interest_usdt": 252134.53650000005
+  },
+  {
+   "symbol": "MINAUSDTM",
+   "base": "MINA",
+   "multiplier": 1.0,
+   "price": 0.03566,
+   "turnover24h": 22477.05514,
+   "volume_contracts_24h": 642896.0,
+   "notional_check": 22925.671359999997,
+   "open_interest_usdt": 333591.02687999996
+  },
+  {
+   "symbol": "PARTIUSDTM",
+   "base": "PARTI",
+   "multiplier": 10.0,
+   "price": 0.0292,
+   "turnover24h": 22366.886,
+   "volume_contracts_24h": 780440.0,
+   "notional_check": 227888.48,
+   "open_interest_usdt": 29637.965
+  },
+  {
+   "symbol": "REZUSDTM",
+   "base": "REZ",
+   "multiplier": 10.0,
+   "price": 0.002417,
+   "turnover24h": 22109.71264,
+   "volume_contracts_24h": 9630860.0,
+   "notional_check": 232777.88619999998,
+   "open_interest_usdt": 94297.8048
+  },
+  {
+   "symbol": "LUNAUSDTM",
+   "base": "LUNA",
+   "multiplier": 1.0,
+   "price": 0.02711,
+   "turnover24h": 21859.36388,
+   "volume_contracts_24h": 814072.0,
+   "notional_check": 22069.49192,
+   "open_interest_usdt": 177164.10862
+  },
+  {
+   "symbol": "ARKMUSDTM",
+   "base": "ARKM",
+   "multiplier": 1.0,
+   "price": 0.0593,
+   "turnover24h": 21770.1226,
+   "volume_contracts_24h": 392296.0,
+   "notional_check": 23263.1528,
+   "open_interest_usdt": 71766.8352
+  },
+  {
+   "symbol": "KNCUSDTM",
+   "base": "KNC",
+   "multiplier": 1.0,
+   "price": 0.0845,
+   "turnover24h": 21559.3008,
+   "volume_contracts_24h": 260672.0,
+   "notional_check": 22026.784000000003,
+   "open_interest_usdt": 62598.698500000006
+  },
+  {
+   "symbol": "ALICEUSDTM",
+   "base": "ALICE",
+   "multiplier": 0.1,
+   "price": 0.081,
+   "turnover24h": 21421.50238,
+   "volume_contracts_24h": 272819.0,
+   "notional_check": 2209.8339,
+   "open_interest_usdt": 43675.070400000004
+  },
+  {
+   "symbol": "CFGUSDTM",
+   "base": "CFG",
+   "multiplier": 10.0,
+   "price": 0.0614,
+   "turnover24h": 21392.442,
+   "volume_contracts_24h": 359540.0,
+   "notional_check": 220757.56,
+   "open_interest_usdt": 107189.664
+  },
+  {
+   "symbol": "XPINUSDTM",
+   "base": "XPIN",
+   "multiplier": 1000.0,
+   "price": 0.0006782,
+   "turnover24h": 21284.602,
+   "volume_contracts_24h": 31204000.0,
+   "notional_check": 21162552.8,
+   "open_interest_usdt": 149429.8406
+  },
+  {
+   "symbol": "KITEUSDTM",
+   "base": "KITE",
+   "multiplier": 10.0,
+   "price": 0.06428,
+   "turnover24h": 21232.2548,
+   "volume_contracts_24h": 327720.0,
+   "notional_check": 210658.41600000003,
+   "open_interest_usdt": 73095.7248
+  },
+  {
+   "symbol": "BELUSDTM",
+   "base": "BEL",
+   "multiplier": 1.0,
+   "price": 0.0748,
+   "turnover24h": 21176.4206,
+   "volume_contracts_24h": 282170.0,
+   "notional_check": 21106.316000000003,
+   "open_interest_usdt": 19907.571200000002
+  },
+  {
+   "symbol": "GRIFFAINUSDTM",
+   "base": "GRIFFAIN",
+   "multiplier": 1.0,
+   "price": 0.00817,
+   "turnover24h": 21107.1818,
+   "volume_contracts_24h": 2604632.0,
+   "notional_check": 21279.84344,
+   "open_interest_usdt": 35351.81876
+  },
+  {
+   "symbol": "GRTUSDTM",
+   "base": "GRT",
+   "multiplier": 1.0,
+   "price": 0.01343,
+   "turnover24h": 20985.72804,
+   "volume_contracts_24h": 1600058.0,
+   "notional_check": 21488.77894,
+   "open_interest_usdt": 548220.87628
+  },
+  {
+   "symbol": "GWEIUSDTM",
+   "base": "GWEI",
+   "multiplier": 100.0,
+   "price": 0.015427,
+   "turnover24h": 20841.3048,
+   "volume_contracts_24h": 1295600.0,
+   "notional_check": 1998722.1199999999,
+   "open_interest_usdt": 97489.03039999999
+  },
+  {
+   "symbol": "HUMAUSDTM",
+   "base": "HUMA",
+   "multiplier": 10.0,
+   "price": 0.005424,
+   "turnover24h": 20610.58664,
+   "volume_contracts_24h": 3897460.0,
+   "notional_check": 211398.2304,
+   "open_interest_usdt": 216576.95712
+  },
+  {
+   "symbol": "YGGUSDTM",
+   "base": "YGG",
+   "multiplier": 0.1,
+   "price": 0.01834,
+   "turnover24h": 20490.980094,
+   "volume_contracts_24h": 1158715.0,
+   "notional_check": 2125.08331,
+   "open_interest_usdt": 71720.07571399999
+  },
+  {
+   "symbol": "PEOPLEUSDTM",
+   "base": "PEOPLE",
+   "multiplier": 10.0,
+   "price": 0.00427,
+   "turnover24h": 20420.9072,
+   "volume_contracts_24h": 4980820.0,
+   "notional_check": 212681.01400000002,
+   "open_interest_usdt": 122749.84512000001
+  },
+  {
+   "symbol": "DOODUSDTM",
+   "base": "DOOD",
+   "multiplier": 1000.0,
+   "price": 0.001044,
+   "turnover24h": 20394.684,
+   "volume_contracts_24h": 19854000.0,
+   "notional_check": 20727576.0,
+   "open_interest_usdt": 522317.376
+  },
+  {
+   "symbol": "C98USDTM",
+   "base": "C98",
+   "multiplier": 1.0,
+   "price": 0.00688,
+   "turnover24h": 20179.2173,
+   "volume_contracts_24h": 3025128.0,
+   "notional_check": 20812.88064,
+   "open_interest_usdt": 38024.50693
+  },
+  {
+   "symbol": "BLUAIUSDTM",
+   "base": "BLUAI",
+   "multiplier": 100.0,
+   "price": 0.00669,
+   "turnover24h": 20097.94,
+   "volume_contracts_24h": 3068600.0,
+   "notional_check": 2052893.4,
+   "open_interest_usdt": 227860.53999999998
+  },
+  {
+   "symbol": "TAKEUSDTM",
+   "base": "TAKE",
+   "multiplier": 10.0,
+   "price": 0.05053,
+   "turnover24h": 20044.2838,
+   "volume_contracts_24h": 402440.0,
+   "notional_check": 203352.932,
+   "open_interest_usdt": 13998.1491
+  },
+  {
+   "symbol": "MEUSDTM",
+   "base": "ME",
+   "multiplier": 0.1,
+   "price": 0.0279,
+   "turnover24h": 19750.314078,
+   "volume_contracts_24h": 726284.0,
+   "notional_check": 2026.3323600000003,
+   "open_interest_usdt": 60763.78944000001
+  },
+  {
+   "symbol": "XPTUSDTM",
+   "base": "XPT",
+   "multiplier": 0.001,
+   "price": 1384.68,
+   "turnover24h": 19643.2246,
+   "volume_contracts_24h": 13.97,
+   "notional_check": 19.343979600000004,
+   "open_interest_usdt": 220884.85375
+  },
+  {
+   "symbol": "HYPERUSDTM",
+   "base": "HYPER",
+   "multiplier": 10.0,
+   "price": 0.03456,
+   "turnover24h": 19630.9968,
+   "volume_contracts_24h": 558620.0,
+   "notional_check": 193059.07200000001,
+   "open_interest_usdt": 9044.356300000001
+  },
+  {
+   "symbol": "LISTAUSDTM",
+   "base": "LISTA",
+   "multiplier": 1.0,
+   "price": 0.07915,
+   "turnover24h": 19523.03676,
+   "volume_contracts_24h": 245636.0,
+   "notional_check": 19442.0894,
+   "open_interest_usdt": 69084.51926999999
+  },
+  {
+   "symbol": "THEUSDTM",
+   "base": "THE",
+   "multiplier": 1.0,
+   "price": 0.02014,
+   "turnover24h": 19441.72592,
+   "volume_contracts_24h": 986110.0,
+   "notional_check": 19860.255400000002,
+   "open_interest_usdt": 26752.364800000003
+  },
+  {
+   "symbol": "AUCTIONUSDTM",
+   "base": "AUCTION",
+   "multiplier": 0.1,
+   "price": 2.038,
+   "turnover24h": 19419.7948,
+   "volume_contracts_24h": 9822.8,
+   "notional_check": 2001.8866399999997,
+   "open_interest_usdt": 21797.88
+  },
+  {
+   "symbol": "LPTUSDTM",
+   "base": "LPT",
+   "multiplier": 1.0,
+   "price": 0.665,
+   "turnover24h": 19376.778,
+   "volume_contracts_24h": 29896.0,
+   "notional_check": 19880.84,
+   "open_interest_usdt": 34743.222
+  },
+  {
+   "symbol": "SSVUSDTM",
+   "base": "SSV",
+   "multiplier": 0.1,
+   "price": 1.717,
+   "turnover24h": 19366.5772,
+   "volume_contracts_24h": 11604.6,
+   "notional_check": 1992.5098200000002,
+   "open_interest_usdt": 183572.01720000003
+  },
+  {
+   "symbol": "1INCHUSDTM",
+   "base": "1INCH",
+   "multiplier": 1.0,
+   "price": 0.0499,
+   "turnover24h": 19317.371,
+   "volume_contracts_24h": 393904.0,
+   "notional_check": 19655.8096,
+   "open_interest_usdt": 492637.1013
+  },
+  {
+   "symbol": "IOTAUSDTM",
+   "base": "IOTA",
+   "multiplier": 10.0,
+   "price": 0.02325,
+   "turnover24h": 19098.478,
+   "volume_contracts_24h": 837400.0,
+   "notional_check": 194695.5,
+   "open_interest_usdt": 427437.0675
+  },
+  {
+   "symbol": "CYBERUSDTM",
+   "base": "CYBER",
+   "multiplier": 1.0,
+   "price": 0.1596,
+   "turnover24h": 18983.283,
+   "volume_contracts_24h": 122688.0,
+   "notional_check": 19581.0048,
+   "open_interest_usdt": 333918.81899999996
+  },
+  {
+   "symbol": "NOMUSDTM",
+   "base": "NOM",
+   "multiplier": 10.0,
+   "price": 0.000939,
+   "turnover24h": 18971.66804,
+   "volume_contracts_24h": 20482680.0,
+   "notional_check": 192332.3652,
+   "open_interest_usdt": 28085.7618
+  },
+  {
+   "symbol": "KAVAUSDTM",
+   "base": "KAVA",
+   "multiplier": 0.1,
+   "price": 0.02698,
+   "turnover24h": 18914.798548,
+   "volume_contracts_24h": 703631.8,
+   "notional_check": 1898.3985964000003,
+   "open_interest_usdt": 99375.325
+  },
+  {
+   "symbol": "ORBSUSDTM",
+   "base": "ORBS",
+   "multiplier": 100.0,
+   "price": 0.005401,
+   "turnover24h": 18854.5012,
+   "volume_contracts_24h": 3485600.0,
+   "notional_check": 1882572.56,
+   "open_interest_usdt": 26256.1388
+  },
+  {
+   "symbol": "CHRUSDTM",
+   "base": "CHR",
+   "multiplier": 1.0,
+   "price": 0.0116,
+   "turnover24h": 18849.49304,
+   "volume_contracts_24h": 1685832.0,
+   "notional_check": 19555.6512,
+   "open_interest_usdt": 37092.079679999995
+  },
+  {
+   "symbol": "PROMUSDTM",
+   "base": "PROM",
+   "multiplier": 0.1,
+   "price": 4.0518,
+   "turnover24h": 18818.6491,
+   "volume_contracts_24h": 4549.4,
+   "notional_check": 1843.325892,
+   "open_interest_usdt": 314994.22524
+  },
+  {
+   "symbol": "MANAUSDTM",
+   "base": "MANA",
+   "multiplier": 1.0,
+   "price": 0.0462,
+   "turnover24h": 18733.2658,
+   "volume_contracts_24h": 414800.0,
+   "notional_check": 19163.76,
+   "open_interest_usdt": 419001.3366
+  },
+  {
+   "symbol": "MAGICUSDTM",
+   "base": "MAGIC",
+   "multiplier": 1.0,
+   "price": 0.08007,
+   "turnover24h": 18561.58354,
+   "volume_contracts_24h": 256610.0,
+   "notional_check": 20546.7627,
+   "open_interest_usdt": 21540.75216
+  },
+  {
+   "symbol": "KOMAUSDTM",
+   "base": "KOMA",
+   "multiplier": 10.0,
+   "price": 0.01115,
+   "turnover24h": 18500.4282,
+   "volume_contracts_24h": 1608660.0,
+   "notional_check": 179365.59,
+   "open_interest_usdt": 53864.758
+  },
+  {
+   "symbol": "USUALUSDTM",
+   "base": "USUAL",
+   "multiplier": 1.0,
+   "price": 0.01026,
+   "turnover24h": 18456.23172,
+   "volume_contracts_24h": 1790004.0,
+   "notional_check": 18365.44104,
+   "open_interest_usdt": 9421.40916
+  },
+  {
+   "symbol": "RSRUSDTM",
+   "base": "RSR",
+   "multiplier": 100.0,
+   "price": 0.000929,
+   "turnover24h": 18058.4234,
+   "volume_contracts_24h": 20013000.0,
+   "notional_check": 1859207.7,
+   "open_interest_usdt": 314995.2489
+  },
+  {
+   "symbol": "AGLDUSDTM",
+   "base": "AGLD",
+   "multiplier": 1.0,
+   "price": 0.1073,
+   "turnover24h": 18050.8896,
+   "volume_contracts_24h": 174002.0,
+   "notional_check": 18670.4146,
+   "open_interest_usdt": 42867.792
+  },
+  {
+   "symbol": "STOUSDTM",
+   "base": "STO",
+   "multiplier": 10.0,
+   "price": 0.01566,
+   "turnover24h": 17967.9742,
+   "volume_contracts_24h": 1166840.0,
+   "notional_check": 182727.144,
+   "open_interest_usdt": 84644.0536
+  },
+  {
+   "symbol": "JOEUSDTM",
+   "base": "JOE",
+   "multiplier": 1.0,
+   "price": 0.01703,
+   "turnover24h": 17962.11186,
+   "volume_contracts_24h": 1099058.0,
+   "notional_check": 18716.95774,
+   "open_interest_usdt": 13016.78778
+  },
+  {
+   "symbol": "KAIAUSDTM",
+   "base": "KAIA",
+   "multiplier": 10.0,
+   "price": 0.02416,
+   "turnover24h": 17925.9934,
+   "volume_contracts_24h": 754180.0,
+   "notional_check": 182209.888,
+   "open_interest_usdt": 90828.936
+  },
+  {
+   "symbol": "MASKUSDTM",
+   "base": "MASK",
+   "multiplier": 0.1,
+   "price": 0.2142,
+   "turnover24h": 17841.32794,
+   "volume_contracts_24h": 85217.0,
+   "notional_check": 1825.34814,
+   "open_interest_usdt": 46205.48016
+  },
+  {
+   "symbol": "ASTRUSDTM",
+   "base": "ASTR",
+   "multiplier": 10.0,
+   "price": 0.003664,
+   "turnover24h": 17713.6845,
+   "volume_contracts_24h": 5013280.0,
+   "notional_check": 183686.5792,
+   "open_interest_usdt": 25067.402560000002
+  },
+  {
+   "symbol": "ARKUSDTM",
+   "base": "ARK",
+   "multiplier": 10.0,
+   "price": 0.1332,
+   "turnover24h": 17687.958,
+   "volume_contracts_24h": 138260.0,
+   "notional_check": 184162.32,
+   "open_interest_usdt": 153507.042
+  },
+  {
+   "symbol": "MERLUSDTM",
+   "base": "MERL",
+   "multiplier": 1.0,
+   "price": 0.02519,
+   "turnover24h": 17687.19436,
+   "volume_contracts_24h": 712372.0,
+   "notional_check": 17944.65068,
+   "open_interest_usdt": 58940.745930000005
+  },
+  {
+   "symbol": "TOSHIUSDTM",
+   "base": "TOSHI",
+   "multiplier": 1000.0,
+   "price": 6.957e-05,
+   "turnover24h": 17561.8083,
+   "volume_contracts_24h": 259826000.0,
+   "notional_check": 18076094.82,
+   "open_interest_usdt": 27329.86892
+  },
+  {
+   "symbol": "FLUIDUSDTM",
+   "base": "FLUID",
+   "multiplier": 1.0,
+   "price": 1.143,
+   "turnover24h": 17524.51,
+   "volume_contracts_24h": 16374.0,
+   "notional_check": 18715.482,
+   "open_interest_usdt": 56708.548
+  },
+  {
+   "symbol": "PORTALUSDTM",
+   "base": "PORTAL",
+   "multiplier": 1.0,
+   "price": 0.01491,
+   "turnover24h": 17453.408,
+   "volume_contracts_24h": 1178014.0,
+   "notional_check": 17564.188739999998,
+   "open_interest_usdt": 69723.01686
+  },
+  {
+   "symbol": "GMTUSDTM",
+   "base": "GMT",
+   "multiplier": 1.0,
+   "price": 0.00429,
+   "turnover24h": 17339.61102,
+   "volume_contracts_24h": 4107424.0,
+   "notional_check": 17620.848960000003,
+   "open_interest_usdt": 65359.09380000001
+  },
+  {
+   "symbol": "WOOUSDTM",
+   "base": "WOO",
+   "multiplier": 1.0,
+   "price": 0.0094,
+   "turnover24h": 17068.41528,
+   "volume_contracts_24h": 1844870.0,
+   "notional_check": 17341.778000000002,
+   "open_interest_usdt": 44926.0498
+  },
+  {
+   "symbol": "MTLUSDTM",
+   "base": "MTL",
+   "multiplier": 1.0,
+   "price": 0.1746,
+   "turnover24h": 16942.5362,
+   "volume_contracts_24h": 98392.0,
+   "notional_check": 17179.2432,
+   "open_interest_usdt": 64762.4574
+  },
+  {
+   "symbol": "SONICUSDTM",
+   "base": "SONIC",
+   "multiplier": 1.0,
+   "price": 0.01667,
+   "turnover24h": 16923.45048,
+   "volume_contracts_24h": 1030112.0,
+   "notional_check": 17171.96704,
+   "open_interest_usdt": 121576.4771
+  },
+  {
+   "symbol": "ZKCUSDTM",
+   "base": "ZKC",
+   "multiplier": 1.0,
+   "price": 0.01792,
+   "turnover24h": 16832.78242,
+   "volume_contracts_24h": 972250.0,
+   "notional_check": 17422.719999999998,
+   "open_interest_usdt": 161669.2598
+  },
+  {
+   "symbol": "FLOWUSDTM",
+   "base": "FLOW",
+   "multiplier": 0.1,
+   "price": 0.01264,
+   "turnover24h": 16802.665522,
+   "volume_contracts_24h": 1390758.0,
+   "notional_check": 1757.9181120000003,
+   "open_interest_usdt": 60804.817395000005
+  },
+  {
+   "symbol": "MOCAUSDTM",
+   "base": "MOCA",
+   "multiplier": 10.0,
+   "price": 0.00445,
+   "turnover24h": 16740.0226,
+   "volume_contracts_24h": 3845020.0,
+   "notional_check": 171103.38999999998,
+   "open_interest_usdt": 2600.6412
+  },
+  {
+   "symbol": "RAREUSDTM",
+   "base": "RARE",
+   "multiplier": 10.0,
+   "price": 0.00926,
+   "turnover24h": 16545.8468,
+   "volume_contracts_24h": 1812440.0,
+   "notional_check": 167831.944,
+   "open_interest_usdt": 42511.9192
+  },
+  {
+   "symbol": "BTRUSDTM",
+   "base": "BTR",
+   "multiplier": 10.0,
+   "price": 0.04343,
+   "turnover24h": 16310.2202,
+   "volume_contracts_24h": 371640.0,
+   "notional_check": 161403.252,
+   "open_interest_usdt": 377044.9281
+  },
+  {
+   "symbol": "B2USDTM",
+   "base": "B2",
+   "multiplier": 1.0,
+   "price": 0.4545,
+   "turnover24h": 16307.2534,
+   "volume_contracts_24h": 35418.0,
+   "notional_check": 16097.481,
+   "open_interest_usdt": 284476.5495
+  },
+  {
+   "symbol": "ACUUSDTM",
+   "base": "ACU",
+   "multiplier": 10.0,
+   "price": 0.09043,
+   "turnover24h": 16258.644,
+   "volume_contracts_24h": 191260.0,
+   "notional_check": 172956.418,
+   "open_interest_usdt": 44439.650200000004
+  },
+  {
+   "symbol": "SENTUSDTM",
+   "base": "SENT",
+   "multiplier": 10.0,
+   "price": 0.02793,
+   "turnover24h": 16092.3512,
+   "volume_contracts_24h": 599360.0,
+   "notional_check": 167401.248,
+   "open_interest_usdt": 120449.40209999999
+  },
+  {
+   "symbol": "TREEUSDTM",
+   "base": "TREE",
+   "multiplier": 1.0,
+   "price": 0.02243,
+   "turnover24h": 15815.85912,
+   "volume_contracts_24h": 744370.0,
+   "notional_check": 16696.2191,
+   "open_interest_usdt": 35035.28028
+  },
+  {
+   "symbol": "GASUSDTM",
+   "base": "GAS",
+   "multiplier": 1.0,
+   "price": 0.854,
+   "turnover24h": 15447.622,
+   "volume_contracts_24h": 18354.0,
+   "notional_check": 15674.315999999999,
+   "open_interest_usdt": 77214.5548
+  },
+  {
+   "symbol": "ANKRUSDTM",
+   "base": "ANKR",
+   "multiplier": 10.0,
+   "price": 0.002538,
+   "turnover24h": 15260.7408,
+   "volume_contracts_24h": 6212160.0,
+   "notional_check": 157664.6208,
+   "open_interest_usdt": 73243.64824
+  },
+  {
+   "symbol": "GTCUSDTM",
+   "base": "GTC",
+   "multiplier": 1.0,
+   "price": 0.0927,
+   "turnover24h": 15215.1946,
+   "volume_contracts_24h": 167910.0,
+   "notional_check": 15565.257000000001,
+   "open_interest_usdt": 11137.3488
+  },
+  {
+   "symbol": "10000SATSUSDTM",
+   "base": "10000SATS",
+   "multiplier": 1000.0,
+   "price": 6.01e-05,
+   "turnover24h": 15171.6488,
+   "volume_contracts_24h": 257590000.0,
+   "notional_check": 15481159.0,
+   "open_interest_usdt": 10783.9834
+  },
+  {
+   "symbol": "CELOUSDTM",
+   "base": "CELO",
+   "multiplier": 1.0,
+   "price": 0.0502,
+   "turnover24h": 14840.8074,
+   "volume_contracts_24h": 299498.0,
+   "notional_check": 15034.7996,
+   "open_interest_usdt": 121539.4876
+  },
+  {
+   "symbol": "COLLECTUSDTM",
+   "base": "COLLECT",
+   "multiplier": 10.0,
+   "price": 0.03125,
+   "turnover24h": 14734.081,
+   "volume_contracts_24h": 467480.0,
+   "notional_check": 146087.5,
+   "open_interest_usdt": 55405.2404
+  },
+  {
+   "symbol": "SCRUSDTM",
+   "base": "SCR",
+   "multiplier": 1.0,
+   "price": 0.01601,
+   "turnover24h": 14481.56186,
+   "volume_contracts_24h": 940210.0,
+   "notional_check": 15052.7621,
+   "open_interest_usdt": 17530.77389
+  },
+  {
+   "symbol": "GMXUSDTM",
+   "base": "GMX",
+   "multiplier": 0.01,
+   "price": 6.74,
+   "turnover24h": 14401.67752,
+   "volume_contracts_24h": 2138.48,
+   "notional_check": 144.133552,
+   "open_interest_usdt": 160914.95028
+  },
+  {
+   "symbol": "SYRUPUSDTM",
+   "base": "SYRUP",
+   "multiplier": 10.0,
+   "price": 0.06638,
+   "turnover24h": 14387.859,
+   "volume_contracts_24h": 220180.0,
+   "notional_check": 146155.484,
+   "open_interest_usdt": 604325.673
+  },
+  {
+   "symbol": "2ZUSDTM",
+   "base": "2Z",
+   "multiplier": 10.0,
+   "price": 0.01276,
+   "turnover24h": 14245.27166,
+   "volume_contracts_24h": 1154280.0,
+   "notional_check": 147286.128,
+   "open_interest_usdt": 764533.1364000001
+  },
+  {
+   "symbol": "FORMUSDTM",
+   "base": "FORM",
+   "multiplier": 1.0,
+   "price": 0.1181,
+   "turnover24h": 14201.735,
+   "volume_contracts_24h": 124414.0,
+   "notional_check": 14693.2934,
+   "open_interest_usdt": 7794.4104
+  },
+  {
+   "symbol": "ACEUSDTM",
+   "base": "ACE",
+   "multiplier": 0.1,
+   "price": 0.05885,
+   "turnover24h": 14200.845068,
+   "volume_contracts_24h": 244876.4,
+   "notional_check": 1441.097614,
+   "open_interest_usdt": 109525.85858500001
+  },
+  {
+   "symbol": "ONTUSDTM",
+   "base": "ONT",
+   "multiplier": 1.0,
+   "price": 0.03024,
+   "turnover24h": 14168.97562,
+   "volume_contracts_24h": 470506.0,
+   "notional_check": 14228.10144,
+   "open_interest_usdt": 51721.75554
+  },
+  {
+   "symbol": "GUSDTM",
+   "base": "G",
+   "multiplier": 100.0,
+   "price": 0.002471,
+   "turnover24h": 13975.3716,
+   "volume_contracts_24h": 5837800.0,
+   "notional_check": 1442520.3800000001,
+   "open_interest_usdt": 46174.0944
+  },
+  {
+   "symbol": "OPNUSDTM",
+   "base": "OPN",
+   "multiplier": 1.0,
+   "price": 0.0241,
+   "turnover24h": 13894.9865,
+   "volume_contracts_24h": 588932.0,
+   "notional_check": 14193.2612,
+   "open_interest_usdt": 127760.4624
+  },
+  {
+   "symbol": "USTCUSDTM",
+   "base": "USTC",
+   "multiplier": 100.0,
+   "price": 0.003007,
+   "turnover24h": 13367.1894,
+   "volume_contracts_24h": 4504000.0,
+   "notional_check": 1354352.8,
+   "open_interest_usdt": 259420.134926
+  },
+  {
+   "symbol": "LQTYUSDTM",
+   "base": "LQTY",
+   "multiplier": 1.0,
+   "price": 0.1182,
+   "turnover24h": 13181.4758,
+   "volume_contracts_24h": 117636.0,
+   "notional_check": 13904.5752,
+   "open_interest_usdt": 24748.2432
+  },
+  {
+   "symbol": "HOLOUSDTM",
+   "base": "HOLO",
+   "multiplier": 10.0,
+   "price": 0.03419,
+   "turnover24h": 13156.3312,
+   "volume_contracts_24h": 378840.0,
+   "notional_check": 129525.396,
+   "open_interest_usdt": 18887.538
+  },
+  {
+   "symbol": "CLANKERUSDTM",
+   "base": "CLANKER",
+   "multiplier": 0.1,
+   "price": 8.73,
+   "turnover24h": 13036.004,
+   "volume_contracts_24h": 1531.8,
+   "notional_check": 1337.2614,
+   "open_interest_usdt": 112750.37000000001
+  },
+  {
+   "symbol": "PROVEUSDTM",
+   "base": "PROVE",
+   "multiplier": 1.0,
+   "price": 0.09788,
+   "turnover24h": 12973.66794,
+   "volume_contracts_24h": 136712.0,
+   "notional_check": 13381.37056,
+   "open_interest_usdt": 266909.02056000003
+  },
+  {
+   "symbol": "WAXPUSDTM",
+   "base": "WAXP",
+   "multiplier": 1.0,
+   "price": 0.003012,
+   "turnover24h": 12813.382898,
+   "volume_contracts_24h": 4286522.0,
+   "notional_check": 12911.004264,
+   "open_interest_usdt": 10336.83102
+  },
+  {
+   "symbol": "API3USDTM",
+   "base": "API3",
+   "multiplier": 0.1,
+   "price": 0.1482,
+   "turnover24h": 12813.14114,
+   "volume_contracts_24h": 89250.2,
+   "notional_check": 1322.687964,
+   "open_interest_usdt": 39737.42916
+  },
+  {
+   "symbol": "XECUSDTM",
+   "base": "XEC",
+   "multiplier": 100000.0,
+   "price": 4.585e-06,
+   "turnover24h": 12732.7604,
+   "volume_contracts_24h": 2810000000.0,
+   "notional_check": 1288385000.0,
+   "open_interest_usdt": 14390.5477
+  },
+  {
+   "symbol": "AZTECUSDTM",
+   "base": "AZTEC",
+   "multiplier": 100.0,
+   "price": 0.00822,
+   "turnover24h": 12731.026,
+   "volume_contracts_24h": 1570600.0,
+   "notional_check": 1291033.2,
+   "open_interest_usdt": 535295.284
+  },
+  {
+   "symbol": "IMXUSDTM",
+   "base": "IMX",
+   "multiplier": 1.0,
+   "price": 0.0694,
+   "turnover24h": 12599.322,
+   "volume_contracts_24h": 187376.0,
+   "notional_check": 13003.894400000001,
+   "open_interest_usdt": 595188.8019
+  },
+  {
+   "symbol": "BANANAS31USDTM",
+   "base": "BANANAS31",
+   "multiplier": 100.0,
+   "price": 0.005073,
+   "turnover24h": 12591.941,
+   "volume_contracts_24h": 2537800.0,
+   "notional_check": 1287425.9400000002,
+   "open_interest_usdt": 69859.5445
+  },
+  {
+   "symbol": "ARPAUSDTM",
+   "base": "ARPA",
+   "multiplier": 10.0,
+   "price": 0.006916,
+   "turnover24h": 12454.38126,
+   "volume_contracts_24h": 1847700.0,
+   "notional_check": 127786.932,
+   "open_interest_usdt": 33896.57244
+  },
+  {
+   "symbol": "HMSTRUSDTM",
+   "base": "HMSTR",
+   "multiplier": 100.0,
+   "price": 9.55e-05,
+   "turnover24h": 12297.12066,
+   "volume_contracts_24h": 131531200.0,
+   "notional_check": 1256122.96,
+   "open_interest_usdt": 92458.05722999999
+  },
+  {
+   "symbol": "CARVUSDTM",
+   "base": "CARV",
+   "multiplier": 1.0,
+   "price": 0.02053,
+   "turnover24h": 12208.45466,
+   "volume_contracts_24h": 592182.0,
+   "notional_check": 12157.49646,
+   "open_interest_usdt": 39997.887
+  },
+  {
+   "symbol": "USDGUSDTM",
+   "base": "USDG",
+   "multiplier": 1.0,
+   "price": 0.9992,
+   "turnover24h": 12192.5628,
+   "volume_contracts_24h": 12198.0,
+   "notional_check": 12188.2416,
+   "open_interest_usdt": 14375.2476
+  },
+  {
+   "symbol": "QTUMUSDTM",
+   "base": "QTUM",
+   "multiplier": 0.1,
+   "price": 0.556,
+   "turnover24h": 12065.2276,
+   "volume_contracts_24h": 21979.8,
+   "notional_check": 1222.07688,
+   "open_interest_usdt": 201298.78080000004
+  },
+  {
+   "symbol": "TAIKOUSDTM",
+   "base": "TAIKO",
+   "multiplier": 1.0,
+   "price": 0.0444,
+   "turnover24h": 12002.6674,
+   "volume_contracts_24h": 282472.0,
+   "notional_check": 12541.756800000001,
+   "open_interest_usdt": 58159.2048
+  },
+  {
+   "symbol": "BREVUSDTM",
+   "base": "BREV",
+   "multiplier": 10.0,
+   "price": 0.063,
+   "turnover24h": 11747.702,
+   "volume_contracts_24h": 193180.0,
+   "notional_check": 121703.4,
+   "open_interest_usdt": 25834.975
+  },
+  {
+   "symbol": "MAVUSDTM",
+   "base": "MAV",
+   "multiplier": 1.0,
+   "price": 0.00576,
+   "turnover24h": 11662.09396,
+   "volume_contracts_24h": 2123076.0,
+   "notional_check": 12228.91776,
+   "open_interest_usdt": 5076.1728
+  },
+  {
+   "symbol": "GOATUSDTM",
+   "base": "GOAT",
+   "multiplier": 1.0,
+   "price": 0.0101,
+   "turnover24h": 11452.19988,
+   "volume_contracts_24h": 1175452.0,
+   "notional_check": 11872.0652,
+   "open_interest_usdt": 29794.8672
+  },
+  {
+   "symbol": "CVCUSDTM",
+   "base": "CVC",
+   "multiplier": 10.0,
+   "price": 0.00931,
+   "turnover24h": 11333.9222,
+   "volume_contracts_24h": 1253320.0,
+   "notional_check": 116684.092,
+   "open_interest_usdt": 28087.1248
+  },
+  {
+   "symbol": "CUSDTM",
+   "base": "C",
+   "multiplier": 10.0,
+   "price": 0.04766,
+   "turnover24h": 10648.0818,
+   "volume_contracts_24h": 223700.0,
+   "notional_check": 106615.42,
+   "open_interest_usdt": 55731.3408
+  },
+  {
+   "symbol": "COWUSDTM",
+   "base": "COW",
+   "multiplier": 10.0,
+   "price": 0.1195,
+   "turnover24h": 10372.566,
+   "volume_contracts_24h": 92080.0,
+   "notional_check": 110035.59999999999,
+   "open_interest_usdt": 22626.0
+  },
+  {
+   "symbol": "STABLEUSDTM",
+   "base": "STABLE",
+   "multiplier": 10.0,
+   "price": 0.01231,
+   "turnover24h": 10323.7616,
+   "volume_contracts_24h": 874520.0,
+   "notional_check": 107653.412,
+   "open_interest_usdt": 124255.7133
+  },
+  {
+   "symbol": "MORPHOUSDTM",
+   "base": "MORPHO",
+   "multiplier": 1.0,
+   "price": 1.4782,
+   "turnover24h": 10092.2816,
+   "volume_contracts_24h": 6936.0,
+   "notional_check": 10252.7952,
+   "open_interest_usdt": 215599.90459999998
+  },
+  {
+   "symbol": "GUNUSDTM",
+   "base": "GUN",
+   "multiplier": 10.0,
+   "price": 0.001056,
+   "turnover24h": 9941.59368,
+   "volume_contracts_24h": 9483280.0,
+   "notional_check": 100143.43680000001,
+   "open_interest_usdt": 46250.831000000006
+  },
+  {
+   "symbol": "AUSDTM",
+   "base": "A",
+   "multiplier": 1.0,
+   "price": 0.05474,
+   "turnover24h": 9898.65142,
+   "volume_contracts_24h": 186098.0,
+   "notional_check": 10187.004519999999,
+   "open_interest_usdt": 265528.3144
+  },
+  {
+   "symbol": "REDSTONEUSDTM",
+   "base": "REDSTONE",
+   "multiplier": 1.0,
+   "price": 0.1005,
+   "turnover24h": 9709.4572,
+   "volume_contracts_24h": 115252.0,
+   "notional_check": 11582.826000000001,
+   "open_interest_usdt": 53297.392499999994
+  },
+  {
+   "symbol": "DUSKUSDTM",
+   "base": "DUSK",
+   "multiplier": 10.0,
+   "price": 0.05443,
+   "turnover24h": 9677.806,
+   "volume_contracts_24h": 183540.0,
+   "notional_check": 99900.822,
+   "open_interest_usdt": 70336.8068
+  },
+  {
+   "symbol": "MANTAUSDTM",
+   "base": "MANTA",
+   "multiplier": 1.0,
+   "price": 0.02836,
+   "turnover24h": 9604.85044,
+   "volume_contracts_24h": 347914.0,
+   "notional_check": 9866.84104,
+   "open_interest_usdt": 65989.34784
+  },
+  {
+   "symbol": "KATUSDTM",
+   "base": "KAT",
+   "multiplier": 10.0,
+   "price": 0.002276,
+   "turnover24h": 9508.92406,
+   "volume_contracts_24h": 4243080.0,
+   "notional_check": 96572.5008,
+   "open_interest_usdt": 37842.9497
+  },
+  {
+   "symbol": "SUNUSDTM",
+   "base": "SUN",
+   "multiplier": 100.0,
+   "price": 0.013131,
+   "turnover24h": 9239.0558,
+   "volume_contracts_24h": 705400.0,
+   "notional_check": 926260.74,
+   "open_interest_usdt": 34703.403900000005
+  },
+  {
+   "symbol": "MAVIAUSDTM",
+   "base": "MAVIA",
+   "multiplier": 0.1,
+   "price": 0.01784,
+   "turnover24h": 8844.176556,
+   "volume_contracts_24h": 509339.8,
+   "notional_check": 908.6622032000001,
+   "open_interest_usdt": 44395.476888000005
+  },
+  {
+   "symbol": "SFPUSDTM",
+   "base": "SFP",
+   "multiplier": 10.0,
+   "price": 0.1616,
+   "turnover24h": 8669.808,
+   "volume_contracts_24h": 56000.0,
+   "notional_check": 90496.0,
+   "open_interest_usdt": 2855.4719999999998
+  },
+  {
+   "symbol": "GPSUSDTM",
+   "base": "GPS",
+   "multiplier": 10.0,
+   "price": 0.00667,
+   "turnover24h": 8605.4024,
+   "volume_contracts_24h": 1292500.0,
+   "notional_check": 86209.75,
+   "open_interest_usdt": 158573.9807
+  },
+  {
+   "symbol": "SIGNUSDTM",
+   "base": "SIGN",
+   "multiplier": 100.0,
+   "price": 0.00799,
+   "turnover24h": 8009.402,
+   "volume_contracts_24h": 1031600.0,
+   "notional_check": 824248.4,
+   "open_interest_usdt": 26501.232000000004
+  },
+  {
+   "symbol": "1000RATSUSDTM",
+   "base": "1000RATS",
+   "multiplier": 10.0,
+   "price": 0.0108,
+   "turnover24h": 7968.0684,
+   "volume_contracts_24h": 764680.0,
+   "notional_check": 82585.44,
+   "open_interest_usdt": 128697.012
+  },
+  {
+   "symbol": "DEEPUSDTM",
+   "base": "DEEP",
+   "multiplier": 10.0,
+   "price": 0.01008,
+   "turnover24h": 7934.5044,
+   "volume_contracts_24h": 801020.0,
+   "notional_check": 80742.816,
+   "open_interest_usdt": 599483.6064
+  },
+  {
+   "symbol": "KERNELUSDTM",
+   "base": "KERNEL",
+   "multiplier": 10.0,
+   "price": 0.04336,
+   "turnover24h": 7888.5624,
+   "volume_contracts_24h": 182760.0,
+   "notional_check": 79244.736,
+   "open_interest_usdt": 20818.6624
+  },
+  {
+   "symbol": "ENSOUSDTM",
+   "base": "ENSO",
+   "multiplier": 1.0,
+   "price": 0.3267,
+   "turnover24h": 7863.5118,
+   "volume_contracts_24h": 24428.0,
+   "notional_check": 7980.6276,
+   "open_interest_usdt": 306832.4023
+  },
+  {
+   "symbol": "NXPCUSDTM",
+   "base": "NXPC",
+   "multiplier": 10.0,
+   "price": 0.1,
+   "turnover24h": 7789.354,
+   "volume_contracts_24h": 80880.0,
+   "notional_check": 80880.0,
+   "open_interest_usdt": 95337.242
+  },
+  {
+   "symbol": "ILVUSDTM",
+   "base": "ILV",
+   "multiplier": 0.01,
+   "price": 1.928,
+   "turnover24h": 7600.60878,
+   "volume_contracts_24h": 4043.0,
+   "notional_check": 77.94904,
+   "open_interest_usdt": 45712.494399999996
+  },
+  {
+   "symbol": "OGUSDTM",
+   "base": "OG",
+   "multiplier": 1.0,
+   "price": 1.5561,
+   "turnover24h": 7462.1834,
+   "volume_contracts_24h": 5006.0,
+   "notional_check": 7789.8366000000005,
+   "open_interest_usdt": 30646.1898
+  },
+  {
+   "symbol": "FLOCKUSDTM",
+   "base": "FLOCK",
+   "multiplier": 10.0,
+   "price": 0.02688,
+   "turnover24h": 7323.826,
+   "volume_contracts_24h": 282900.0,
+   "notional_check": 76043.52,
+   "open_interest_usdt": 22024.396800000002
+  },
+  {
+   "symbol": "POLYXUSDTM",
+   "base": "POLYX",
+   "multiplier": 10.0,
+   "price": 0.02222,
+   "turnover24h": 6846.299,
+   "volume_contracts_24h": 314820.0,
+   "notional_check": 69953.004,
+   "open_interest_usdt": 44034.0406
+  },
+  {
+   "symbol": "1MBABYDOGEUSDTM",
+   "base": "1MBABYDOGE",
+   "multiplier": 1000.0,
+   "price": 0.0002182,
+   "turnover24h": 6765.5134,
+   "volume_contracts_24h": 31322000.0,
+   "notional_check": 6834460.399999999,
+   "open_interest_usdt": 42302.5312
+  },
+  {
+   "symbol": "STBLUSDTM",
+   "base": "STBL",
+   "multiplier": 10.0,
+   "price": 0.0134,
+   "turnover24h": 6480.8606,
+   "volume_contracts_24h": 480760.0,
+   "notional_check": 64421.840000000004,
+   "open_interest_usdt": 183564.5184
+  },
+  {
+   "symbol": "SXTUSDTM",
+   "base": "SXT",
+   "multiplier": 10.0,
+   "price": 0.00641,
+   "turnover24h": 6423.0374,
+   "volume_contracts_24h": 1011060.0,
+   "notional_check": 64808.945999999996,
+   "open_interest_usdt": 3594.5357
+  },
+  {
+   "symbol": "ORDERUSDTM",
+   "base": "ORDER",
+   "multiplier": 10.0,
+   "price": 0.01627,
+   "turnover24h": 6164.677,
+   "volume_contracts_24h": 375580.0,
+   "notional_check": 61106.866,
+   "open_interest_usdt": 105003.20640000001
+  },
+  {
+   "symbol": "LINEAUSDTM",
+   "base": "LINEA",
+   "multiplier": 10.0,
+   "price": 0.00171,
+   "turnover24h": 6138.83166,
+   "volume_contracts_24h": 3688700.0,
+   "notional_check": 63076.77,
+   "open_interest_usdt": 610382.5164
+  },
+  {
+   "symbol": "TURTLEUSDTM",
+   "base": "TURTLE",
+   "multiplier": 1.0,
+   "price": 0.02578,
+   "turnover24h": 6131.87824,
+   "volume_contracts_24h": 246288.0,
+   "notional_check": 6349.30464,
+   "open_interest_usdt": 23340.78732
+  },
+  {
+   "symbol": "CTSIUSDTM",
+   "base": "CTSI",
+   "multiplier": 1.0,
+   "price": 0.01656,
+   "turnover24h": 5985.36042,
+   "volume_contracts_24h": 373428.0,
+   "notional_check": 6183.96768,
+   "open_interest_usdt": 36535.86431999999
+  },
+  {
+   "symbol": "WCTUSDTM",
+   "base": "WCT",
+   "multiplier": 10.0,
+   "price": 0.02302,
+   "turnover24h": 5960.3902,
+   "volume_contracts_24h": 269700.0,
+   "notional_check": 62084.939999999995,
+   "open_interest_usdt": 65613.6352
+  },
+  {
+   "symbol": "CELRUSDTM",
+   "base": "CELR",
+   "multiplier": 10.0,
+   "price": 0.00153,
+   "turnover24h": 5791.54114,
+   "volume_contracts_24h": 3901960.0,
+   "notional_check": 59699.988,
+   "open_interest_usdt": 34512.791399999995
+  },
+  {
+   "symbol": "BSVUSDTM",
+   "base": "BSV",
+   "multiplier": 0.01,
+   "price": 14.03,
+   "turnover24h": 5689.7712,
+   "volume_contracts_24h": 407.12,
+   "notional_check": 57.118936,
+   "open_interest_usdt": 167558.60640000002
+  },
+  {
+   "symbol": "DODOUSDTM",
+   "base": "DODO",
+   "multiplier": 10.0,
+   "price": 0.03511,
+   "turnover24h": 5460.7444,
+   "volume_contracts_24h": 154000.0,
+   "notional_check": 54069.4,
+   "open_interest_usdt": 188154.84110000002
+  },
+  {
+   "symbol": "BNTUSDTM",
+   "base": "BNT",
+   "multiplier": 1.0,
+   "price": 0.1981,
+   "turnover24h": 5374.561,
+   "volume_contracts_24h": 28808.0,
+   "notional_check": 5706.8648,
+   "open_interest_usdt": 19067.2201
+  },
+  {
+   "symbol": "VELOUSDTM",
+   "base": "VELO",
+   "multiplier": 100.0,
+   "price": 0.001225,
+   "turnover24h": 5308.3938,
+   "volume_contracts_24h": 4502200.0,
+   "notional_check": 551519.5,
+   "open_interest_usdt": 39991.7793
+  },
+  {
+   "symbol": "10000CATUSDTM",
+   "base": "10000CAT",
+   "multiplier": 10.0,
+   "price": 0.01238,
+   "turnover24h": 5053.6532,
+   "volume_contracts_24h": 432480.0,
+   "notional_check": 53541.024000000005,
+   "open_interest_usdt": 56804.054000000004
+  },
+  {
+   "symbol": "AWEUSDTM",
+   "base": "AWE",
+   "multiplier": 10.0,
+   "price": 0.04255,
+   "turnover24h": 5023.0118,
+   "volume_contracts_24h": 118900.0,
+   "notional_check": 50591.95,
+   "open_interest_usdt": 3380.3702999999996
+  },
+  {
+   "symbol": "XVGUSDTM",
+   "base": "XVG",
+   "multiplier": 100.0,
+   "price": 0.001553,
+   "turnover24h": 4807.2034,
+   "volume_contracts_24h": 3185400.0,
+   "notional_check": 494692.62,
+   "open_interest_usdt": 313169.9044
+  },
+  {
+   "symbol": "SPELLUSDTM",
+   "base": "SPELL",
+   "multiplier": 1000.0,
+   "price": 4.68e-05,
+   "turnover24h": 4802.3396,
+   "volume_contracts_24h": 101506000.0,
+   "notional_check": 4750480.8,
+   "open_interest_usdt": 43190.6692
+  },
+  {
+   "symbol": "KSMUSDTM",
+   "base": "KSM",
+   "multiplier": 0.01,
+   "price": 2.078,
+   "turnover24h": 4592.81862,
+   "volume_contracts_24h": 2280.0,
+   "notional_check": 47.3784,
+   "open_interest_usdt": 89809.4976
+  },
+  {
+   "symbol": "HOTUSDTM",
+   "base": "HOT",
+   "multiplier": 1000.0,
+   "price": 0.0002777,
+   "turnover24h": 4448.7274,
+   "volume_contracts_24h": 16626000.0,
+   "notional_check": 4617040.199999999,
+   "open_interest_usdt": 36658.8696
+  },
+  {
+   "symbol": "BUSDTM",
+   "base": "B",
+   "multiplier": 10.0,
+   "price": 0.07968,
+   "turnover24h": 4433.8676,
+   "volume_contracts_24h": 55600.0,
+   "notional_check": 44302.08,
+   "open_interest_usdt": 4661.7588
+  },
+  {
+   "symbol": "ESPUSDTM",
+   "base": "ESP",
+   "multiplier": 10.0,
+   "price": 0.07539,
+   "turnover24h": 4310.8584,
+   "volume_contracts_24h": 59960.0,
+   "notional_check": 45203.844,
+   "open_interest_usdt": 34579.9504
+  },
+  {
+   "symbol": "STEEMUSDTM",
+   "base": "STEEM",
+   "multiplier": 10.0,
+   "price": 0.03963,
+   "turnover24h": 4249.1978,
+   "volume_contracts_24h": 105060.0,
+   "notional_check": 41635.278,
+   "open_interest_usdt": 95184.8814
+  },
+  {
+   "symbol": "MANTRAUSDTM",
+   "base": "MANTRA",
+   "multiplier": 100.0,
+   "price": 0.001196,
+   "turnover24h": 3963.0584,
+   "volume_contracts_24h": 3454400.0,
+   "notional_check": 413146.24,
+   "open_interest_usdt": 79412.4864
+  },
+  {
+   "symbol": "SOLVUSDTM",
+   "base": "SOLV",
+   "multiplier": 10.0,
+   "price": 0.003441,
+   "turnover24h": 3886.73284,
+   "volume_contracts_24h": 1147300.0,
+   "notional_check": 39478.593,
+   "open_interest_usdt": 19362.02835
+  },
+  {
+   "symbol": "CROSSUSDTM",
+   "base": "CROSS",
+   "multiplier": 10.0,
+   "price": 0.09504,
+   "turnover24h": 3856.608,
+   "volume_contracts_24h": 40640.0,
+   "notional_check": 38624.256,
+   "open_interest_usdt": 27616.974000000002
+  },
+  {
+   "symbol": "SPACEUSDTM",
+   "base": "SPACE",
+   "multiplier": 100.0,
+   "price": 0.002853,
+   "turnover24h": 3854.3262,
+   "volume_contracts_24h": 1279000.0,
+   "notional_check": 364898.7,
+   "open_interest_usdt": 83527.7476
+  },
+  {
+   "symbol": "COOKIEUSDTM",
+   "base": "COOKIE",
+   "multiplier": 1.0,
+   "price": 0.00635,
+   "turnover24h": 3788.60318,
+   "volume_contracts_24h": 602140.0,
+   "notional_check": 3823.589,
+   "open_interest_usdt": 36166.4758
+  },
+  {
+   "symbol": "UAIUSDTM",
+   "base": "UAI",
+   "multiplier": 10.0,
+   "price": 0.02761,
+   "turnover24h": 3735.2304,
+   "volume_contracts_24h": 138900.0,
+   "notional_check": 38350.29,
+   "open_interest_usdt": 141656.6943
+  },
+  {
+   "symbol": "AXLUSDTM",
+   "base": "AXL",
+   "multiplier": 1.0,
+   "price": 0.02467,
+   "turnover24h": 3722.99522,
+   "volume_contracts_24h": 154588.0,
+   "notional_check": 3813.6859600000003,
+   "open_interest_usdt": 28922.82525
+  },
+  {
+   "symbol": "NEWTUSDTM",
+   "base": "NEWT",
+   "multiplier": 10.0,
+   "price": 0.02879,
+   "turnover24h": 3574.2148,
+   "volume_contracts_24h": 128720.0,
+   "notional_check": 37058.488,
+   "open_interest_usdt": 10293.384399999999
+  },
+  {
+   "symbol": "COPPERUSDTM",
+   "base": "COPPER",
+   "multiplier": 1.0,
+   "price": 5.505,
+   "turnover24h": 3518.446,
+   "volume_contracts_24h": 644.0,
+   "notional_check": 3545.22,
+   "open_interest_usdt": 377230.125
+  },
+  {
+   "symbol": "NIULAIUSDTM",
+   "base": "NIULAI",
+   "multiplier": 10.0,
+   "price": 0.03409,
+   "turnover24h": 3472.414,
+   "volume_contracts_24h": 104860.0,
+   "notional_check": 35746.774000000005,
+   "open_interest_usdt": 50095.670399999995
+  },
+  {
+   "symbol": "RIFUSDTM",
+   "base": "RIF",
+   "multiplier": 10.0,
+   "price": 0.03276,
+   "turnover24h": 3350.7646,
+   "volume_contracts_24h": 106480.0,
+   "notional_check": 34882.848,
+   "open_interest_usdt": 13570.5024
+  },
+  {
+   "symbol": "ASRUSDTM",
+   "base": "ASR",
+   "multiplier": 1.0,
+   "price": 0.531,
+   "turnover24h": 3204.734,
+   "volume_contracts_24h": 6150.0,
+   "notional_check": 3265.65,
+   "open_interest_usdt": 30766.140000000003
+  },
+  {
+   "symbol": "HIVEUSDTM",
+   "base": "HIVE",
+   "multiplier": 10.0,
+   "price": 0.02817,
+   "turnover24h": 3133.9068,
+   "volume_contracts_24h": 111800.0,
+   "notional_check": 31494.06,
+   "open_interest_usdt": 5780.016
+  },
+  {
+   "symbol": "ACTSOLUSDTM",
+   "base": "ACTSOL",
+   "multiplier": 1.0,
+   "price": 0.00713,
+   "turnover24h": 3079.09564,
+   "volume_contracts_24h": 430448.0,
+   "notional_check": 3069.09424,
+   "open_interest_usdt": 16956.906600000002
+  },
+  {
+   "symbol": "WALUSDTM",
+   "base": "WAL",
+   "multiplier": 10.0,
+   "price": 0.01824,
+   "turnover24h": 3074.2404,
+   "volume_contracts_24h": 169960.0,
+   "notional_check": 31000.703999999998,
+   "open_interest_usdt": 76319.66850000001
+  },
+  {
+   "symbol": "SKRUSDTM",
+   "base": "SKR",
+   "multiplier": 100.0,
+   "price": 0.008365,
+   "turnover24h": 2936.032,
+   "volume_contracts_24h": 348200.0,
+   "notional_check": 291269.3,
+   "open_interest_usdt": 112098.9408
+  },
+  {
+   "symbol": "TAUSDTM",
+   "base": "TA",
+   "multiplier": 10.0,
+   "price": 0.08088,
+   "turnover24h": 2746.1238,
+   "volume_contracts_24h": 33820.0,
+   "notional_check": 27353.615999999998,
+   "open_interest_usdt": 50198.8016
+  },
+  {
+   "symbol": "BROCCOLI714USDTM",
+   "base": "BROCCOLI714",
+   "multiplier": 100.0,
+   "price": 0.01311,
+   "turnover24h": 2688.15,
+   "volume_contracts_24h": 212200.0,
+   "notional_check": 278194.2,
+   "open_interest_usdt": 19373.958
+  },
+  {
+   "symbol": "IOUSDTM",
+   "base": "IO",
+   "multiplier": 1.0,
+   "price": 0.0693,
+   "turnover24h": 2432.609,
+   "volume_contracts_24h": 35552.0,
+   "notional_check": 2463.7536,
+   "open_interest_usdt": 286405.7427
+  },
+  {
+   "symbol": "FLUXUSDTM",
+   "base": "FLUX",
+   "multiplier": 1.0,
+   "price": 0.03836,
+   "turnover24h": 2336.56322,
+   "volume_contracts_24h": 63392.0,
+   "notional_check": 2431.71712,
+   "open_interest_usdt": 37195.09248
+  },
+  {
+   "symbol": "AVAAIUSDTM",
+   "base": "AVAAI",
+   "multiplier": 10.0,
+   "price": 0.005963,
+   "turnover24h": 2234.58576,
+   "volume_contracts_24h": 372920.0,
+   "notional_check": 22237.2196,
+   "open_interest_usdt": 123290.6409
+  },
+  {
+   "symbol": "DRIFTUSDTM",
+   "base": "DRIFT",
+   "multiplier": 1.0,
+   "price": 0.0061,
+   "turnover24h": 1999.73066,
+   "volume_contracts_24h": 338612.0,
+   "notional_check": 2065.5332000000003,
+   "open_interest_usdt": 16332.701200000001
+  },
+  {
+   "symbol": "TSTBSCUSDTM",
+   "base": "TSTBSC",
+   "multiplier": 10.0,
+   "price": 0.00995,
+   "turnover24h": 1999.425,
+   "volume_contracts_24h": 209160.0,
+   "notional_check": 20811.420000000002,
+   "open_interest_usdt": 30749.0405
+  },
+  {
+   "symbol": "OPENUSDTM",
+   "base": "OPEN",
+   "multiplier": 10.0,
+   "price": 0.07632,
+   "turnover24h": 1961.2024,
+   "volume_contracts_24h": 25760.0,
+   "notional_check": 19660.032,
+   "open_interest_usdt": 958095.8464
+  },
+  {
+   "symbol": "SKLUSDTM",
+   "base": "SKL",
+   "multiplier": 10.0,
+   "price": 0.002259,
+   "turnover24h": 1955.48862,
+   "volume_contracts_24h": 870500.0,
+   "notional_check": 19664.595,
+   "open_interest_usdt": 10736.30412
+  },
+  {
+   "symbol": "CYSUSDTM",
+   "base": "CYS",
+   "multiplier": 10.0,
+   "price": 0.0437,
+   "turnover24h": 1590.82,
+   "volume_contracts_24h": 38860.0,
+   "notional_check": 16981.82,
+   "open_interest_usdt": 252318.27
+  },
+  {
+   "symbol": "ANIMEUSDTM",
+   "base": "ANIME",
+   "multiplier": 10.0,
+   "price": 0.001982,
+   "turnover24h": 1588.457,
+   "volume_contracts_24h": 796340.0,
+   "notional_check": 15783.458799999999,
+   "open_interest_usdt": 70936.36704
+  },
+  {
+   "symbol": "NPCUSDTM",
+   "base": "NPC",
+   "multiplier": 100.0,
+   "price": 0.008878,
+   "turnover24h": 1546.3746,
+   "volume_contracts_24h": 173400.0,
+   "notional_check": 153944.52000000002,
+   "open_interest_usdt": 317653.9522
+  },
+  {
+   "symbol": "1000CHEEMSUSDTM",
+   "base": "1000CHEEMS",
+   "multiplier": 1000.0,
+   "price": 0.0002302,
+   "turnover24h": 1525.8176,
+   "volume_contracts_24h": 6572000.0,
+   "notional_check": 1512874.4000000001,
+   "open_interest_usdt": 1078.234
+  },
+  {
+   "symbol": "BINANCELIFEUSDTM",
+   "base": "BINANCELIFE",
+   "multiplier": 10.0,
+   "price": 0.63029,
+   "turnover24h": 1455.6122,
+   "volume_contracts_24h": 2420.0,
+   "notional_check": 15253.018,
+   "open_interest_usdt": 15858.6688
+  },
+  {
+   "symbol": "DOLOUSDTM",
+   "base": "DOLO",
+   "multiplier": 10.0,
+   "price": 0.014,
+   "turnover24h": 1425.6036,
+   "volume_contracts_24h": 102220.0,
+   "notional_check": 14310.800000000001,
+   "open_interest_usdt": 17256.7296
+  },
+  {
+   "symbol": "SOLAYERUSDTM",
+   "base": "SOLAYER",
+   "multiplier": 1.0,
+   "price": 0.03451,
+   "turnover24h": 1344.93008,
+   "volume_contracts_24h": 40044.0,
+   "notional_check": 1381.91844,
+   "open_interest_usdt": 22288.845810000003
+  },
+  {
+   "symbol": "BPUSDTM",
+   "base": "BP",
+   "multiplier": 10.0,
+   "price": 0.66322,
+   "turnover24h": 1180.5302,
+   "volume_contracts_24h": 1780.0,
+   "notional_check": 11805.316,
+   "open_interest_usdt": 14522.4576
+  },
+  {
+   "symbol": "INUSDTM",
+   "base": "IN",
+   "multiplier": 10.0,
+   "price": 0.01545,
+   "turnover24h": 826.3668,
+   "volume_contracts_24h": 55880.0,
+   "notional_check": 8633.460000000001,
+   "open_interest_usdt": 12568.7295
+  },
+  {
+   "symbol": "XIAOMIHKDUSDTM",
+   "base": "XIAOMIHKD",
+   "multiplier": 0.1,
+   "price": 24.31,
+   "turnover24h": 431.538,
+   "volume_contracts_24h": 17.8,
+   "notional_check": 43.271800000000006,
+   "open_interest_usdt": 17803.38
+  },
+  {
+   "symbol": "XNYUSDTM",
+   "base": "XNY",
+   "multiplier": 100.0,
+   "price": 0.003335,
+   "turnover24h": 260.7938,
+   "volume_contracts_24h": 78800.0,
+   "notional_check": 26279.8,
+   "open_interest_usdt": 28744.5996
+  },
+  {
+   "symbol": "RONUSDTM",
+   "base": "RON",
+   "multiplier": 1.0,
+   "price": 0.02516,
+   "turnover24h": 235.0428,
+   "volume_contracts_24h": 8854.0,
+   "notional_check": 222.76664,
+   "open_interest_usdt": 20883.02848
+  },
+  {
+   "symbol": "ACNXUSDTM",
+   "base": "ACNX",
+   "multiplier": 0.01,
+   "price": 228.89,
+   "turnover24h": 154.1482,
+   "volume_contracts_24h": 0.68,
+   "notional_check": 1.556452,
+   "open_interest_usdt": 8490.146400000001
+  },
+  {
+   "symbol": "XVSUSDTM",
+   "base": "XVS",
+   "multiplier": 1.0,
+   "price": 2.29,
+   "turnover24h": 132.6,
+   "volume_contracts_24h": 58.0,
+   "notional_check": 132.82,
+   "open_interest_usdt": 69338.91
+  },
+  {
+   "symbol": "SHEINHKDUSDTM",
+   "base": "SHEINHKD",
+   "multiplier": 0.1,
+   "price": 35.34,
+   "turnover24h": 125.534,
+   "volume_contracts_24h": 3.6,
+   "notional_check": 12.722400000000002,
+   "open_interest_usdt": 7539.4800000000005
+  },
+  {
+   "symbol": "ESEUSDTM",
+   "base": "ESE",
+   "multiplier": 100.0,
+   "price": 0.002872,
+   "turnover24h": 102.4768,
+   "volume_contracts_24h": 37600.0,
+   "notional_check": 10798.72,
+   "open_interest_usdt": 16267.806
+  },
+  {
+   "symbol": "TENCENTHKDUSDTM",
+   "base": "TENCENTHKD",
+   "multiplier": 0.01,
+   "price": 352.42,
+   "turnover24h": 56.008,
+   "volume_contracts_24h": 0.16,
+   "notional_check": 0.563872,
+   "open_interest_usdt": 13161.7332
+  }
+ ]
+}

@@ -1,0 +1,113 @@
+KuCoin USDT perpetual futures ranking by 24h traded value (USDT)
+time (UTC): 2026-12-30 09:32
+contracts: 721   total 24h turnover: 1,493.9 M USDT
+columns: rank | symbol | 24h turnover M | share % | cumulative % | open interest M | check
+check = OK when turnover matches volume x multiplier x price (within 2x), otherwise CHECK
+* = in the current 40-coin list
+
+  1 * XBTUSDTM            229.4  15.36   15.4      545.9  CHECK
+  2 * XRPUSDTM             90.8   6.08   21.4       68.5  CHECK
+  3 * ETHUSDTM             84.9   5.69   27.1      182.0  CHECK
+  4   ZECUSDTM             79.2   5.30   32.4       70.0  CHECK
+  5   FFUSDTM              45.0   3.01   35.4        0.5  CHECK
+  6   MAGMAUSDTM           37.5   2.51   37.9        5.4  CHECK
+  7   CLOUSDTM             27.6   1.85   39.8        1.6  CHECK
+  8   FHEUSDTM             27.4   1.83   41.6        0.6  CHECK
+  9   HUSDTM               22.7   1.52   43.1        0.5  CHECK
+ 10 * ARBUSDTM             21.9   1.47   44.6        8.0  OK
+ 11 * SOLUSDTM             18.7   1.25   45.9       51.5  CHECK
+ 12 * HYPEUSDTM            18.3   1.22   47.1       21.4  CHECK
+ 13   XMRUSDTM             18.0   1.21   48.3        2.4  CHECK
+ 14 * TAOUSDTM             16.2   1.08   49.4        8.7  CHECK
+ 15   PIEVERSEUSDTM        15.7   1.05   50.4       20.5  CHECK
+ 16   PIPPINUSDTM          15.2   1.02   51.4        0.5  CHECK
+ 17   POWERUSDTM           13.5   0.90   52.3        0.6  CHECK
+ 18 * FILUSDTM             12.6   0.84   53.2        2.4  CHECK
+ 19   PAXGUSDTM            12.5   0.84   54.0       17.0  CHECK
+ 20   EDENUSDTM            12.3   0.82   54.8        0.8  OK
+ 21   NIGHTUSDTM           12.0   0.80   55.7        2.7  CHECK
+ 22   USELESSUSDTM         12.0   0.80   56.5        2.2  CHECK
+ 23 * BNBUSDTM             11.8   0.79   57.2       19.8  CHECK
+ 24   SPCXUSDTM            11.7   0.78   58.0        2.1  CHECK
+ 25 * PEPEUSDTM            11.6   0.78   58.8        8.8  CHECK
+ 26   RIVERUSDTM           11.6   0.78   59.6        4.6  OK
+ 27   TRUSTUSDTM           10.9   0.73   60.3        1.0  CHECK
+ 28 * AAVEUSDTM            10.7   0.72   61.0        4.5  CHECK
+ 29   METUSDTM             10.6   0.71   61.7        0.2  OK
+ 30 * DOTUSDTM             10.3   0.69   62.4        2.4  OK
+ 31   1000BONKUSDTM        10.3   0.69   63.1        0.9  CHECK
+ 32   GRAMUSDTM            10.1   0.68   63.8        3.6  OK
+ 33   PUMPUSDTM             9.5   0.63   64.4        3.2  CHECK
+ 34   4USDTM                9.4   0.63   65.1        0.1  CHECK
+ 35   ICNTUSDTM             9.4   0.63   65.7        0.5  CHECK
+ 36 * RENDERUSDTM           8.9   0.59   66.3        1.7  CHECK
+ 37   SPXUSDTM              8.6   0.58   66.9        1.0  OK
+ 38 * JUPUSDTM              8.6   0.57   67.4        0.8  OK
+ 39   EVAAUSDTM             8.4   0.57   68.0        2.1  OK
+ 40   ARCUSDTM              8.3   0.56   68.5        0.1  CHECK
+ 41 * NEARUSDTM             8.0   0.54   69.1       13.2  CHECK
+ 42   AVNTUSDTM             7.8   0.52   69.6        0.8  CHECK
+ 43   ASTERUSDTM            7.7   0.52   70.1        5.2  OK
+ 44 * LTCUSDTM              7.6   0.51   70.6        6.9  CHECK
+ 45 * WLDUSDTM              7.4   0.49   71.1        6.4  OK
+ 46 * HBARUSDTM             7.2   0.48   71.6        3.7  CHECK
+ 47   VETUSDTM              6.9   0.46   72.1        1.9  CHECK
+ 48   GIGGLEUSDTM           6.7   0.45   72.5        0.7  CHECK
+ 49   CAKEUSDTM             6.7   0.45   73.0        1.2  OK
+ 50 * SUIUSDTM              6.2   0.42   73.4       10.7  OK
+ 51 * ENAUSDTM              6.2   0.42   73.8        9.5  OK
+ 52   JELLYJELLYUSDTM        6.1   0.41   74.2        4.0  CHECK
+ 53   RESOLVUSDTM           6.0   0.40   74.6        0.3  OK
+ 54 * LINKUSDTM             5.9   0.40   75.0       11.7  CHECK
+ 55   SOXLUSDTM             5.9   0.39   75.4        0.5  CHECK
+ 56   KASUSDTM              5.4   0.36   75.8        1.5  CHECK
+ 57   HEMIUSDTM             5.4   0.36   76.1        0.2  CHECK
+ 58 * ADAUSDTM              5.1   0.34   76.5        9.8  CHECK
+ 59 * APTUSDTM              5.0   0.34   76.8        2.7  CHECK
+ 60   SKHYNIXUSDTM          4.7   0.31   77.1        4.0  CHECK
+ 61 * SEIUSDTM              4.7   0.31   77.4        1.9  CHECK
+ 62   ALLOUSDTM             4.6   0.31   77.7        0.5  OK
+ 63   CRCLUSDTM             4.5   0.30   78.0        0.6  CHECK
+ 64 * BCHUSDTM              4.3   0.29   78.3        7.9  CHECK
+ 65   APEUSDTM              4.2   0.28   78.6        0.8  CHECK
+ 66   ZEREBROUSDTM          4.2   0.28   78.9        0.5  OK
+ 67   COAIUSDTM             4.1   0.28   79.2        0.3  CHECK
+ 68   SNDKUSDTM             4.1   0.27   79.4        0.3  CHECK
+ 69 * DOGEUSDTM             3.9   0.26   79.7        7.7  CHECK
+ 70   ANTUSDTM              3.8   0.26   80.0        2.0  CHECK
+ 71   WETUSDTM              3.8   0.26   80.2        0.5  CHECK
+ 72   DASHUSDTM             3.7   0.25   80.5        7.4  CHECK
+ 73   CTUSDTM               3.7   0.25   80.7        0.2  CHECK
+ 74 * TRXUSDTM              3.4   0.23   80.9        6.8  CHECK
+ 75   MUUSDTM               3.4   0.23   81.2        2.5  CHECK
+ 76   SKYAIUSDTM            3.4   0.23   81.4        0.5  CHECK
+ 77 * AVAXUSDTM             3.2   0.21   81.6        6.0  CHECK
+ 78 * XLMUSDTM              3.1   0.21   81.8        6.6  CHECK
+ 79   KCSUSDTM              3.0   0.20   82.0        0.7  CHECK
+ 80 * TIAUSDTM              3.0   0.20   82.2        1.9  OK
+ 81   HANAUSDTM             2.9   0.20   82.4        0.5  CHECK
+ 82   XAGUSDTM              2.9   0.20   82.6       11.6  CHECK
+ 83   ZBTUSDTM              2.9   0.20   82.8        0.3  CHECK
+ 84   SAPIENUSDTM           2.9   0.19   83.0        0.4  CHECK
+ 85   SOMIUSDTM             2.8   0.18   83.2        0.2  OK
+ 86 * UNIUSDTM              2.7   0.18   83.4        5.3  OK
+ 87   JASMYUSDTM            2.7   0.18   83.6        1.0  CHECK
+ 88   TRADOORUSDTM          2.7   0.18   83.7        0.2  OK
+ 89   MYXUSDTM              2.7   0.18   83.9        0.2  CHECK
+ 90   VIRTUALUSDTM          2.6   0.17   84.1        1.2  OK
+ 91   ZENUSDTM              2.4   0.16   84.3        1.2  CHECK
+ 92   WIFUSDTM              2.4   0.16   84.4        2.7  CHECK
+ 93   SUSDTM                2.3   0.15   84.6        0.7  OK
+ 94   FOLKSUSDTM            2.2   0.15   84.7        2.8  OK
+ 95   RAVEUSDTM             2.2   0.15   84.9        1.6  CHECK
+ 96   TNSRUSDTM             2.2   0.15   85.0        0.4  OK
+ 97   XAUTUSDTM             2.1   0.14   85.2       19.1  CHECK
+ 98   XANUSDTM              2.1   0.14   85.3        0.1  CHECK
+ 99   BANANAUSDTM           2.1   0.14   85.4        0.2  CHECK
+100   HOMEUSDTM             2.1   0.14   85.6        9.5  OK
+
+--- compare with the current 40-coin list ---
+In the current list but NOT in the real top 40 (symbol, real rank):
+DOGEUSDTM:69, ADAUSDTM:58, TRXUSDTM:74, AVAXUSDTM:77, LINKUSDTM:54, TONUSDTM:not listed, SHIBUSDTM:285, BCHUSDTM:64, LTCUSDTM:44, UNIUSDTM:86, NEARUSDTM:41, APTUSDTM:59, OPUSDTM:138, SUIUSDTM:50, HBARUSDTM:46, INJUSDTM:106, XLMUSDTM:78, ATOMUSDTM:369, ETCUSDTM:441, ICPUSDTM:104, WLDUSDTM:45, ENAUSDTM:51, ONDOUSDTM:220, SEIUSDTM:61, TIAUSDTM:80, FETUSDTM:169
+In the real top 40 but NOT in the current list:
+ZECUSDTM:4, FFUSDTM:5, MAGMAUSDTM:6, CLOUSDTM:7, FHEUSDTM:8, HUSDTM:9, XMRUSDTM:13, PIEVERSEUSDTM:15, PIPPINUSDTM:16, POWERUSDTM:17, PAXGUSDTM:19, EDENUSDTM:20, NIGHTUSDTM:21, USELESSUSDTM:22, SPCXUSDTM:24, RIVERUSDTM:26, TRUSTUSDTM:27, METUSDTM:29, 1000BONKUSDTM:31, GRAMUSDTM:32, PUMPUSDTM:33, 4USDTM:34, ICNTUSDTM:35, SPXUSDTM:37, EVAAUSDTM:39, ARCUSDTM:40
