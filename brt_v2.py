@@ -32,6 +32,7 @@ RISK_MIN, RISK_MAX = 0.02, 0.08
 LONG_STOP_ATR, LONG_TRAIL = 1.5, 4.0
 SHORT_TRAIL = 3.0
 HOLD = 60
+MIN_SHORT_BODY_ATR = 0.2
 FEE_RT = 0.002
 MAX_ENTRY_DELAY_MIN = 90
 
@@ -70,6 +71,9 @@ def candidate(symbol, d, bull):
         return {"symbol": symbol, "side": "LONG", "atr": a, "kind": "LONG"}
     s = E.setup_at(d, i)
     if s is not None and s[0] == -1:
+        # weak signal candle (body in the short direction below 0.2 ATR): skip (live + 11-month test: avg -0.45R, n=74)
+        if (float(d["open"].iloc[i]) - float(d["close"].iloc[i])) / a < MIN_SHORT_BODY_ATR:
+            return None
         return {"symbol": symbol, "side": "SHORT", "atr": a, "kind": "SHORT", "level": float(s[1]),
                 "hi": float(d["high"].iloc[i])}
     return None
