@@ -117,12 +117,37 @@
       "items": [
         "TONUSDTM:INSUFFICIENT_CANDLES:0"
       ]
+    },
+    {
+      "at": "2026-12-31T08:01:44.549814+00:00",
+      "items": [
+        "TONUSDTM:INSUFFICIENT_CANDLES:0"
+      ]
     }
   ],
-  "last_candidates": 0,
-  "last_candle": "2026-12-31T00:00:00+00:00",
-  "last_regime": "not_bull",
-  "open": {},
+  "last_candidates": 1,
+  "last_candle": "2026-12-31T04:00:00+00:00",
+  "last_regime": "bull",
+  "open": {
+    "ATOMUSDTM|2026-12-31T04:00:00+00:00": {
+      "atr": 0.021688237363169965,
+      "bars": 0,
+      "best": 0.994,
+      "entry": 0.994,
+      "entry_ts": "2026-12-31T08:00:00+00:00",
+      "id": "ATOMUSDTM|2026-12-31T04:00:00+00:00",
+      "last_bar_ts": null,
+      "risk": 0.032532356044754906,
+      "risk_pct": 0.032728728415246384,
+      "side": "LONG",
+      "signal_ts": "2026-12-31T04:00:00+00:00",
+      "sl": 0.9614676439552451,
+      "sl0": 0.9614676439552451,
+      "strategy": "Momentum breakout in bull market (4H) + trailing stop",
+      "symbol": "ATOMUSDTM",
+      "trail_atr": 4.0
+    }
+  },
   "skipped": [],
   "strategy": "brt_v2",
   "version": 1
