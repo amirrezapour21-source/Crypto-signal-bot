@@ -33,6 +33,7 @@ LONG_STOP_ATR, LONG_TRAIL = 1.5, 4.0
 SHORT_TRAIL = 3.0
 HOLD = 60
 MIN_SHORT_BODY_ATR = 0.2
+SKIP_SHORT_ENTRY_HOURS = (0, 8)  # UTC: no new SHORT at the Asia (00:00) and London (08:00) opening candles
 FEE_RT = 0.002
 MAX_ENTRY_DELAY_MIN = 90
 
@@ -259,6 +260,8 @@ def run_once(state, get_raw, now, outbox):
                     continue
                 c = candidate(sym, d, bull)
                 if c is None:
+                    continue
+                if c["side"] == "SHORT" and entry_ts.hour in SKIP_SHORT_ENTRY_HOURS:
                     continue
                 pos = make_position(c, forming[sym], signal_ts, entry_ts)
                 if pos is None:
