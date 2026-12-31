@@ -24,6 +24,31 @@
       "strategy": "Break & Retest short (4H) + trailing stop",
       "symbol": "ETHUSDTM",
       "trail_atr": 3.0
+    },
+    {
+      "atr": 0.021688237363169965,
+      "bars": 3,
+      "bars_held": 3,
+      "best": 1.018,
+      "entry": 0.994,
+      "entry_ts": "2026-12-31T08:00:00+00:00",
+      "exit_price": 0.9614676439552451,
+      "exit_reason": "SL",
+      "exit_ts": "2026-12-31T16:00:00+00:00",
+      "gross_r": -1.0,
+      "id": "ATOMUSDTM|2026-12-31T04:00:00+00:00",
+      "last_bar_ts": "2026-12-31T16:00:00+00:00",
+      "net_r": -1.0611083930492184,
+      "result_pct": -3.2728728415246384,
+      "risk": 0.032532356044754906,
+      "risk_pct": 0.032728728415246384,
+      "side": "LONG",
+      "signal_ts": "2026-12-31T04:00:00+00:00",
+      "sl": 0.9614676439552451,
+      "sl0": 0.9614676439552451,
+      "strategy": "Momentum breakout in bull market (4H) + trailing stop",
+      "symbol": "ATOMUSDTM",
+      "trail_atr": 4.0
     }
   ],
   "created_at": "2026-12-29T00:43:27.523389+00:00",
@@ -135,31 +160,18 @@
       "items": [
         "TONUSDTM:INSUFFICIENT_CANDLES:0"
       ]
+    },
+    {
+      "at": "2026-12-31T20:01:28.432140+00:00",
+      "items": [
+        "TONUSDTM:INSUFFICIENT_CANDLES:0"
+      ]
     }
   ],
   "last_candidates": 0,
-  "last_candle": "2026-12-31T12:00:00+00:00",
+  "last_candle": "2026-12-31T16:00:00+00:00",
   "last_regime": "not_bull",
-  "open": {
-    "ATOMUSDTM|2026-12-31T04:00:00+00:00": {
-      "atr": 0.021688237363169965,
-      "bars": 2,
-      "best": 1.018,
-      "entry": 0.994,
-      "entry_ts": "2026-12-31T08:00:00+00:00",
-      "id": "ATOMUSDTM|2026-12-31T04:00:00+00:00",
-      "last_bar_ts": "2026-12-31T12:00:00+00:00",
-      "risk": 0.032532356044754906,
-      "risk_pct": 0.032728728415246384,
-      "side": "LONG",
-      "signal_ts": "2026-12-31T04:00:00+00:00",
-      "sl": 0.9614676439552451,
-      "sl0": 0.9614676439552451,
-      "strategy": "Momentum breakout in bull market (4H) + trailing stop",
-      "symbol": "ATOMUSDTM",
-      "trail_atr": 4.0
-    }
-  },
+  "open": {},
   "skipped": [],
   "strategy": "brt_v2",
   "version": 1
