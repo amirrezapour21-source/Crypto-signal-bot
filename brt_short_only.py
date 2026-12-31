@@ -1,5 +1,7 @@
 import copy
 
+import pandas as pd
+
 import crypto_signal_bot_brt_short_v1 as E
 
 # ---- LONG off (SHORT only) ----
@@ -7,12 +9,18 @@ _orig_setup_at = E.setup_at
 
 
 MIN_SHORT_BODY_ATR = 0.2  # weak signal candle = skip (live + 11-month test, 2026-12-31)
+SKIP_ENTRY_HOURS = (0, 8)  # UTC: no new SHORT at the Asia (00:00) and London (08:00) opening candles
 
 
 def setup_at_short_only(d, i):
     r = _orig_setup_at(d, i)
     if r is None or r[0] != -1:
         return None
+    try:
+        if (pd.Timestamp(d["ts"].iloc[i]) + pd.Timedelta(hours=4)).hour in SKIP_ENTRY_HOURS:
+            return None
+    except Exception:  # noqa: BLE001
+        pass
     try:
         atr = float(d["atr"].iloc[i])
         if atr > 0 and (float(d["open"].iloc[i]) - float(d["close"].iloc[i])) / atr < MIN_SHORT_BODY_ATR:
