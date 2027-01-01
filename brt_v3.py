@@ -1,19 +1,24 @@
-"""BRT-S V3 (paper only). Trend pullback entries, built from the rules that Al Brooks and other professional
-traders agree on (Jan 2027). All fixed, no tuning.
+"""BRT-S V3 (paper only). The bot reads the chart structure (swing lows and highs of the last 40 candles) and enters
+when a reversal starts, not after several strong candles. Based on rules professional traders agree on (Jan 2027).
+All fixed, no tuning.
 Rules:
 - Universe: 44 liquid coins.
 - Market direction (BTC 4h): UP when close > EMA50 and EMA20 > EMA50; DOWN when close < EMA50 and EMA20 < EMA50;
   otherwise FLAT = no new signals at all. LONG only when BTC is UP, SHORT only when BTC is DOWN.
-- The coin itself must trade in the same direction (LONG: close > EMA50, EMA20 > EMA50, EMA20 rising; SHORT mirrored).
-- Pullback: within the last 6 candles price touched the EMA20 zone (within 0.5 ATR), at least 2 of the 5 candles before
-  the signal candle went against the trend, and the pullback did not go deeper than 1 ATR beyond the EMA50.
+- Swing points: a swing low (high) is a candle whose low (high) is the lowest (highest) of itself and 2 candles on each side.
+- LONG = higher low + break: the last swing low is higher than the swing low before it (both inside the last 40 candles).
+  The highest high between the two swing lows is the break level. The signal candle is the FIRST candle that closes above it.
+  SHORT is the mirror: lower high, then the first close below the lowest low between the two swing highs.
 - Signal candle: in trend direction, closes in the top (LONG) or bottom (SHORT) 30% of its range, body >= 0.3 ATR.
-- Not late: signal candle close must be at most 1.5 ATR away from the EMA20.
-- Entry = open of the next candle (only if the bot runs within 90 minutes of that open).
-- Stop = beyond the pullback extreme (lowest low / highest high of the last 6 candles) +/- 0.25 ATR. Must be 2%-8% of price.
+- Not late: the signal candle close must be at most 1.0 ATR beyond the break level.
+- Entry = open of the next candle (only if the bot runs within 90 minutes of that open). The message also gives a limit
+  price (= entry) and a skip price (0.3R beyond the entry) so the trade can be checked by hand before entering.
+- Stop = beyond the last swing low (LONG) or swing high (SHORT) +/- 0.25 ATR. Must be 2%-6% of price.
+- Room: the nearest previous swing (highest high for LONG / lowest low for SHORT of the 60 candles before the signal)
+  must be at least 1.5x the risk away from the entry, otherwise the signal is skipped. A new high/low = no limit.
 - Take profit = 3x the risk. After +1R the stop moves to the entry price. Max 30 candles.
 - New signals only at 11:30, 15:30 and 19:30 Tehran time (London open and London-New York overlap).
-- At most 2 new signals per 4h candle (least stretched first). One open position per coin.
+- At most 2 new signals per 4h candle (closest to the break first). One open position per coin.
 Own state file brt_v3_state.json. Other bots are not touched. Paper only, no real orders."""
 import html
 import json
@@ -34,15 +39,19 @@ BTC = "XBTUSDTM"
 BAR = pd.Timedelta(hours=4)
 ALLOWED_ENTRY_HOURS = (8, 12, 16)  # UTC: London open (11:30 Tehran), London-New York overlap (15:30, 19:30 Tehran)
 MAX_PER_CANDLE = 2
-RISK_MIN, RISK_MAX = 0.02, 0.08
+RISK_MIN, RISK_MAX = 0.02, 0.06
 TP_R = 3.0
 BE_R = 1.0
 HOLD = 30
-TOUCH_ATR = 0.5
-MAX_STRETCH_ATR = 1.5
+MAX_STRETCH_ATR = 1.0
 CLOSE_POS = 0.70
 MIN_BODY_ATR = 0.3
 STOP_BUF = 0.25
+STRUCT_LOOKBACK = 40
+PIVOT_N = 2
+ROOM_LOOKBACK = 60
+ROOM_MIN_R = 1.5
+LIMIT_SKIP_R = 0.3
 FEE_RT = 0.002
 MAX_ENTRY_DELAY_MIN = 90
 
@@ -68,54 +77,71 @@ def btc_trend(btc_d):
     return "flat"
 
 
+def pivots(x, i):
+    """Swing lows and highs among candles i-STRUCT_LOOKBACK .. i-PIVOT_N (each needs PIVOT_N candles on both sides)."""
+    lows, highs = [], []
+    lo_arr, hi_arr = x["low"].to_numpy(), x["high"].to_numpy()
+    for j in range(max(PIVOT_N, i - STRUCT_LOOKBACK), i - PIVOT_N + 1):
+        lo_w = lo_arr[j - PIVOT_N:j + PIVOT_N + 1]
+        hi_w = hi_arr[j - PIVOT_N:j + PIVOT_N + 1]
+        if lo_arr[j] == lo_w.min() and lo_arr[j] < lo_arr[j - PIVOT_N:j].min():
+            lows.append(j)
+        if hi_arr[j] == hi_w.max() and hi_arr[j] > hi_arr[j - PIVOT_N:j].max():
+            highs.append(j)
+    return lows, highs
+
+
 def candidate(symbol, d, btc_tr):
     """Signal on the last row of d (completed candles). Returns dict without entry price, or None."""
     if btc_tr not in ("up", "down") or len(d) < 120:
         return None
-    x = add_ema(d)
+    x = d.reset_index(drop=True)
     i = len(x) - 1
     a = float(x["atr"].iloc[i])
     if not (np.isfinite(a) and a > 0):
         return None
     o, h, l, c = (float(x[k].iloc[i]) for k in ("open", "high", "low", "close"))
-    e20, e50 = float(x["e20"].iloc[i]), float(x["e50"].iloc[i])
-    e20_before = float(x["e20"].iloc[i - 3])
     rng = h - l
     if not (rng > 0):
         return None
-    win = x.iloc[i - 5:i + 1]
-    prev = x.iloc[i - 5:i]
+    lows, highs = pivots(x, i)
     if btc_tr == "up":
-        if not (e20 > e50 and c > e50 and e20 > e20_before):
+        if len(lows) < 2:
+            return None
+        p1, p2 = lows[-2], lows[-1]
+        low2 = float(x["low"].iloc[p2])
+        if not (low2 > float(x["low"].iloc[p1]) and p2 - p1 >= 3):
+            return None
+        if float(x["low"].iloc[p2 + 1:i + 1].min()) <= low2:
+            return None
+        level = float(x["high"].iloc[p1:p2 + 1].max())
+        if not (c > level and float(x["close"].iloc[p2 + 1:i].max()) <= level):
             return None
         if not (c > o and (c - l) / rng >= CLOSE_POS and (c - o) >= MIN_BODY_ATR * a):
             return None
-        low_min = float(win["low"].min())
-        if low_min > e20 + TOUCH_ATR * a:
+        if c - level > MAX_STRETCH_ATR * a:
             return None
-        if int((prev["close"] < prev["open"]).sum()) < 2:
-            return None
-        if low_min < e50 - a:
-            return None
-        if c - e20 > MAX_STRETCH_ATR * a:
-            return None
-        return {"symbol": symbol, "side": "LONG", "atr": a, "stop": low_min - STOP_BUF * a,
-                "stretch": abs(c - e20) / a}
-    if not (e20 < e50 and c < e50 and e20 < e20_before):
+        return {"symbol": symbol, "side": "LONG", "atr": a, "stop": low2 - STOP_BUF * a,
+                "stretch": (c - level) / a, "break_level": level,
+                "room_level": float(x["high"].iloc[max(0, i - ROOM_LOOKBACK):i].max())}
+    if len(highs) < 2:
+        return None
+    p1, p2 = highs[-2], highs[-1]
+    high2 = float(x["high"].iloc[p2])
+    if not (high2 < float(x["high"].iloc[p1]) and p2 - p1 >= 3):
+        return None
+    if float(x["high"].iloc[p2 + 1:i + 1].max()) >= high2:
+        return None
+    level = float(x["low"].iloc[p1:p2 + 1].min())
+    if not (c < level and float(x["close"].iloc[p2 + 1:i].min()) >= level):
         return None
     if not (c < o and (h - c) / rng >= CLOSE_POS and (o - c) >= MIN_BODY_ATR * a):
         return None
-    high_max = float(win["high"].max())
-    if high_max < e20 - TOUCH_ATR * a:
+    if level - c > MAX_STRETCH_ATR * a:
         return None
-    if int((prev["close"] > prev["open"]).sum()) < 2:
-        return None
-    if high_max > e50 + a:
-        return None
-    if e20 - c > MAX_STRETCH_ATR * a:
-        return None
-    return {"symbol": symbol, "side": "SHORT", "atr": a, "stop": high_max + STOP_BUF * a,
-            "stretch": abs(c - e20) / a}
+    return {"symbol": symbol, "side": "SHORT", "atr": a, "stop": high2 + STOP_BUF * a,
+            "stretch": (level - c) / a, "break_level": level,
+            "room_level": float(x["low"].iloc[max(0, i - ROOM_LOOKBACK):i].min())}
 
 
 def make_position(c, entry, signal_ts, entry_ts):
@@ -124,12 +150,17 @@ def make_position(c, entry, signal_ts, entry_ts):
     risk = side_n * (entry - sl)
     if not (risk > 0 and RISK_MIN <= risk / entry <= RISK_MAX):
         return None
+    level = float(c["room_level"])
+    room = side_n * (level - entry)  # distance from the entry to the previous swing; <= 0 means a new high/low
+    if 0 < room < ROOM_MIN_R * risk:
+        return None
     tp = entry + side_n * TP_R * risk
     return {"id": f"{c['symbol']}|{signal_ts.isoformat()}", "symbol": c["symbol"], "side": c["side"],
             "signal_ts": signal_ts.isoformat(), "entry_ts": entry_ts.isoformat(), "entry": entry, "sl": sl,
             "sl0": sl, "tp": tp, "risk": risk, "risk_pct": risk / entry, "atr": c["atr"], "be": False,
             "bars": 0, "last_bar_ts": None, "stretch": c["stretch"],
-            "strategy": "Trend pullback to EMA20 (4H)"}
+            "strategy": ("Structure break: higher low + breakout (4H)" if c["side"] == "LONG"
+                         else "Structure break: lower high + breakdown (4H)")}
 
 
 # ---------------- monitoring ----------------
@@ -194,6 +225,7 @@ def sym_txt(symbol):
 def msg_signal(pos):
     side_n = 1 if pos["side"] == "LONG" else -1
     tp_pct = side_n * (pos["tp"] - pos["entry"]) / pos["entry"] * 100
+    skip_price = pos["entry"] + side_n * LIMIT_SKIP_R * pos["risk"]
     return "\n".join([
         f"📊 <b>{sym_txt(pos['symbol'])}/USDT — SIGNAL ({TAG})</b>", "",
         f"{E.side_icon(pos['side'])} <b>Direction:</b> {pos['side']}",
@@ -203,6 +235,7 @@ def msg_signal(pos):
         "🎯 <b>Take Profit:</b>",
         f"TP ({TP_R:.0f}R) → <code>{E.fmt_price(pos['tp'])}</code> (+{tp_pct:.1f}%)", "",
         f"⚖️ <b>Risk/Reward:</b> 1:{TP_R:.2f}",
+        f"🧾 <b>Limit order:</b> set a limit at the Entry price. Skip if price already moved past <code>{E.fmt_price(skip_price)}</code>.",
         f"🔒 After +{BE_R:.0f}R the stop moves to the entry price. Max {HOLD} candles.",
         "⚠️ <b>Risk Level:</b> PAPER TEST", "", "🏦 <b>Exchange:</b> KuCoin Futures",
     ])
