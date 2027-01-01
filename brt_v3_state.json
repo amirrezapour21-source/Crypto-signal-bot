@@ -1,0 +1,39 @@
+{
+  "closed": [],
+  "created_at": "2027-01-01T08:02:23.482680+00:00",
+  "errors": [
+    {
+      "at": "2027-01-01T08:02:23.482719+00:00",
+      "items": [
+        "TONUSDTM:INSUFFICIENT_CANDLES:0"
+      ]
+    }
+  ],
+  "last_candidates": 1,
+  "last_candle": "2027-01-01T04:00:00+00:00",
+  "last_regime": "up",
+  "open": {
+    "TIAUSDTM|2027-01-01T04:00:00+00:00": {
+      "atr": 0.007253323862509488,
+      "bars": 0,
+      "be": false,
+      "entry": 0.254,
+      "entry_ts": "2027-01-01T08:00:00+00:00",
+      "id": "TIAUSDTM|2027-01-01T04:00:00+00:00",
+      "last_bar_ts": null,
+      "risk": 0.017513330965627377,
+      "risk_pct": 0.06895012191191881,
+      "side": "LONG",
+      "signal_ts": "2027-01-01T04:00:00+00:00",
+      "sl": 0.23648666903437263,
+      "sl0": 0.23648666903437263,
+      "strategy": "Trend pullback to EMA20 (4H)",
+      "stretch": 1.30731612608955,
+      "symbol": "TIAUSDTM",
+      "tp": 0.30653999289688216
+    }
+  },
+  "skipped": [],
+  "strategy": "brt_v3",
+  "version": 1
+}
