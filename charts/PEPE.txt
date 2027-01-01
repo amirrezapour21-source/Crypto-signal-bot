@@ -1,0 +1,10 @@
+PEPE (PEPEUSDTM) 4h, last bar 2027-01-01 20:00 UTC (may still be forming), close 3.6658e-06, ATR14 8.812e-08 (2.40% of price)
+change: 6 bars -1.42% | 12 bars -7.83% | 42 bars (7d) -6.53%
+range 150 bars: low 3.3696e-06 high 4.2937e-06; close is 32% of the range
+move from the 30-bar low: +0.6 ATR | from the 30-bar high: -4.9 ATR
+last bar volume = 0.01x the previous 20-bar average
+volume profile (150 bars): POC 3.88556e-06 | value area 3.56982e-06 .. 3.93946e-06 | price is inside the value area
+swings (confirmed, 5 bars each side): last highs 3.7976e-06 -> 4.0992e-06 (higher high); last lows 3.668e-06 -> 3.6926e-06 (higher low)
+TRADE paper: SHORT entry 3.7245e-06 sl 3.8175e-06 tp 3.5385e-06 | risk 2.50% | now +0.63R | entry vs POC -1.8 ATR
+TRADE trail: SHORT entry 3.7245e-06 sl 3.8175e-06 tp 3.5385e-06 | risk 2.50% | now +0.63R | entry vs POC -1.8 ATR
+TRADE v2: SHORT entry 3.7245e-06 sl 3.8175e-06 (trailing, no fixed target) | risk 2.50% | now +0.63R | entry vs POC -1.8 ATR
