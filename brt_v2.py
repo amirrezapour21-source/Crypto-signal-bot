@@ -1,11 +1,12 @@
 """BRT-S V2 (paper only). One path that replaces the weak paths, built from the 3-year replay (Dec 2026).
 Rules (all fixed, no tuning):
-- Universe: 40 liquid coins only.
+- Universe: 44 liquid coins only.
 - LONG: momentum breakout (4h close above the highest high of the previous 30 candles, green body >= 0.8 ATR)
   ONLY when the BTC 4h close is above BOTH its EMA50 and EMA200 (real bull market). Stop = 1.5 ATR below entry.
   Exit = trailing stop 4 ATR behind the best price, max 60 candles.
 - SHORT: the existing break-and-retest short (engine setup). Stop = beyond level/candle high + 0.25 ATR.
   Exit = trailing stop 3 ATR, max 60 candles.
+- New signals only at 11:30, 15:30 and 19:30 Tehran time (London open and London-New York overlap).
 - Stop distance must be 2%-8% of price, otherwise the signal is skipped.
 - At most 2 new signals per 4h candle (smallest stop first). One open position per coin (long and short never together).
 - Entry = open of the candle after the signal, only if the bot runs within 90 minutes of that open.
@@ -24,7 +25,7 @@ STATE_FILE = "brt_v2_state.json"
 TAG = "V2"
 UNIVERSE = [s + "USDTM" for s in (
     "XBT ETH XRP BNB SOL DOGE ADA TRX AVAX LINK TON SHIB DOT BCH LTC UNI NEAR APT ARB OP SUI HBAR AAVE INJ "
-    "FIL TAO HYPE XLM PEPE ATOM ETC ICP RENDER WLD ENA ONDO SEI TIA JUP FET").split()]
+    "FIL TAO HYPE XLM PEPE ATOM ETC ICP RENDER WLD ENA ONDO SEI TIA JUP FET ZEC EGLD VET CAKE").split()]
 BTC = "XBTUSDTM"
 BAR = pd.Timedelta(hours=4)
 MAX_PER_CANDLE = 2
@@ -33,7 +34,7 @@ LONG_STOP_ATR, LONG_TRAIL = 1.5, 4.0
 SHORT_TRAIL = 3.0
 HOLD = 60
 MIN_SHORT_BODY_ATR = 0.2
-SKIP_SHORT_ENTRY_HOURS = (0, 8)  # UTC: no new SHORT at the Asia (00:00) and London (08:00) opening candles
+ALLOWED_ENTRY_HOURS = (8, 12, 16)  # UTC: new signals only at London open (11:30 Tehran) and London-New York overlap (15:30, 19:30 Tehran)
 FEE_RT = 0.002
 MAX_ENTRY_DELAY_MIN = 90
 
@@ -226,79 +227,4 @@ def run_once(state, get_raw, now, outbox):
             cut = pd.Timestamp(now).floor("4h")
             fr = raw[raw["ts"] == cut]
             if len(fr) == 1:
-                forming[sym] = float(fr.iloc[0]["open"])
-        except Exception as exc:  # noqa: BLE001
-            errors.append(f"{sym}:{str(exc)[:60]}")
-    if errors:
-        state["errors"] = (state.get("errors", []) + [{"at": pd.Timestamp(now).isoformat(), "items": errors}])[-20:]
-    # 1) monitor open positions
-    closed_now = 0
-    for pid, pos in list(state["open"].items()):
-        d = frames.get(pos["symbol"])
-        if d is None:
-            continue
-        c = monitor(pos, d)
-        if c is not None:
-            state["closed"].append(c)
-            del state["open"][pid]
-            outbox.append(msg_close(c))
-            closed_now += 1
-    state["closed"] = state["closed"][-5000:]
-    # 2) new signals on the last completed candle
-    opened = 0
-    if BTC in frames and frames:
-        last_ts = max(d["ts"].iloc[-1] for d in frames.values())
-        signal_ts = pd.Timestamp(last_ts)
-        entry_ts = signal_ts + BAR
-        delay_min = (pd.Timestamp(now) - entry_ts).total_seconds() / 60.0
-        if state.get("last_candle") != signal_ts.isoformat() and 0 <= delay_min <= MAX_ENTRY_DELAY_MIN:
-            bull = btc_bull(frames[BTC])
-            busy = {p["symbol"] for p in state["open"].values()}
-            cands = []
-            for sym, d in frames.items():
-                if sym in busy or sym not in forming or d["ts"].iloc[-1] != signal_ts:
-                    continue
-                c = candidate(sym, d, bull)
-                if c is None:
-                    continue
-                if c["side"] == "SHORT" and entry_ts.hour in SKIP_SHORT_ENTRY_HOURS:
-                    continue
-                pos = make_position(c, forming[sym], signal_ts, entry_ts)
-                if pos is None:
-                    continue
-                cands.append(pos)
-            cands.sort(key=lambda p: p["risk_pct"])
-            for pos in cands[:MAX_PER_CANDLE]:
-                state["open"][pos["id"]] = pos
-                outbox.append(msg_signal(pos))
-                outbox.append(msg_entry(pos))
-                opened += 1
-            state["last_candle"] = signal_ts.isoformat()
-            state["last_regime"] = "bull" if bull else "not_bull"
-            state["last_candidates"] = len(cands)
-        elif state.get("last_candle") != signal_ts.isoformat() and delay_min > MAX_ENTRY_DELAY_MIN:
-            state["skipped"] = (state.get("skipped", []) + [{"candle": signal_ts.isoformat(), "reason": "ENTRY_DELAY_EXCEEDED"}])[-50:]
-            state["last_candle"] = signal_ts.isoformat()
-    return {"opened": opened, "closed": closed_now, "errors": len(errors), "open": len(state["open"])}
-
-
-def main():
-    state = load_state()
-    now = E.utc_now()
-    print("BRT-S V2 (paper)", "RUN_TIME_UTC =", now.isoformat(), "| open", len(state["open"]), "closed", len(state["closed"]))
-    outbox = []
-
-    def get_raw(sym, n):
-        return E.fetch_raw(sym, n)
-
-    res = run_once(state, get_raw, now, outbox)
-    print("RESULT", res, "| regime", state.get("last_regime"))
-    save_state(state)
-    E.OUTBOX.extend(outbox)
-    E.send_outbox()
-    if res["errors"] > len(UNIVERSE) // 3:
-        sys.exit(1)
-
-
-if __name__ == "__main__":
-    main()
+                forming[sym] = float(fr.iloc[0][
