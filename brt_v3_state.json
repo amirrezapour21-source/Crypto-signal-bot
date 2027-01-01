@@ -19,20 +19,26 @@
       "items": [
         "TONUSDTM:INSUFFICIENT_CANDLES:0"
       ]
+    },
+    {
+      "at": "2027-01-01T20:03:26.167705+00:00",
+      "items": [
+        "TONUSDTM:INSUFFICIENT_CANDLES:0"
+      ]
     }
   ],
   "last_candidates": 0,
-  "last_candle": "2027-01-01T12:00:00+00:00",
+  "last_candle": "2027-01-01T16:00:00+00:00",
   "last_regime": "up",
   "open": {
     "TIAUSDTM|2027-01-01T04:00:00+00:00": {
       "atr": 0.007253323862509488,
-      "bars": 2,
+      "bars": 3,
       "be": false,
       "entry": 0.254,
       "entry_ts": "2027-01-01T08:00:00+00:00",
       "id": "TIAUSDTM|2027-01-01T04:00:00+00:00",
-      "last_bar_ts": "2027-01-01T12:00:00+00:00",
+      "last_bar_ts": "2027-01-01T16:00:00+00:00",
       "risk": 0.017513330965627377,
       "risk_pct": 0.06895012191191881,
       "side": "LONG",
