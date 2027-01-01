@@ -9,7 +9,7 @@ _orig_setup_at = E.setup_at
 
 
 MIN_SHORT_BODY_ATR = 0.2  # weak signal candle = skip (live + 11-month test, 2026-12-31)
-SKIP_ENTRY_HOURS = (0, 8)  # UTC: no new SHORT at the Asia (00:00) and London (08:00) opening candles
+ALLOWED_ENTRY_HOURS = (8, 12, 16)  # UTC: new SHORT signals only at London open (11:30 Tehran) and London-New York overlap (15:30, 19:30 Tehran)
 
 
 def setup_at_short_only(d, i):
@@ -17,7 +17,7 @@ def setup_at_short_only(d, i):
     if r is None or r[0] != -1:
         return None
     try:
-        if (pd.Timestamp(d["ts"].iloc[i]) + pd.Timedelta(hours=4)).hour in SKIP_ENTRY_HOURS:
+        if (pd.Timestamp(d["ts"].iloc[i]) + pd.Timedelta(hours=4)).hour not in ALLOWED_ENTRY_HOURS:
             return None
     except Exception:  # noqa: BLE001
         pass
@@ -42,7 +42,7 @@ E.setup_at = setup_at_short_only
 # ============================================================
 UNIVERSE = [s + "USDTM" for s in (
     "XBT ETH XRP BNB SOL DOGE ADA TRX AVAX LINK TON SHIB DOT BCH LTC UNI NEAR APT ARB OP SUI HBAR AAVE INJ "
-    "FIL TAO HYPE XLM PEPE ATOM ETC ICP RENDER WLD ENA ONDO SEI TIA JUP FET").split()]
+    "FIL TAO HYPE XLM PEPE ATOM ETC ICP RENDER WLD ENA ONDO SEI TIA JUP FET ZEC EGLD VET CAKE").split()]
 MAX_PER_RUN = 2
 RANK_SIGN = -1  # -1 = widest stop first, 1 = smallest stop first
 
