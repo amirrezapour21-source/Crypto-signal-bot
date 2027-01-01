@@ -227,4 +227,79 @@ def run_once(state, get_raw, now, outbox):
             cut = pd.Timestamp(now).floor("4h")
             fr = raw[raw["ts"] == cut]
             if len(fr) == 1:
-                forming[sym] = float(fr.iloc[0][
+                forming[sym] = float(fr.iloc[0]["open"])
+        except Exception as exc:  # noqa: BLE001
+            errors.append(f"{sym}:{str(exc)[:60]}")
+    if errors:
+        state["errors"] = (state.get("errors", []) + [{"at": pd.Timestamp(now).isoformat(), "items": errors}])[-20:]
+    # 1) monitor open positions
+    closed_now = 0
+    for pid, pos in list(state["open"].items()):
+        d = frames.get(pos["symbol"])
+        if d is None:
+            continue
+        c = monitor(pos, d)
+        if c is not None:
+            state["closed"].append(c)
+            del state["open"][pid]
+            outbox.append(msg_close(c))
+            closed_now += 1
+    state["closed"] = state["closed"][-5000:]
+    # 2) new signals on the last completed candle
+    opened = 0
+    if BTC in frames and frames:
+        last_ts = max(d["ts"].iloc[-1] for d in frames.values())
+        signal_ts = pd.Timestamp(last_ts)
+        entry_ts = signal_ts + BAR
+        delay_min = (pd.Timestamp(now) - entry_ts).total_seconds() / 60.0
+        if state.get("last_candle") != signal_ts.isoformat() and 0 <= delay_min <= MAX_ENTRY_DELAY_MIN:
+            bull = btc_bull(frames[BTC])
+            busy = {p["symbol"] for p in state["open"].values()}
+            cands = []
+            for sym, d in frames.items():
+                if sym in busy or sym not in forming or d["ts"].iloc[-1] != signal_ts:
+                    continue
+                c = candidate(sym, d, bull)
+                if c is None:
+                    continue
+                if entry_ts.hour not in ALLOWED_ENTRY_HOURS:
+                    continue
+                pos = make_position(c, forming[sym], signal_ts, entry_ts)
+                if pos is None:
+                    continue
+                cands.append(pos)
+            cands.sort(key=lambda p: p["risk_pct"])
+            for pos in cands[:MAX_PER_CANDLE]:
+                state["open"][pos["id"]] = pos
+                outbox.append(msg_signal(pos))
+                outbox.append(msg_entry(pos))
+                opened += 1
+            state["last_candle"] = signal_ts.isoformat()
+            state["last_regime"] = "bull" if bull else "not_bull"
+            state["last_candidates"] = len(cands)
+        elif state.get("last_candle") != signal_ts.isoformat() and delay_min > MAX_ENTRY_DELAY_MIN:
+            state["skipped"] = (state.get("skipped", []) + [{"candle": signal_ts.isoformat(), "reason": "ENTRY_DELAY_EXCEEDED"}])[-50:]
+            state["last_candle"] = signal_ts.isoformat()
+    return {"opened": opened, "closed": closed_now, "errors": len(errors), "open": len(state["open"])}
+
+
+def main():
+    state = load_state()
+    now = E.utc_now()
+    print("BRT-S V2 (paper)", "RUN_TIME_UTC =", now.isoformat(), "| open", len(state["open"]), "closed", len(state["closed"]))
+    outbox = []
+
+    def get_raw(sym, n):
+        return E.fetch_raw(sym, n)
+
+    res = run_once(state, get_raw, now, outbox)
+    print("RESULT", res, "| regime", state.get("last_regime"))
+    save_state(state)
+    E.OUTBOX.extend(outbox)
+    E.send_outbox()
+    if res["errors"] > len(UNIVERSE) // 3:
+        sys.exit(1)
+
+
+if __name__ == "__main__":
+    main()
