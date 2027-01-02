@@ -64,10 +64,16 @@
       "items": [
         "TONUSDTM:INSUFFICIENT_CANDLES:0"
       ]
+    },
+    {
+      "at": "2027-01-02T08:02:24.942598+00:00",
+      "items": [
+        "TONUSDTM:INSUFFICIENT_CANDLES:0"
+      ]
     }
   ],
   "last_candidates": 0,
-  "last_candle": "2027-01-02T00:00:00+00:00",
+  "last_candle": "2027-01-02T04:00:00+00:00",
   "last_regime": "flat",
   "open": {},
   "skipped": [],
